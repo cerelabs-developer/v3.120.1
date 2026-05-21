@@ -1,0 +1,856 @@
+services:
+  dtect-platforminitializer:
+    # build: 
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/platform_initializer
+    image: cerelabsrepo/platforminitializer:v5.0.4_built_v1
+    depends_on:
+      dtect-knowledge-services:
+        condition: service_healthy
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/kas_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/platform_initializer.env
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_platform_logs_platforminitializer:/Dtect/log
+
+  dtect-orchestration-engine:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/orchestration_engine
+    image: cerelabsrepo/orchestration-engine:v5.2.1
+    init: true
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+      dtect-das-oss:
+        condition: service_healthy
+      dtect-knowledge-services:
+        condition: service_healthy
+      dtect-platforminitializer:
+        condition: service_started
+    command: [ "/Dtect/wait-for-it.sh" ]
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/kas_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/rabbitmq_communication.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/oss_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/workflow.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/objectstore_client_sdk.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/item_iterator.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/inference_iterator.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/inference_sequence.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/base_module_python.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/ksl_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/dtect_lambda.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/orchestration_engine.env
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_platform_logs_orchestration_engine:/Dtect/log
+
+  dtect-das-oss:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/das-oss
+    image: cerelabsrepo/das-oss:DASv5.0.0-beta-1.0.40_OSSv5.2.0
+    depends_on:
+      mysql:
+        condition: service_healthy
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/CognitiveFramework_Commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/ObjectStoreCommons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/CognitiveFramework_CredentialsCryptographer.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/ObjectStoreService_HBM_DAL.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/ObjectStoreService.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/DtectBusinessEntity.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/DtectHBMDAL.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/DataAccessService.env
+    # ports:
+    #   - 50205:8080
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_platform_data_oss:/ObjectStore/Local_Store
+      - volume_platform_logs_das-oss:/Logs
+      - volume_das-oss_tomcat_logs:/usr/local/tomcat/logs
+
+  dtect-knowledge-services:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/knowledge_services
+    image: cerelabsrepo/knowledge-services:KASv1.1.0_KMCv1.0.10_CMSv1.0.10
+    depends_on:
+      redis:
+        condition: service_healthy
+      dtect-das-oss:
+        condition: service_healthy
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/oss_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/objectstore_client_sdk.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/kas.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/kmc.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/component_management_service.env
+    # ports:
+    #   - 50208:9019
+    #   - 50203:9516
+    #   - 50209:65001
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_platform_logs_knowledge_services:/Dtect/log
+
+  dtect-dtectapi:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/dtectapi
+    image: cerelabsrepo/dtectapi:v5.1.1
+    depends_on:
+      redis:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+      dtect-das-oss:
+        condition: service_healthy
+      dtect-knowledge-services:
+        condition: service_healthy
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/kas_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/base_connector.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/rabbitmq_communication.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/oss_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/objectstore_client_sdk.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/dtect_lambda.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/base_decide_transactions.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/d-tect_api.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/default_decide_transactions_lambda.env
+    ports:
+      - 50204:8000
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_platform_logs_dtectapi:/Dtect/log
+
+  dtect-rabbitmq-publisher:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/rabbitmq_publisher
+    image: cerelabsrepo/rabbitmq_publisher:v5.1.0_built_v1
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+      dtect-das-oss:
+        condition: service_healthy
+      dtect-knowledge-services:
+        condition: service_healthy
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/kas_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/base_connector.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/rabbitmq_communication.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/oss_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/objectstore_client_sdk.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/dtect_lambda.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/base_decide_transactions.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/rabbitmq_publisher.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/default_decide_transactions_lambda.env
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_platform_logs_rabbitmq_publisher:/Dtect/log
+
+  dtect-studio:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/studio
+    image: cerelabsrepo/studio:v5.0.45_build2
+    depends_on:
+      mysql:
+        condition: service_healthy
+      rabbitmq:
+        condition: service_healthy
+      dtect-das-oss:
+        condition: service_healthy
+      dtect-knowledge-services:
+        condition: service_healthy
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/CognitiveFramework_Commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/studio.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/run_bot.env
+    ports:
+      - 50202:8080
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_platform_logs_studio:/Logs
+      - volume_studio_tomcat_logs:/usr/local/tomcat/logs
+      - volume_knowledge:/Dtect/knowledge
+
+  dtect-task-adapter:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/task_adapter
+    image: cerelabsrepo/task-adapter:1.21.0
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+      mysql:
+        condition: service_healthy
+      dtect-knowledge-services:
+        condition: service_healthy
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/dtect_lambda.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/kas_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/base_adapter.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/oss_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/objectstore_client_sdk.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/billing_management_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/odt_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/hygiene_check_correction_pre_invoke_action_lambda.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/hygiene_check_correction_lambda.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common_das_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/auth_server_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/knowledge_graph_das.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/kg_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/task_adapter.env
+    ports:
+      - 51117:5011
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_platform_logs_task_adapter:/Dtect/log
+      - volume_knowledge:/Dtect/knowledge
+
+  dtect-task_adapter_das:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/task_adapter_das
+    image: cerelabsrepo/task_adapter_das:1.1.0
+    depends_on:
+      mysql:
+        condition: service_healthy
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/task_adapter_das.env
+    ports:
+      - 51116:5012
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_platform_logs_task_adapter_das:/Dtect/log
+
+  dtect-adapter_data_access_service:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/adapterdas
+    image: cerelabsrepo/adapterdas:1.0.8
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+      dtect-das-oss:
+        condition: service_healthy
+      dtect-knowledge-services:
+        condition: service_healthy
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/adapter_data_access_service.env
+    # ports:
+    #   - 50301:5001
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_platform_logs_adapterdas:/Dtect/log
+
+  dtect-auth_server:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/auth_server
+    image: cerelabsrepo/auth_server:v2.5.0
+    depends_on:
+      mysql:
+        condition: service_started
+    networks:
+      - cerescope
+    ports:
+      - 50311:8002
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/ingestion_das_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/qdrant_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/queryfic_task_manager_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common_das_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/auth_server.env
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_auth_server:/Dtect/log
+
+  dtect-AuthServer:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/AuthServer
+    image: cerelabsrepo/authserver:v1.3.0
+    depends_on:
+      mysql:
+        condition: service_started
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/CognitiveFramework_Commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/AuthServer.env
+    ports:
+      - 51119:8080
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_AuthServer:/Logs
+
+  dtect-notification_helper:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/notification_helper
+    image: cerelabsrepo/notification_helper:1.0.1_built_v1
+    depends_on:
+      mysql:
+        condition: service_healthy
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/objectstore_client_sdk.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/oss_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/whatsapp_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/notification_helper.env
+    # ports:
+    #   - 51118:5013
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_notification_helper:/Dtect/log
+      - volume_knowledge:/Dtect/knowledge
+
+  dtect-cere_pdf_creator:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/cere_pdf_creator
+    image: cerelabsrepo/cere_pdf_creator:1.1.0_built_v1
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/cere_pdf_creator.env
+    # ports:
+    #   - 51122:5014
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_platform_logs_cere_pdf_creator:/Dtect/log
+      - volume_knowledge:/Dtect/knowledge
+
+  dtect-knowledge_graph_das:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/knowledge_graph_das
+    image: cerelabsrepo/knowledge_graph_das:1.3.0_built_v1
+    depends_on:
+      mysql:
+        condition: service_healthy
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/knowledge_graph_das.env
+    # ports:
+    #   - 51123:5015
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_platform_logs_knowledge_graph_das:/Dtect/log
+
+  dtect-billing_management:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/billing_management
+    image: cerelabsrepo/billing_management:1.2.0_built_v1
+    depends_on:
+      mysql:
+        condition: service_healthy
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/auth_server_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/billing_management.env
+    # ports:
+    #   - 51131:5023
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_billing_management:/Dtect/log
+
+  dtect-billing_management_das:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/billing_management_das
+    image: cerelabsrepo/billing_management_das:1.2.0_built_v1
+    depends_on:
+      mysql:
+        condition: service_healthy
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/billing_management_das.env
+    # ports:
+    #   - 51132:5024
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_billing_management_das:/Dtect/log
+
+  dtect-killbill_service_wrapper:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/killbill_service_wrapper
+    image: cerelabsrepo/killbill_service_wrapper:1.0.0_built_v1
+    depends_on:
+      mysql:
+        condition: service_healthy
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/killbill_service_wrapper.env
+    # ports:
+    #   - 51133:5025
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_killbill_service_wrapper:/Dtect/log
+
+  dtect-AdminPanel:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/AdminPanel
+    image: cerelabsrepo/adminpanel:v1.3.1
+    depends_on:
+      mysql:
+        condition: service_started
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/CognitiveFramework_Commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/AdminPanel.env
+    ports:
+      - 51130:8080
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_AdminPanel:/Logs
+
+  dtect-common_das:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/common_das
+    image: cerelabsrepo/common_das:v1.40.0
+    depends_on:
+      dtect-knowledge-services:
+        condition: service_healthy
+      mysql:
+        condition: service_started
+    networks:
+      - cerescope
+    ports:
+      - 51127:5019
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/qdrant_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/task_adapter_das.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/kg_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/auth_server_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/base_module_service.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/knowledge_graph_das.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common_das.env
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_common_das:/Dtect/log
+
+  dtect-folder_listener_adapter:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/folder_listener_adapter
+    image: cerelabsrepo/folder_listener_adapter:v1.3.0_built_v1
+    init: true
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+      dtect-adapter_data_access_service:
+        condition: service_started
+      mysql:
+        condition: service_healthy
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/folder_listener_adapter.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/base_adapter.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/dtect_lambda.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/oss_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/kg_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common_das_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/kas_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/objectstore_client_sdk.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/base_module_service.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/rabbitmq_communication.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/create_content_lambda.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/invoke_task_adapter_lambda.env
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_folder_listener_adapter:/Dtect/log
+      - volume_inputs:/Dtect/input
+      - volume_knowledge:/Dtect/knowledge/
+
+  dtect-folder_listener_adapter_data_access_layer:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/folder_listener_adapter_data_access_layer
+    image: cerelabsrepo/folder_listener_adapter_data_access_layer:v1.0.3
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+      mysql:
+        condition: service_healthy
+    networks:
+      - cerescope
+    # ports:
+    #   - 50303:5003
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/folder_listener_adapter_data_access_layer.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/dtect_logging.env
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_folder_listener_adapter_data_access_layer:/Dtect/log
+
+  dtect-publish_rabbitmq_message:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/publish_rabbitmq_message
+    image: cerelabsrepo/publish_rabbitmq_message:v1.0.0_built_v1
+    depends_on:
+      rabbitmq:
+        condition: service_started
+    networks:
+      - cerescope
+    ports:
+      - 51147:5041
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/publish_rabbitmq_message.env
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_publish_rabbitmq_message:/Dtect/log
+
+  dtect-web_page_reader_adapter:
+    # build:
+    #   context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/web_page_reader_adapter
+    image: cerelabsrepo/web_page_reader_adapter:v1.0.0_built_v1
+    init: true
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+      dtect-adapter_data_access_service:
+        condition: service_started
+      dtect-common_das:
+        condition: service_started
+      dtect-task_adapter_das:
+        condition: service_started
+      dtect-task-adapter:
+        condition: service_started
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/base_adapter.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/oss_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/billing_management_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common_das_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/dtect_lambda.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/kas_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/objectstore_client_sdk.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/base_module_service.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/rabbitmq_communication.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/create_content_lambda.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/web_page_reader_adapter.env
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_web_page_reader:/Dtect/log
+      - volume_knowledge:/Dtect/knowledge/
+
+  dtect-onedrive_adapter:
+    # build:
+    #     context: /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/dockerfiles/onedrive_adapter
+    image: cerelabsrepo/onedrive_adapter:v1.1.0_built_v1
+    init: true
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+      dtect-adapter_data_access_service:
+        condition: service_started
+      dtect-common_das:
+        condition: service_started
+      dtect-task_adapter_das:
+        condition: service_started
+      dtect-task-adapter:
+        condition: service_started
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/base_adapter.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/oss_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/billing_management_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/common_das_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/dtect_lambda.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/kas_helper.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/objectstore_client_sdk.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/base_module_service.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/rabbitmq_communication.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/create_content_lambda.env
+      - /home/cerelabs/Workarea/Amish/Docker/Platform/v5.64.0/env/onedrive_adapter.env
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_onedrive:/Dtect/log
+
+volumes:
+  volume_platform_logs_orchestration_engine:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/orchestration_engine
+  volume_platform_logs_das-oss:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/das-oss
+  volume_platform_logs_dtectapi:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/dtectapi
+  volume_platform_logs_rabbitmq_publisher:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/rabbitmq_publisher
+  volume_platform_logs_studio:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/studio
+  volume_platform_data_oss:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/data/oss
+  volume_platform_logs_platforminitializer:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/platform_initializer
+  volume_das-oss_tomcat_logs:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/external/das-oss_tomcat_logs
+  volume_studio_tomcat_logs:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/external/studio_tomcat_logs
+  volume_platform_logs_knowledge_services:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/knowledge_services
+  volume_knowledge:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/knowledge
+  volume_platform_logs_task_adapter:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/task_adapter
+  volume_platform_logs_adapterdas:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/adapterdas
+  volume_platform_logs_task_adapter_das:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/task_adapter_das
+  volume_log_auth_server:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/auth_server
+  volume_log_AuthServer:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/AuthServer
+  volume_log_notification_helper:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/notification_helper
+  volume_platform_logs_cere_pdf_creator:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/cere_pdf_creator
+  volume_platform_logs_knowledge_graph_das:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/knowledge_graph_das
+  volume_log_billing_management:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/billing_management/log
+  volume_log_billing_management_das:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/billing_management_das/log
+  volume_log_killbill_service_wrapper:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/killbill_service_wrapper/log
+  volume_log_AdminPanel:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/AdminPanel
+  volume_log_common_das:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/common_das
+  volume_log_folder_listener_adapter:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/adapter/folder_listener_adapter
+  volume_log_folder_listener_adapter_data_access_layer:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/adapter/folder_listener_adapter_data_access_layer
+  volume_inputs:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/folder_listener_input/
+  volume_log_publish_rabbitmq_message:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/publish_rabbitmq_message
+  volume_log_web_page_reader:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/web_page_reader
+  volume_log_onedrive:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/platform/onedrive
+
+networks:
+  cerescope:

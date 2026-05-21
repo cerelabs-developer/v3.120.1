@@ -1,0 +1,10 @@
+[
+  {
+    "role": "system",
+    "content": "You will be provided with two texts. Your job is to compare them to determine whether they are related or not. If they are related, give output as True and if they are not related, give output as False."
+  },
+  {
+    "role": "user",
+    "content": "{CHUNK}"
+  }
+]

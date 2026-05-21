@@ -1,0 +1,197 @@
+/* =========================
+   MODAL WRAPPER
+========================= */
+/* =========================
+   MODAL BACKDROP BLUR
+========================= */
+
+:global(.ant-modal-mask) {
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  background: rgba(0, 0, 0, 0.45) !important;
+}
+.authModal :global(.ant-modal-container) {
+  background: #2a2a2a !important;
+  border-radius: 8px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.8);
+  padding: 10px !important;
+  /* height: 80vh; */
+
+   
+}
+
+.authModal :global(.ant-modal-body) {
+  margin-top: 0;
+  padding-top: 24px;
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+.authModalTitle {
+  margin-bottom: 10px !important;
+  color: #ffffff !important;
+  text-align: left;
+  width: 100%;
+} 
+
+/* =========================
+   BUTTON GROUP
+========================= */
+
+.authModalButtons {
+  width: 100%;
+}
+
+
+
+/* =========================
+   BUTTON ICON
+========================= */
+
+
+/* =========================
+   PASSWORD ICON COLOR
+========================= */
+
+.authModal :global(.ant-input-password-icon) {
+  color: #ffffff !important;
+}
+
+.authModal :global(.ant-input-password-icon:hover) {
+  color: #e5e7eb !important;
+}
+
+/* =========================
+   VALIDATION ERROR
+========================= */
+
+.authModal :global(.ant-form-item-explain-error) {
+  color: #ef4444 !important;
+  text-align: start;
+  font-size: 12px;
+}
+
+/* =========================
+   LABEL COLOR
+========================= */
+
+.authModal :global(.ant-form-item-label > label) {
+  color: #ffffff !important;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+  .authModal :global(.ant-modal-container) {
+    width: 90% !important;
+    border-radius: 13px;
+  }
+}
+
+.authModal :global(.ant-modal-header) {
+  background: transparent;
+  border-bottom: none;
+  padding: 16px 24px 0 24px;
+}
+
+.authModal :global(.ant-modal-title) {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.authModal :global(.ant-modal-body) {
+  /* padding: 16px 24px 24px 24px; */
+  padding: 13px;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #9ca3af;
+  font-size: 12px;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #3f3f3f;
+}
+
+.divider span {
+  padding: 0 10px;
+}
+
+.authModal :global(.ant-modal-header) {
+  background: transparent;
+  border-bottom: none;
+  padding: 20px 24px 0 24px;
+}
+
+.authModal :global(.ant-modal-title) {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.authModal :global(.ant-modal-close) {
+  top: 10px;
+  right: 10px;
+  color: white;
+}
+
+.authModalContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center !important;
+}
+
+.authModalButton {
+  width: 240px;
+  height: 46px !important;
+  background: #2f2f2f !important;
+  border: 1px solid #404040 !important;
+  color: white !important;
+  border-radius: 10px !important;
+  font-weight: 500;
+  font-size: 1em;
+
+  display: grid !important;
+  grid-template-columns: 10% 90%;
+  align-items: center;
+}
+.authModalButton :global(.ant-btn-icon) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.authModalButton span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.authModalIcon {
+  width: 18px;
+  height: 18px;
+}
+.authModalButton:hover { background-color: #3c3a3a !important; }
+.authModalSubtitle {
+  color: #9ca3af;
+  font-size: 13px;
+
+  text-align: left;
+  width: 100%;
+}
+.authModalContent {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+}

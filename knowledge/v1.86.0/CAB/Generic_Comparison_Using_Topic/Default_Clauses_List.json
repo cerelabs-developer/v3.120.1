@@ -1,0 +1,80 @@
+{
+  "C_016": {
+    "Questions": [
+      {
+        "Topic": "Term of the Trust",
+        "Document_Level_Question": [
+          "give all points mention in the document for term of trust?",
+          "What is mentioned in the document for Term of the trust?"
+        ],
+        "Comparison_Question": "Compare the 'Term of the Trust' clause in the term sheet and the trust deed. Highlight only the discrepancy or ambiguity from that clause that can be detrimental to the interests of the beneficiaries. Give point wise list of discrepancies along with headings. keep it under 150 words."
+      },
+      {
+        "Topic": "Lineal Descendant and Child",
+        "Document_Level_Question": [
+          "What is mentioned in the document on lineal descendant?",
+          "How can the beneficiary be delayed from getting the trust ignore term realated to 'Excluded Person'?"
+        ],
+        "Comparison_Question": "Compare the 'Lineal Descendant and Child' clause in the term sheet and the trust deed. Highlight only the discrepancy or ambiguity that can be detrimental to the interests of the beneficiaries. Give point wise list of discrepancies along with headings. While comparing do no include the comparison for 'Excluded Person' term. Keep the response under 150 words"
+      },
+      {
+        "Topic": "Excluded Person",
+        "Document_Level_Question": [
+          "What is mentioned in the document about excluded person?"
+        ],
+        "Comparison_Question": "Compare the 'Excluded Person' clause in the term sheet and the trust deed. highlight only discrepancy or ambiguity that can be detrimental to the interests of the beneficiaries. Give point wise list of discrepancies along with headings. keep the comparison under 150 words."
+      }
+    ],
+    "Headings": ["Sr No.", "Clause", "Inconsistency"]
+  },
+  "C_017": {
+    "Questions": [
+      {
+        "Topic": "Inspection",
+        "Document_Level_Question": [
+          "What information is provided on the 'Inspection' clause keep?"
+        ],
+        "Comparison_Question": "You are provided with the material for the 'Inspection' clause from two different documents. Identify the differences between them. Give point wise list of differences along with headings & document name. keep the output under 50 words."
+      },
+      {
+        "Topic": "Intellectual Property Rights",
+        "Document_Level_Question": [
+          "What information is provided on the 'Intellectual Property Rights' clause keep?"
+        ],
+        "Comparison_Question": "You are provided with the material for the 'Intellectual Property Rights' clause from two different documents. Identify the differences between them & give only that point in response which is different along with headings. keep the output under 50 words."
+      },
+      {
+        "Topic": "Subcontractor",
+        "Document_Level_Question": [
+          "What information is provided on the 'Subcontractor' clause keep?"
+        ],
+        "Comparison_Question": "You are provided with the material for the 'Subcontractor' clause from two different documents. Identify the differences between them.  Give point wise list of differences along with headings. keep the output under 50 words."
+      }
+    ],
+    "Headings": ["Sr No.", "Clause", "Difference"]
+  },
+  "C_018": {
+    "Questions": [
+      {
+        "Topic": "Per Unit Price",
+        "Document_Level_Question": ["What is the per unit price?"],
+        "Comparison_Question": "You are provided with the per unit prices from two documents. List the per unit prices that differ between the two files and present the output in a bullet points format, each separated by a new line."
+      },
+      {
+        "Topic": "Stability Test Amount",
+        "Document_Level_Question": [
+          "What is the stability test amount mentioned?"
+        ],
+        "Comparison_Question": "You are provided with the stability test amounts from two documents. Identify the test amounts that differ between the two files, considering the individual testing components. Present the output in a bullet points format, each separated by a new line."
+      },
+      {
+        "Topic": "Termination due to Market Conditions",
+        "Document_Level_Question": [
+          "What is 'Termination due to Market Conditions' clause?"
+        ],
+        "Comparison_Question": "You are provided with the material for the 'Termination due to Market Conditions' clause from two documents. Explain only the differences in the clause between the two documents. Provide the output in bullet points along with headings, each separated by a new line."
+      }
+    ],
+    "Headings": ["Sr. No.", "Key Point", "Difference"]
+  }
+}

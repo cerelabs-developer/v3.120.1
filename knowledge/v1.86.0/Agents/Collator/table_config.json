@@ -1,0 +1,30 @@
+{
+  "tableButtons": {
+    "1": {
+      "type": "Button",
+      "iconRelativePath": "Agents/Collator/images/view.png",
+      "title": "Input document",
+      "dependent_usecase_code": []
+    },
+    "2": {
+      "type": "Button",
+      "iconRelativePath": "Agents/Collator/images/information.png",
+      "title": "Document details",
+      "dependent_usecase_code": []
+    },
+    "3": {
+      "type": "Button",
+      "iconRelativePath": "Agents/Collator/images/delete.png",
+      "title": "Delete",
+      "dependent_usecase_code": []
+    },
+    "4": {
+      "type": "Button",
+      "iconRelativePath": "Agents/Collator/images/link.png",
+      "title": "Open document browser",
+      "dependent_usecase_code": ["SEG", "IDX"]
+    }
+  },
+  "statusDependentUsecaseCode": ["SEG", "IDX", "FactEr"],
+  "statusDependentUsecaseCodeForExcel": ["SEG", "IDX", "FactEr"]
+}

@@ -1,0 +1,121 @@
+{
+  "BotOutput": {
+    "Other": [
+      {
+        "module_name": "metric_consumption_output",
+        "class_name": "MetricConsumptionOutput",
+        "order": 1
+      }
+    ],
+    "pdf": [
+      {
+        "module_name": "cab_pdf_output_lambda",
+        "class_name": "CABPdfOutputLambda",
+        "order": 1
+      },
+      {
+        "module_name": "update_content_details_lambda",
+        "class_name": "UpdateContentDetailsLambda",
+        "order": 2
+      }
+    ],
+    "qna": [
+      {
+        "module_name": "cab_qna_output_lambda",
+        "class_name": "CABQnaOutputLambda",
+        "order": 1
+      },
+      {
+        "module_name": "update_content_details_lambda",
+        "class_name": "UpdateContentDetailsLambda",
+        "order": 2
+      }
+    ],
+    "docx": [
+      {
+        "module_name": "cab_doc_output_lambda",
+        "class_name": "CABDocOutputLambda",
+        "order": 1
+      },
+      {
+        "module_name": "update_content_details_lambda",
+        "class_name": "UpdateContentDetailsLambda",
+        "order": 2
+      }
+    ],
+    "xlsx": [
+      {
+        "module_name": "cab_xls_output_for_canara_robeco_lambda",
+        "class_name": "CABXlsOutputForCanaraRobecoLambda",
+        "order": 1
+      },
+      {
+        "module_name": "update_content_details_lambda",
+        "class_name": "UpdateContentDetailsLambda",
+        "order": 2
+      }
+    ],
+    "png": [
+      {
+        "module_name": "cab_png_output_lambda",
+        "class_name": "CABPngOutputLambda",
+        "order": 1
+      },
+      {
+        "module_name": "update_content_details_lambda",
+        "class_name": "UpdateContentDetailsLambda",
+        "order": 2
+      }
+    ],
+    "file": [
+      {
+        "module_name": "cab_generate_content_data_lambda",
+        "class_name": "CABGenerateContentDataLambda",
+        "order": 1
+      },
+      {
+        "module_name": "update_content_details_lambda",
+        "class_name": "UpdateContentDetailsLambda",
+        "order": 2
+      }
+    ],
+    "progressbar": [
+      {
+        "module_name": "cab_progressbar_output_lambda",
+        "class_name": "CABProgressBarOutputLambda",
+        "order": 1
+      },
+      {
+        "module_name": "update_content_details_lambda",
+        "class_name": "UpdateContentDetailsLambda",
+        "order": 2
+      },
+      {
+        "module_name": "cab_xls_output_for_canara_robeco_lambda",
+        "class_name": "CABXlsOutputForCanaraRobecoLambda",
+        "order": 3
+      },
+      {
+        "module_name": "update_content_details_lambda",
+        "class_name": "UpdateContentDetailsLambda",
+        "order": 4
+      }
+    ],
+    "json": [
+      {
+        "module_name": "cab_json_output_lambda",
+        "class_name": "CabJsonOutputLambda",
+        "order": 1
+      }
+    ]
+  },
+  "CustomOutput": {
+    "Other": [
+      {
+        "module_name": "cab_custom_output_lambda",
+        "class_name": "CABCustomOutputLambda",
+        "order": 1
+      }
+    ]
+  }
+}

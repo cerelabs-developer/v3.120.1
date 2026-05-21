@@ -1,0 +1,3622 @@
+{
+  "Generic_Segmentation": {
+    "pdf": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "docx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_docx_parser_lambda",
+              "class_name": "SEGDocxParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_docx_parser_lambda",
+              "class_name": "SEGDocxParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "html": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_html_parser_lambda",
+              "class_name": "SEGHtmlParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_html_parser_lambda",
+              "class_name": "SEGHtmlParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "txt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_text_parser_lambda",
+              "class_name": "SEGTextParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_text_parser_lambda",
+              "class_name": "SEGTextParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "pptx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pptx_parser_lambda",
+              "class_name": "SEGPptxParserLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "ppt_structural_parser_lambda",
+              "class_name": "PPTStructuralParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "ppt_semantic_parser_lambda",
+              "class_name": "PPTSemanticParserLambda",
+              "order": 2
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_crt_and_snt_parser_lambda",
+              "class_name": "SEGPptCRTAndSNTParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pptx_parser_lambda",
+              "class_name": "SEGPptxParserLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "ppt_structural_parser_lambda",
+              "class_name": "PPTStructuralParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "ppt_semantic_parser_lambda",
+              "class_name": "PPTSemanticParserLambda",
+              "order": 2
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_crt_and_snt_parser_lambda",
+              "class_name": "SEGPptCRTAndSNTParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "doc": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "doc_to_docx_lambda",
+              "class_name": "DOCToDOCXConversionLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_docx_parser_lambda",
+              "class_name": "SEGDocxParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "doc_to_docx_lambda",
+              "class_name": "DOCToDOCXConversionLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_docx_parser_lambda",
+              "class_name": "SEGDocxParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ]
+    },
+    "ppt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "ppt_to_pptx_lambda",
+              "class_name": "PPTToPPTXConversionLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pptx_parser_lambda",
+              "class_name": "SEGPptxParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "ppt_to_pptx_lambda",
+              "class_name": "PPTToPPTXConversionLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pptx_parser_lambda",
+              "class_name": "SEGPptxParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ]
+    },
+    "PDF": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "xml": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_snt_parser_lambda",
+              "class_name": "SEGSNTParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_preview_content_lambda",
+              "class_name": "SEGPreviewContentLambda",
+              "order": 2
+            },
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 3
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_snt_parser_lambda",
+              "class_name": "SEGSNTParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_preview_content_lambda",
+              "class_name": "SEGPreviewContentLambda",
+              "order": 2
+            },
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Pagewise_Segmentation": {
+    "pdf": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "docx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_docx_parser_lambda",
+              "class_name": "SEGDocxParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_docx_parser_lambda",
+              "class_name": "SEGDocxParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "txt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_text_parser_lambda",
+              "class_name": "SEGTextParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_text_parser_lambda",
+              "class_name": "SEGTextParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "html": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_html_parser_lambda",
+              "class_name": "SEGHtmlParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_html_parser_lambda",
+              "class_name": "SEGHtmlParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "pptx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pptx_parser_lambda",
+              "class_name": "SEGPptxParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "fuzzy_wuzzy_metadata_extraction_lambda",
+              "class_name": "FuzzyWuzzyMetadataExtractionLambda",
+              "order": 2
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "ppt_structural_parser_lambda",
+              "class_name": "PPTStructuralParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "ppt_semantic_parser_lambda",
+              "class_name": "PPTSemanticParserLambda",
+              "order": 2
+            },
+            {
+              "module_name": "fuzzy_wuzzy_metadata_extraction_lambda",
+              "class_name": "FuzzyWuzzyMetadataExtractionLambda",
+              "order": 3
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_crt_and_snt_parser_lambda",
+              "class_name": "SEGPptCRTAndSNTParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "fuzzy_wuzzy_metadata_extraction_lambda",
+              "class_name": "FuzzyWuzzyMetadataExtractionLambda",
+              "order": 2
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pptx_parser_lambda",
+              "class_name": "SEGPptxParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "fuzzy_wuzzy_metadata_extraction_lambda",
+              "class_name": "FuzzyWuzzyMetadataExtractionLambda",
+              "order": 2
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "ppt_structural_parser_lambda",
+              "class_name": "PPTStructuralParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "ppt_semantic_parser_lambda",
+              "class_name": "PPTSemanticParserLambda",
+              "order": 2
+            },
+            {
+              "module_name": "fuzzy_wuzzy_metadata_extraction_lambda",
+              "class_name": "FuzzyWuzzyMetadataExtractionLambda",
+              "order": 3
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_crt_and_snt_parser_lambda",
+              "class_name": "SEGPptCRTAndSNTParserLambda",
+              "order": 2
+            },
+            {
+              "module_name": "fuzzy_wuzzy_metadata_extraction_lambda",
+              "class_name": "FuzzyWuzzyMetadataExtractionLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "odt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_odt_parser_lambda",
+              "class_name": "SEGODTParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_preview_content_lambda",
+              "class_name": "SEGPreviewContentLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_odt_parser_lambda",
+              "class_name": "SEGODTParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_preview_content_lambda",
+              "class_name": "SEGPreviewContentLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ]
+    },
+    "doc": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "doc_to_docx_lambda",
+              "class_name": "DOCToDOCXConversionLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_docx_parser_lambda",
+              "class_name": "SEGDocxParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "doc_to_docx_lambda",
+              "class_name": "DOCToDOCXConversionLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_docx_parser_lambda",
+              "class_name": "SEGDocxParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ]
+    },
+    "ppt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "ppt_to_pptx_lambda",
+              "class_name": "PPTToPPTXConversionLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pptx_parser_lambda",
+              "class_name": "SEGPptxParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "ppt_to_pptx_lambda",
+              "class_name": "PPTToPPTXConversionLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pptx_parser_lambda",
+              "class_name": "SEGPptxParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ]
+    },
+    "PDF": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "xml": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_snt_parser_lambda",
+              "class_name": "SEGSNTParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_preview_content_lambda",
+              "class_name": "SEGPreviewContentLambda",
+              "order": 2
+            },
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 3
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_snt_parser_lambda",
+              "class_name": "SEGSNTParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_preview_content_lambda",
+              "class_name": "SEGPreviewContentLambda",
+              "order": 2
+            },
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Excel_Ingention": {
+    "xlsx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_xlsx_parser_lambda",
+              "class_name": "SEGXlsxParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_xlsx_parser_lambda",
+              "class_name": "SEGXlsxParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "csv": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_xlsx_parser_lambda",
+              "class_name": "SEGXlsxParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_xlsx_parser_lambda",
+              "class_name": "SEGXlsxParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Upload_File_For_RAG": {
+    "pdf": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "docx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_docx_parser_lambda",
+              "class_name": "SEGDocxParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_docx_parser_lambda",
+              "class_name": "SEGDocxParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "txt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_text_parser_lambda",
+              "class_name": "SEGTextParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_text_parser_lambda",
+              "class_name": "SEGTextParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "html": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_html_parser_lambda",
+              "class_name": "SEGHtmlParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_html_parser_lambda",
+              "class_name": "SEGHtmlParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "pptx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pptx_parser_lambda",
+              "class_name": "SEGPptxParserLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "ppt_structural_parser_lambda",
+              "class_name": "PPTStructuralParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "ppt_semantic_parser_lambda",
+              "class_name": "PPTSemanticParserLambda",
+              "order": 2
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_crt_and_snt_parser_lambda",
+              "class_name": "SEGPptCRTAndSNTParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pptx_parser_lambda",
+              "class_name": "SEGPptxParserLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "ppt_structural_parser_lambda",
+              "class_name": "PPTStructuralParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "ppt_semantic_parser_lambda",
+              "class_name": "PPTSemanticParserLambda",
+              "order": 2
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_crt_and_snt_parser_lambda",
+              "class_name": "SEGPptCRTAndSNTParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "odt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_odt_parser_lambda",
+              "class_name": "SEGODTParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_preview_content_lambda",
+              "class_name": "SEGPreviewContentLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_odt_parser_lambda",
+              "class_name": "SEGODTParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_preview_content_lambda",
+              "class_name": "SEGPreviewContentLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ]
+    },
+    "doc": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "doc_to_docx_lambda",
+              "class_name": "DOCToDOCXConversionLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_docx_parser_lambda",
+              "class_name": "SEGDocxParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "doc_to_docx_lambda",
+              "class_name": "DOCToDOCXConversionLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_docx_parser_lambda",
+              "class_name": "SEGDocxParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ]
+    },
+    "ppt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "ppt_to_pptx_lambda",
+              "class_name": "PPTToPPTXConversionLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pptx_parser_lambda",
+              "class_name": "SEGPptxParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "ppt_to_pptx_lambda",
+              "class_name": "PPTToPPTXConversionLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pptx_parser_lambda",
+              "class_name": "SEGPptxParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ]
+    },
+    "PDF": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "xml": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_snt_parser_lambda",
+              "class_name": "SEGSNTParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_preview_content_lambda",
+              "class_name": "SEGPreviewContentLambda",
+              "order": 2
+            },
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 3
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_snt_parser_lambda",
+              "class_name": "SEGSNTParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_preview_content_lambda",
+              "class_name": "SEGPreviewContentLambda",
+              "order": 2
+            },
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 3
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "SOP_Hygiene_Check": {
+    "pdf": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "docx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_docx_parser_lambda",
+              "class_name": "SEGDocxParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_docx_parser_lambda",
+              "class_name": "SEGDocxParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "txt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_text_parser_lambda",
+              "class_name": "SEGTextParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_text_parser_lambda",
+              "class_name": "SEGTextParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "html": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_html_parser_lambda",
+              "class_name": "SEGHtmlParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_html_parser_lambda",
+              "class_name": "SEGHtmlParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "pptx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pptx_parser_lambda",
+              "class_name": "SEGPptxParserLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "ppt_structural_parser_lambda",
+              "class_name": "PPTStructuralParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "ppt_semantic_parser_lambda",
+              "class_name": "PPTSemanticParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pptx_parser_lambda",
+              "class_name": "SEGPptxParserLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "ppt_structural_parser_lambda",
+              "class_name": "PPTStructuralParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "ppt_semantic_parser_lambda",
+              "class_name": "PPTSemanticParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ]
+    },
+    "odt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_odt_parser_lambda",
+              "class_name": "SEGODTParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_preview_content_lambda",
+              "class_name": "SEGPreviewContentLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_odt_parser_lambda",
+              "class_name": "SEGODTParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_preview_content_lambda",
+              "class_name": "SEGPreviewContentLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Training_Assessment_Sheet": {
+    "pdf": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "docx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_docx_parser_lambda",
+              "class_name": "SEGDocxParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_docx_parser_lambda",
+              "class_name": "SEGDocxParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "txt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_text_parser_lambda",
+              "class_name": "SEGTextParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_text_parser_lambda",
+              "class_name": "SEGTextParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "html": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_html_parser_lambda",
+              "class_name": "SEGHtmlParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_html_parser_lambda",
+              "class_name": "SEGHtmlParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "pptx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pptx_parser_lambda",
+              "class_name": "SEGPptxParserLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "ppt_structural_parser_lambda",
+              "class_name": "PPTStructuralParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "ppt_semantic_parser_lambda",
+              "class_name": "PPTSemanticParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pptx_parser_lambda",
+              "class_name": "SEGPptxParserLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "ppt_structural_parser_lambda",
+              "class_name": "PPTStructuralParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "ppt_semantic_parser_lambda",
+              "class_name": "PPTSemanticParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ]
+    },
+    "odt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_odt_parser_lambda",
+              "class_name": "SEGODTParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_preview_content_lambda",
+              "class_name": "SEGPreviewContentLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_odt_parser_lambda",
+              "class_name": "SEGODTParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_preview_content_lambda",
+              "class_name": "SEGPreviewContentLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "SOP_Guideline_Check": {
+    "pdf": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "docx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_docx_parser_lambda",
+              "class_name": "SEGDocxParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_docx_parser_lambda",
+              "class_name": "SEGDocxParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "txt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_text_parser_lambda",
+              "class_name": "SEGTextParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_text_parser_lambda",
+              "class_name": "SEGTextParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "html": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_html_parser_lambda",
+              "class_name": "SEGHtmlParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_html_parser_lambda",
+              "class_name": "SEGHtmlParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "pptx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pptx_parser_lambda",
+              "class_name": "SEGPptxParserLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "ppt_structural_parser_lambda",
+              "class_name": "PPTStructuralParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "ppt_semantic_parser_lambda",
+              "class_name": "PPTSemanticParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pptx_parser_lambda",
+              "class_name": "SEGPptxParserLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "ppt_structural_parser_lambda",
+              "class_name": "PPTStructuralParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "ppt_semantic_parser_lambda",
+              "class_name": "PPTSemanticParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ]
+    },
+    "odt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_odt_parser_lambda",
+              "class_name": "SEGODTParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_preview_content_lambda",
+              "class_name": "SEGPreviewContentLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_odt_parser_lambda",
+              "class_name": "SEGODTParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_preview_content_lambda",
+              "class_name": "SEGPreviewContentLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Responsibility_Extracts": {
+    "pdf": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "docx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_docx_parser_lambda",
+              "class_name": "SEGDocxParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_docx_parser_lambda",
+              "class_name": "SEGDocxParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "txt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_text_parser_lambda",
+              "class_name": "SEGTextParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_text_parser_lambda",
+              "class_name": "SEGTextParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "html": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_html_parser_lambda",
+              "class_name": "SEGHtmlParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_html_parser_lambda",
+              "class_name": "SEGHtmlParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "pptx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pptx_parser_lambda",
+              "class_name": "SEGPptxParserLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "ppt_structural_parser_lambda",
+              "class_name": "PPTStructuralParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "ppt_semantic_parser_lambda",
+              "class_name": "PPTSemanticParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pptx_parser_lambda",
+              "class_name": "SEGPptxParserLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "ppt_structural_parser_lambda",
+              "class_name": "PPTStructuralParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "ppt_semantic_parser_lambda",
+              "class_name": "PPTSemanticParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ]
+    },
+    "odt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_odt_parser_lambda",
+              "class_name": "SEGODTParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_preview_content_lambda",
+              "class_name": "SEGPreviewContentLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_odt_parser_lambda",
+              "class_name": "SEGODTParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_preview_content_lambda",
+              "class_name": "SEGPreviewContentLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Analyse_Contract": {
+    "pdf": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "docx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_docx_parser_lambda",
+              "class_name": "SEGDocxParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_docx_parser_lambda",
+              "class_name": "SEGDocxParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "txt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_text_parser_lambda",
+              "class_name": "SEGTextParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_text_parser_lambda",
+              "class_name": "SEGTextParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "html": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_html_parser_lambda",
+              "class_name": "SEGHtmlParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_html_parser_lambda",
+              "class_name": "SEGHtmlParserLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "pptx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pptx_parser_lambda",
+              "class_name": "SEGPptxParserLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "ppt_structural_parser_lambda",
+              "class_name": "PPTStructuralParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "ppt_semantic_parser_lambda",
+              "class_name": "PPTSemanticParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pptx_parser_lambda",
+              "class_name": "SEGPptxParserLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "ppt_structural_parser_lambda",
+              "class_name": "PPTStructuralParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "ppt_semantic_parser_lambda",
+              "class_name": "PPTSemanticParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ]
+    },
+    "odt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_odt_parser_lambda",
+              "class_name": "SEGODTParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_preview_content_lambda",
+              "class_name": "SEGPreviewContentLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_odt_parser_lambda",
+              "class_name": "SEGODTParserLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_preview_content_lambda",
+              "class_name": "SEGPreviewContentLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pdf_parser_lambda",
+              "class_name": "SEGPdfParserLambda",
+              "order": 2
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "role": "system",
+    "content": "You have the material containing the clauses and the information for the clauses from term sheet and trust deed. You have to compare the clause in the term sheet and the clause in the trust deed and highlight any discrepancy or ambiguity that can be detrimental to the interests of the beneficiaries. Present this as a table with a Sr no, clause and Inconsistency. Do not mention any specific section names or numbers in the output."
+  },
+  {
+    "role": "user",
+    "content": "{CHUNK}"
+  }
+]

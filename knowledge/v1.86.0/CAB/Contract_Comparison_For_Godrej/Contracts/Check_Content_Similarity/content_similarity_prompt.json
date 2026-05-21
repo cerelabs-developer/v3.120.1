@@ -1,0 +1,10 @@
+[
+    {
+      "role": "system",
+      "content": "You will be provided with two text. Your job is to compare and see whether the two text are similar or not. If they are similar give the output as True and if they are not similar give the output as False."
+    },
+    {
+      "role": "user",
+      "content": "{CHUNK}"
+    }
+  ]

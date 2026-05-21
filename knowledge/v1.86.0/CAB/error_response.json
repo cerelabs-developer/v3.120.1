@@ -1,0 +1,57 @@
+{
+  "C_001": {
+    "Error_response_Information": {
+      "Error_response_message": "We regret to inform you that we are currently unable to generate answers of your questions the requested document. Kindly try again later or after some time. We apologize for any inconvenience this may cause and appreciate your understanding."
+    }
+  },
+  "C_002": {
+    "Error_response_Information": {
+      "Error_response_message": "We regret to inform you that we are currently unable to generate answers of your questions the requested document. Kindly try again later or after some time. We apologize for any inconvenience this may cause and appreciate your understanding."
+    }
+  },
+  "C_003": {
+    "Error_response_Information": {
+      "Error_response_message": "We regret to inform you that we are currently unable to generate the comparison for the requested document. Kindly try again later or after some time. We apologize for any inconvenience this may cause and appreciate your understanding."
+    }
+  },
+  "C_004": {
+    "Error_response_Information": {
+      "Error_response_message": "We regret to inform you that we are currently unable to generate the comparison for the requested document. Kindly try again later or after some time. We apologize for any inconvenience this may cause and appreciate your understanding."
+    }
+  },
+  "C_007": {
+    "Error_response_Information": {
+      "Error_response_message": "We regret to inform you that we are currently unable to generate answers of your questions the requested document. Kindly try again later or after some time. We apologize for any inconvenience this may cause and appreciate your understanding."
+    }
+  },
+  "C_008": {
+    "Error_response_Information": {
+      "Error_response_message": "We regret to inform you that we are currently unable to generate output for your query. Kindly try again later or after some time. We apologize for any inconvenience this may cause and appreciate your understanding."
+    }
+  },
+  "C_009": {
+    "Error_response_Information": {
+      "Error_response_message": "We regret to inform you that we are currently unable to generate answers of your questions on the requested document. Kindly try again later or after some time. We apologize for any inconvenience this may cause and appreciate your understanding."
+    }
+  },
+  "C_010": {
+    "Error_response_Information": {
+      "Error_response_message": "We regret to inform you that we are currently unable to generate answers of your questions the requested document. Kindly try again later or after some time. We apologize for any inconvenience this may cause and appreciate your understanding."
+    }
+  },
+  "C_014": {
+    "Error_response_Information": {
+      "Error_response_message": "We regret to inform you that we are currently unable to generate organizational chart. Kindly try again later or after some time. We apologize for any inconvenience this may cause and appreciate your understanding."
+    }
+  },
+  "C_020": {
+    "Error_response_Information": {
+      "Error_response_message": "We regret to inform you that we are currently unable to generate answers of your questions the requested document. Kindly try again later or after some time. We apologize for any inconvenience this may cause and appreciate your understanding."
+    }
+  },
+  "C_049": {
+    "Error_response_Information": {
+      "Error_response_message": "We regret to inform you that we are currently unable to compare the given contracts. Kindly try again later or after some time. We apologize for any inconvenience this may cause and appreciate your understanding."
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "4001": {
+    "error_code": 4001,
+    "http_error_code": 200,
+    "error_message": "Property not found",
+    "error_description": "Property not found in llm and websearch.",
+    "exception": "PropertyNotFoundError",
+    "error_response_message": "We regret to inform you that no property found."
+  },
+  "3002": {
+    "error_code": 3002,
+    "http_error_code": 200,
+    "error_message": "Built-in System Error",
+    "error_description": "An builtin system error occurred.",
+    "exception": "InternalServerError",
+    "error_response_message": "An unexpected error occurred. Please contact support."
+  }
+}

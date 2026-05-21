@@ -1,0 +1,47 @@
+{
+    "O01": {
+      "module_name": "feb_classify_concepts_as_topics_for_content_generation_lambda",
+      "class_name": "FEBClassifyConceptsAsTopicsForContentGenerationLambda"
+    },
+    "C01": {
+      "module_name": "feb_classify_concepts_as_topics_for_content_generation_lambda",
+      "class_name": "FEBClassifyConceptsAsTopicsForContentGenerationLambda"
+    },
+    "L01": {
+      "module_name": "feb_classify_concepts_as_topics_for_content_generation_lambda",
+      "class_name": "FEBClassifyConceptsAsTopicsForContentGenerationLambda"
+    },
+    "AN01": {
+      "module_name": "feb_classify_concepts_as_topics_for_content_generation_lambda",
+      "class_name": "FEBClassifyConceptsAsTopicsForContentGenerationLambda"
+    },
+    "R01": {
+      "module_name": "feb_classify_concepts_as_topics_for_content_generation_lambda",
+      "class_name": "FEBClassifyConceptsAsTopicsForContentGenerationLambda"
+    },
+    "P01": {
+      "module_name": "feb_classify_concepts_as_topics_for_content_generation_lambda",
+      "class_name": "FEBClassifyConceptsAsTopicsForContentGenerationLambda"
+    },
+    "E01": {
+        "module_name": "feb_classify_concepts_as_topics_for_content_generation_lambda",
+        "class_name": "FEBClassifyConceptsAsTopicsForContentGenerationLambda"
+    },
+    "S01": {
+      "module_name": "feb_classify_concepts_as_topics_for_content_generation_lambda",
+      "class_name": "FEBClassifyConceptsAsTopicsForContentGenerationLambda"
+    },
+    "SNT001": {
+      "module_name": "feb_classify_concepts_as_topics_for_content_generation_lambda",
+      "class_name": "FEBClassifyConceptsAsTopicsForContentGenerationLambda"
+    },
+    "CRT001": {
+      "module_name": "feb_classify_concepts_as_topics_for_content_generation_lambda",
+      "class_name": "FEBClassifyConceptsAsTopicsForContentGenerationLambda"
+    },
+    "CRTSNT001":{
+       "module_name": "feb_classify_concepts_as_topics_for_content_generation_lambda",
+      "class_name": "FEBClassifyConceptsAsTopicsForContentGenerationLambda"
+    }
+}
+  

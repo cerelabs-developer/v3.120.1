@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome</title>
+    <script language="javascript" type="text/javascript">
+      var val = 35;
+
+      function display() {
+        // alert("hello");
+        const referralTokenValue = 123456789;
+        const referralLinks = document.querySelectorAll("a.-js-referral-link");
+        for (let a of referralLinks) {
+          const url = new URL(a.href);
+          url.searchParams.set("UH_Id", referralTokenValue);
+          a.href = url.toString();
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <h1>ID : $Id</h1>
+    <!-- <a href="http://www.youtube.com" target="_blank">http://www.youtube.com</a>
+    <hr />
+    <a href="http://localhost/cerelabs/client.php?UH_Id=10">Click here</a>
+    <hr />
+    Link to
+    <a
+      href="http://localhost/cerelabs/client.php"
+      onclick="location.href=this.href+'?UH_Id='+val;return false;"
+    >
+      Local
+    </a>
+    <hr />
+    Link to
+    <a
+      href="https://www.google.com/"
+      onclick="location.href=this.href+'?UH_Id='+val;return false;"
+    >
+      Google
+    </a>
+    <hr />
+    <a
+      href="http://localhost/cerelabs/client.php"
+      class="-js-referral-link"
+      onclick="display()"
+      >Get Started</a
+    > -->
+    <hr />
+    <a href="$verification">CII</a>
+    <br />
+    $verification
+  </body>
+</html>

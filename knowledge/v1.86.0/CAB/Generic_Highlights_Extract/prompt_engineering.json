@@ -1,0 +1,16 @@
+{
+  "PromptEngineering": [
+    {
+      "Prompt": [
+        {
+          "PromptCode": "H_001",
+          "SystemMessage": "[{\"role\":\"system\",\"content\":\"Rewrite this text in summarized form. Remove all duplicate words and lines while maintaining the order of appearance. Provide the result as a clean list of unique lines. Please output the unique lines in the same order they first appeared.\"},{\"role\":\"user\",\"content\":\"**user_message**\"}]"
+        },
+        {
+          "PromptCode": "H_002",
+          "SystemMessage": "[{\"role\":\"system\",\"content\":\"Remove any duplicate sentences and redundant data from the provided text, summarize it, and list the key points one below another in bullet points.\"},{\"role\":\"user\",\"content\":\"**user_message**\"}]"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "PromptEngineering": [
+    {
+      "PromptCode": "C_016",
+      "PromptAnswerFilename": "Coverage Delta Report",
+      "PromptAnswerFileFormat": "pdf",
+      "PromptResponse": "Ensuring alignment between the term sheet and the auto-generated trust deed to verify comprehensive term coverage."
+    },
+    {
+      "PromptCode": "C_018",
+      "PromptAnswerFilename": "Version Comparison Report",
+      "PromptAnswerFileFormat": "pdf",
+      "PromptResponse": "Presenting the comparison between different version of document"
+    },
+    {
+      "PromptCode": "C_017",
+      "PromptAnswerFilename": "Deviation Report",
+      "PromptAnswerFileFormat": "pdf",
+      "PromptResponse": "Presenting deviation from standard template"
+    }
+  ]
+}

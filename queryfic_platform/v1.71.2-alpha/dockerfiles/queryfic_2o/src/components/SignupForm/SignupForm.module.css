@@ -1,0 +1,168 @@
+/* Main Form Wrapper */
+.signupForm {
+  width: 100%;
+}
+
+/* Input Field */
+.signupInput {
+  height: 40px;
+  background: #1f1f1f !important;
+  border: 1px solid #3a3a3a !important;
+  border-radius: 10px;
+  color: #ffffff !important;
+  font-size: 0.72rem;
+  padding: 0 14px;
+}
+
+/* Placeholder */
+.signupInput::placeholder {
+  color: #9ca3af;
+}
+
+/* Focus */
+.signupInput:focus {
+  box-shadow: 0 0 0 1000px #1f1f1f inset !important;
+}
+
+.signupText{
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
+/* =========================
+   AUTOFILL FIX
+========================= */
+
+.signupInput:-webkit-autofill,
+.signupInput:-webkit-autofill:hover,
+.signupInput:-webkit-autofill:focus,
+.signupInput:-webkit-autofill:active {
+  -webkit-text-fill-color: #ffffff !important;
+  -webkit-box-shadow: 0 0 0 1000px #1f1f1f inset !important;
+  box-shadow: 0 0 0 1000px #1f1f1f inset !important;
+  color: #ffffff !important;
+  background-color: #1f1f1f !important;
+  caret-color: #ffffff !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+
+/* Ant Design input autofill */
+.ant-input.signupInput:-webkit-autofill,
+.ant-input.signupInput:-webkit-autofill:hover,
+.ant-input.signupInput:-webkit-autofill:focus {
+  -webkit-text-fill-color: #ffffff !important;
+  -webkit-box-shadow: 0 0 0 1000px #1f1f1f inset !important;
+}
+
+/* Password wrapper autofill */
+.ant-input-affix-wrapper .ant-input.signupInput:-webkit-autofill {
+  -webkit-text-fill-color: #ffffff !important;
+  -webkit-box-shadow: 0 0 0 1000px #1f1f1f inset !important;
+}
+
+/* Firefox autofill */
+.signupInput:-moz-ui-valid {
+  box-shadow: 0 0 0 1000px #1f1f1f inset !important;
+  color: #ffffff !important;
+}
+
+/* =========================
+   ANT FORM STYLES
+========================= */
+
+/* Form label */
+.signupForm :global(.ant-form-item-label > label) {
+  color: #ffffff;
+}
+
+/* Validation error */
+.signupForm :global(.ant-form-item-explain-error) {
+  color: #ef4444;
+  font-size: 12px;
+  text-align: start;
+}
+
+/* Password icon */
+.signupForm :global(.ant-input-password-icon) {
+  color: #9ca3af !important;
+}
+
+.signupForm :global(.ant-input-password-icon:hover) {
+  color: #ffffff !important;
+}
+.signupButton{
+background-color: #303030 !important;
+font-size: 0.72rem;
+border-radius: 5px !important;
+box-shadow: 0 2px 0 rgba(5,145,255,0.1) !important;
+}
+.signinWithMSButton{
+    background-color: #303030 !important;
+font-size: 0.72rem;
+border-radius: 5px !important;
+ display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 8px;
+}
+.signupButton:hover{
+background-color: #3C3A3A !important;
+}
+.signinWithMSButton:hover{
+background-color: #3C3A3A !important;
+}
+
+
+.signupLink{
+    color: #546e7a;
+    cursor: pointer;
+    font-weight: 600;
+    margin-right: 20px;
+    font-size: 0.72rem;
+    text-align: right !important;
+    text-decoration: underline;
+}
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 14px 0;
+  color: #8b8b8b;
+  font-size: 11px;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #3a3a3a;
+}
+
+.divider span {
+  padding: 0 10px;
+}
+
+.buttonIcon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  display: block;
+}
+.accountSwitch {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.accountLink {
+  margin-left: 6px;
+  color: #e5e5e5;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.accountLink:hover {
+   color: #ffffff;
+
+}

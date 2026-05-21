@@ -1,0 +1,403 @@
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ===========================
+   Overlay
+=========================== */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  box-sizing: border-box;
+}
+
+/* ===========================
+   Modal
+=========================== */
+
+.modalContent {
+  background: #2b2b2b;
+  padding: 40px 30px 40px 30px;
+  border-radius: 10px;
+  width: 620px;
+  color: #fff;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+  animation: fadeInScale 0.2s ease-out;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modalContent h2 {
+  top: 0;
+  margin-bottom: 10px;
+  text-align: center;
+  color: white;
+  font-size: 18px;
+}
+
+/* ===========================
+   Form Layout
+=========================== */
+.formGroup {
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+}
+
+.formGroup p {
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+/* ===========================
+   Header / Title
+=========================== */
+.formTitle {
+  display: grid;
+  grid-template-columns: 8% 1fr;
+  align-items: center;
+  padding: 0;
+  font-size: x-large;
+}
+
+.taskIcon {
+  justify-self: center;
+  width: 22px;
+  height: 22px;
+  filter: brightness(0) invert(1);
+}
+
+.taskTitleText {
+  line-height: 1.3;
+  word-break: break-word;
+  white-space: normal;
+  text-align: start;
+  width: max-content;
+}
+
+/* ===========================
+   File Input
+=========================== */
+.fileInputWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 8px !important;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background: #2c2c2c;
+  color: white;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+  font-size: 13px;
+  position: relative;
+  cursor: pointer;
+  margin: 0 !important;
+}
+
+.fileBtn {
+  cursor: pointer;
+  color: currentColor;
+  font-weight: bold;
+  padding-left: 10px;
+}
+
+.fileName {
+  flex: 1;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* Hide native input */
+.fileInputWrapper input[type="file"] {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+/* ===========================
+   Inputs
+=========================== */
+.modalContent input,
+.modalContent select {
+  padding: 13px 8px;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background: #2c2c2c;
+  color: white;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+  font-size: 13px;
+}
+
+.modalContent input:focus,
+.modalContent select:focus {
+  outline: none;
+}
+
+/* ===========================
+   Actions
+=========================== */
+.formActions {
+  display: flex;
+  justify-content: space-evenly;
+  margin-top: 12px;
+}
+
+/* ===========================
+   Buttons
+=========================== */
+.cancelBtn,
+.submitBtn {
+  padding: 0.6rem 1.4rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.2s;
+}
+
+.cancelBtn {
+  background: #2e2e2e;
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.submitBtn {
+  background: #00c896;
+  color: white;
+}
+
+.submitBtn:hover {
+  background: #03a57d;
+}
+
+.cancelBtn:hover {
+  background: #383838;
+}
+
+/* ===========================
+   Error
+=========================== */
+.errorText {
+  color: #dcdbdb;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    "Helvetica Neue",
+    Arial,
+    sans-serif;
+  font-size: 13px;
+  margin: -5px 0 10px 0;
+  text-align: center;
+}
+
+/* ===========================
+   Divider
+=========================== */
+.dividerWhite {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.25);
+  margin: 24px 0;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+@media (max-width: 480px) {
+  .modalContent {
+    padding: 20px;
+  }
+
+  .modalContent h2 {
+    font-size: 18px;
+  }
+
+  .formActions {
+    flex-direction: column-reverse;
+    gap: 10px;
+  }
+
+  .cancelBtn,
+  .submitBtn {
+    width: 100%;
+  }
+}
+
+.formGroup label {
+  color: #acacac;
+  font-weight: 500;
+  font-size: 15px;
+  /* margin-bottom: 5px; */
+}
+
+.formGroup .required {
+  color: #ff4d4f;
+  margin: 0px 4px 0px 4px;
+  font-weight: 600;
+}
+
+.fileHint {
+  font-size: 0.9em;
+  color: #acacac;
+  margin-top: 5px;
+  margin-left: 5px;
+}
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 30px;
+}
+
+/* Radio row inline */
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.inlineLabel {
+  margin-right: 5px;
+  font-size: 14px;
+}
+
+/* Input */
+.formGroup {
+  margin-bottom: 20px;
+}
+
+.input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 4px;
+  border: none;
+  outline: none;
+}
+
+/* File */
+.fileWrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+  border: 1px solid rgb(68, 68, 68);
+  border-radius: 6px;
+  padding: 5px 8px;
+  color: rgb(119, 119, 119);
+}
+
+.fileBtn {
+  background: #444;
+  padding: 6px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Buttons */
+.actions {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+}
+
+.cancel {
+  background: #444;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+}
+
+.analyse {
+  background: #555;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+}
+
+.optionGroup {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  width: 170px;
+}
+
+.optionBtn {
+  flex: 1;
+  text-align: center;
+  padding: 10px 0;
+
+  background: #2f2f2f;
+  color: #fff;
+
+  border: 1px solid #2f2f2f; /* default black border */
+  border-radius: 6px;
+
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Hover */
+.optionBtn:hover {
+  background: #3a3a3a;
+}
+
+/* Selected */
+.selected {
+  border: 1px solid #fff; /* white border */
+  background: #383838;
+}

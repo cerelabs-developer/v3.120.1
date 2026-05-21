@@ -1,0 +1,60 @@
+code {
+  display: inline-block;
+  padding: 4px 8px;
+  background-color: #f0f0f0;
+  border-radius: 4px;
+  page-break-inside: avoid;
+  color: #333;
+  word-wrap: break-word;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 6rem 3rem;
+    @top-right {
+      content: element(header);
+    }
+    @bottom-left {
+      content: element(left-footer);
+    }
+    @bottom-right {
+      content: element(right-footer);
+    }
+  }
+  #header {
+    position: running(header);
+  }
+  .left-footer {
+    position: running(left-footer);
+    color: gray;
+    font-size: 14px;
+  }
+  .right-footer {
+    position: running(right-footer);
+    color: gray;
+    font-size: 14px;
+  }
+  img {
+    height: 3.5rem;
+  }
+  .right-footer img {
+    height: 1.1rem;
+  }
+  .left-footer img {
+    height: 1.1rem;
+  }
+  body {
+    margin: 0px;
+  }
+  table {
+    table-layout: fixed;
+    word-wrap: break-word;
+    border: 1px solid black; /* Add border for table outline */
+    border-collapse: collapse; /* Ensure borders are collapsed */
+  }
+  th,
+  td {
+    border: 1px solid black; /* Add border for table cells */
+  }
+}

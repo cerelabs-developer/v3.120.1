@@ -1,0 +1,30 @@
+{
+  "docx": {
+    "FileName": "Assessment Sheet - ",
+    "FileInformation": "Following is the assessment sheet for the selected SoP",
+    "ListOfQuestion": [
+      {
+        "Title": "Question Bank",
+        "AdditionalInfo": "Your string here",
+        "Prompt": "Based on the given Standard Operating Procedure (SOP), generate 10 multiple-choice questions that will assess the understanding of the steps and actions outlined in the PROCEDURE. The questions should be in the order of the process flow described in the SOP. Each question should have four answer choices, with only one correct answer. Indicate which choice is the correct answer. The question bank is used for training purposes so that the person will understand the procedure, so make sure to create relevant and procedure-centric questions. Do not add any questions that are not directly derived from the procedure. Use the exact title from the provided material without adding any additional words, prefix or suffixes, including 'SOP.'.   The output should be in the JSON format provided at the end. Ensure that the provided output is valid JSON and stays within the token limit, avoiding incomplete JSON as output.{\"Department\":\"Name of the department mentioned in the material provided to you\",\"Topic\":\"Title mnetioned in material\",\"ListOfQuestion\":[{\"Question\":\"who shall be validated as per the current version of applicable validation procedure.?\",\"Options\":[{\"1\":\"Head/Designee\",\"2\":\"System / Software\",\"3\":\"User\",\"4\":\"IT\"}],\"Correct Answer\":\"2) /System / Software\"}]}",
+        "Order": 1
+      }
+    ],
+    "DocumentTitle": "Assessment Sheet",
+    "InputNumberOfJSONQuestions":0.7
+  },
+  "pdf": {
+    "FileName": "Assessment Sheet - ",
+    "FileInformation": "Following is the assessment sheet for the selected SoP",
+    "ListOfQuestion": [
+      {
+        "Title": "Question Bank",
+        "AdditionalInfo": "Your string here",
+        "Prompt": "Based on the given Standard Operating Procedure (SOP), generate 10 multiple-choice questions that will assess the understanding of the steps and actions outlined in the PROCEDURE. The questions should be in the order of the process flow described in the SOP. Each question should have four answer choices, with only one correct answer. Indicate which choice is the correct answer. The question bank is used for training purposes so that the person will understand the procedure, so make sure to create relevant and procedure-centric questions. Do not add any questions that are not directly derived from the procedure. Use the exact title from the provided material without adding any additional words, prefix or suffixes, including 'SOP.'.   The output should be in the JSON format provided at the end. Ensure that the provided output is valid JSON and stays within the token limit, avoiding incomplete JSON as output.{\"Department\":\"Name of the department mentioned in the material provided to you\",\"Topic\":\"Title mnetioned in material\",\"ListOfQuestion\":[{\"Question\":\"who shall be validated as per the current version of applicable validation procedure.?\",\"Options\":[{\"1\":\"Head/Designee\",\"2\":\"System / Software\",\"3\":\"User\",\"4\":\"IT\"}],\"Correct Answer\":\"2) /System / Software\"}]}",
+        "Order": 1
+      }
+    ],
+    "DocumentTitle": "Assessment Sheet",
+    "InputNumberOfJSONQuestions":0.7
+  }
+}

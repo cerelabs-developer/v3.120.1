@@ -1,0 +1,8 @@
+services:
+  dtect-queryfic_2o:
+    build:
+      context: .
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1

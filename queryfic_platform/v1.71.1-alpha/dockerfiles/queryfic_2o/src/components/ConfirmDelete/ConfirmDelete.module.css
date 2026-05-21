@@ -1,0 +1,96 @@
+/* ===============================
+   MODAL CONTAINER
+================================ */
+.confirmModal :global(.ant-modal-container){
+  background-color: #2a2a2a;
+  min-width: 380px;
+}
+.confirmModal :global(.ant-modal-content) {
+  background: #0f172a !important;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #e5e7eb;
+}
+
+
+/* ===============================
+   TITLE
+================================ */
+
+.confirmModal :global(.ant-modal-confirm-title) {
+  color: #f9fafb;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+
+/* ===============================
+   CONTENT
+================================ */
+
+.confirmModal :global(.ant-modal-confirm-content) {
+  color: #9ca3af;
+  font-size: 0.72rem !important;
+  margin-top: 6px;
+}
+
+
+/* ===============================
+   FOOTER
+================================ */
+
+.confirmModal :global(.ant-modal-confirm-btns) {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+
+/* ===============================
+   DELETE BUTTON
+================================ */
+
+.deleteBtn {
+  background: #ef4444 !important;
+  border: none !important;
+  color: #ffffff !important;
+  font-size: 0.72rem !important;
+  font-weight: 500;
+  border-radius: 6px;
+  padding: 6px 14px;
+}
+
+.deleteBtn:hover {
+  background: #dc2626 !important;
+}
+
+
+/* ===============================
+   CANCEL BUTTON
+================================ */
+
+.cancelBtn {
+  background: transparent !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  color: #e5e7eb !important;
+  font-size: 0.72rem !important;
+  border-radius: 6px;
+  padding: 6px 14px;
+}
+
+.cancelBtn:hover {
+  background: #1F1F1F !important;
+}
+
+
+/* ===============================
+   RESPONSIVE FONT
+================================ */
+
+@media (min-width: 1440px) {
+  .confirmModal :global(.ant-modal-confirm-content),
+  .deleteBtn,
+  .cancelBtn {
+    font-size: 0.82rem !important;
+  }
+}

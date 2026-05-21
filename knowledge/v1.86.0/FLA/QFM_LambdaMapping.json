@@ -1,0 +1,14 @@
+{
+  "task_adapter": [
+    {
+      "module_name": "create_content_lambda",
+      "class_name": "CreateContentLambda",
+      "order": 1
+    },
+    {
+      "module_name": "invoke_task_adapter_lambda",
+      "class_name": "InvokeTaskAdapterLambda",
+      "order": 2
+    }
+  ]
+}

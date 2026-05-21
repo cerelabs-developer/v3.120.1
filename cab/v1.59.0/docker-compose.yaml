@@ -1,0 +1,226 @@
+services:
+  dtect-cab_metadata_reader:
+    # build:
+    #   context: /home/cerelabs/Workarea/Docker/CAB/v1.59.0/dockerfiles/cab_metadata_reader/
+    image: cerelabsrepo/cab_metadata_reader:v1.1.0_built_v1
+    init: true
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+      dtect-das-oss:
+        condition: service_healthy
+      dtect-orchestration-engine:
+        condition: service_started
+      dtect-knowledge-services:
+        condition: service_healthy
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/common.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/base_module_service.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/ksl_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/oss_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/objectstore_client_sdk.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/rabbitmq_communication.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/kas_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/auth_server_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/cab_metadata_reader.env
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_cab_metadata_reader:/Dtect/log
+      - volume_knowledge:/Dtect/knowledge
+
+  dtect-cab_generate_on_demand_content:
+    # build:
+    #   context : /home/cerelabs/Workarea/Docker/CAB/v1.59.0/dockerfiles/cab_generate_on_demand_content/
+    image: cerelabsrepo/cab_generate_on_demand_content:v1.36.0
+    init: true
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+      dtect-das-oss:
+        condition: service_healthy
+      dtect-orchestration-engine:
+        condition: service_started
+      dtect-knowledge-services:
+        condition: service_healthy
+      dtect-common_das:
+        condition: service_healthy
+      dtect-knowledge_graph_das:
+        condition: service_started
+      dtect-text_extract_lite:
+        condition: service_started
+      dtect-model_api_service:
+        condition: service_started
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/common.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/base_module_service.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/oss_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/ingestion_das_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/kg_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/queryfic_task_manager_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/openai_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/common_das_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/qdrant_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/dtect_logging.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/kas_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/objectstoreclientsdk.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/dtect_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/ksl_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/auth_server_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/cere_pdf_creator_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/task_adapter_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/cab_generate_on_demand_content.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/odcs_generic_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/generic_qa_extract_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/generic_question_based_extract_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/contract_comparison_lambda_for_godrej.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/generic_annual_report_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/generic_contract_comparison_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/odcs_ingest_html_from_query_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/generic_question_bank_extract_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/text_embedding_api_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/ld_org_chart_general_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/ollama_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/generic_comparison_using_topic_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/add_file_to_content_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/extract_information_using_predefined_questions_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/upload_file_to_folder_browser_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/conversation_service_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/rb_cab_preinvocation_for_sop_hygiene_check_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/rb_save_conversation_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/rb_upload_file_to_project_bench_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/generate_semantic_sections_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/sop_guidelines_check_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/extract_list_of_fields_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/thinkghar_primary_questionnaire_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/generate_listing_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/model_api_service_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/responsibility_extracts_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/sop_extracts_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/analyse_contract_lambda.env
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_cab_generate_on_demand_content:/Dtect/log
+      - volume_knowledge:/Dtect/knowledge
+      - models-volume:/Dtect/inside_docker_models/
+
+  dtect-cab_data_aggregator:
+    # build:
+    #   context: /home/cerelabs/Workarea/Docker/CAB/v1.59.0/dockerfiles/cab_data_aggregator/
+    image: cerelabsrepo/cab_data_aggregator:v1.6.0_built_v2
+    init: true
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+      dtect-das-oss:
+        condition: service_healthy
+      dtect-orchestration-engine:
+        condition: service_started
+      dtect-knowledge-services:
+        condition: service_healthy
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/common.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/base_module_service.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/dtect_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/kas_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/ksl_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/objectstore_client_sdk.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/oss_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/rabbitmq_communication.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/cab_data_aggragator.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/cab_custom_output_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/cab_pdf_output_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/cab_qna_output_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/metric_consumption_output.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/common_das_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/cab_png_output_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/update_content_details_lambda.env
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_cab_data_aggregator:/Dtect/log
+      - volume_knowledge:/Dtect/knowledge
+
+  dtect-cab_error_handler:
+    # build:
+    #   context: /home/cerelabs/Workarea/Docker/CAB/v1.59.0/dockerfiles/cab_error_handler/
+    image: cerelabsrepo/cab_error_handler:v2.0.0_built_v1
+    init: true
+    depends_on:
+      rabbitmq:
+        condition: service_healthy
+      dtect-das-oss:
+        condition: service_healthy
+      dtect-orchestration-engine:
+        condition: service_started
+      dtect-knowledge-services:
+        condition: service_healthy
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/common.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/base_module_service.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/dtect_lambda.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/kas_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/ksl_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/objectstore_client_sdk.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/oss_helper.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/rabbitmq_communication.env
+      - /home/cerelabs/Workarea/Docker/CAB/v1.59.0/env/cab_error_handler.env
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_cab_error_handler:/Dtect/log
+      - volume_knowledge:/Dtect/knowledge
+
+volumes:
+  volume_log_cab_metadata_reader:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/bot/CAB/cabMetadataReader
+  volume_log_cab_generate_on_demand_content:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/bot/CAB/cabGenerateOnDemandContent
+  volume_log_cab_data_aggregator:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/bot/CAB/cabDataAggregator
+  volume_log_cab_error_handler:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/bot/CAB/cabErrorHandler
+  volume_knowledge:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/knowledge
+  models-volume:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/models
+
+networks:
+  cerescope:

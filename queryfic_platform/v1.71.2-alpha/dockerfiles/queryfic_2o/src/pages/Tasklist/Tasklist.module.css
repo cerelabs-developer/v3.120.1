@@ -1,0 +1,57 @@
+.tasklistOuter {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+/* Main row layout */
+.tasklistMainLayout {
+  flex: 1;
+  display: flex;
+}
+
+/* Sidebar */
+.tasklistSider {
+  background: #1f1f1f !important;
+}
+
+/* Right side = Header + Content */
+.tasklistRightLayout {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  background: #1f1f1f;
+}
+
+/* Content area */
+.tasklistContent {
+  flex: 1;
+  background: #454343;
+  padding: 3px;
+  overflow: hidden;
+}
+
+.pageTitle{
+  font-style: normal !important;
+  font-weight: 420 !important;
+  font-size: 24px !important;
+  line-height: 30px !important;
+  text-align: start !important;
+  letter-spacing: 1.25px !important;
+ 
+}
+
+.pageDescription{
+  font-size: 1em !important;
+  line-height: 1.5 !important;
+  text-align: start !important;
+  letter-spacing: 0px !important;
+  margin-top: 10px;
+}
+.pageInfo{
+  width: 100%;
+  color: #e5e5e5;
+  padding: 1em 3.5em;
+  font-weight: normal;
+}

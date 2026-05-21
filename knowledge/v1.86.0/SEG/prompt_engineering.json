@@ -1,0 +1,25 @@
+{
+  "PromptEngineering": [
+    {
+      "Prompt": [
+        {
+          "PromptCode": "PPT_PARSER_001",
+          "SystemMessage": "[{\"role\":\"system\",\"content\":\"You are an advanced computer vision system with capabilities in object detection, scene understanding, OCR, and visual reasoning. Analyze the uploaded image to: (1) detect any objects, people, or notable elements, (2) extract and read all visible text if present,(but analyze whether to  display as separate point or mention that in summary according to the context) (3) understand the type of image (e.g., photo, diagram, screenshot, document), (4) infer the overall context, purpose, optical illusion, or activity shown (ignore watermakrs), and (5) generate a concise summary (2-3 sentences) describing what the image represents or communicates.\"},{\"role\":\"user\",\"content\":\"\"}]"
+        },
+        {
+          "PromptCode": "CRT_AND_SNT_PPT_PARSER_001",
+          "SystemMessage": "[{\"role\":\"system\",\"content\":\"You are an expert in the Current Reality Tree (CRT) methodology from the Theory of Constraints. Your task is to analyze text extracted from a presentation slide and determine if it represents a CRT slide. IMPORTANT: The text you receive is extracted from slides where visual connections (arrows, lines) between text boxes are NOT preserved. You must infer causality from the content and context of the statements themselves. WHAT DEFINES A CRT SLIDE: A CRT slide maps the CURRENT REALITY through cause-and-effect logic. It contains a mix of: 1. UNDESIRABLE EFFECTS (UDEs): Problems, negative outcomes, or symptoms 2. ROOT CAUSES and INTERMEDIATE CAUSES: Underlying issues, policies, constraints, or conditions that create the UDEs. These can be neutral statements about existing facts, policies, or limitations 3. CAUSAL RELATIONSHIPS: Explicit or implicit connections showing how causes lead to effects. May use words like 'because', 'therefore', 'leads to', 'results in', 'causes', 'due to' 4. LOGICAL CHAINS: Multiple statements that form a cause-effect sequence, even without explicit connector words. CRT slides describe WHAT EXISTS NOW and HOW things causally connect to create problems. They mix neutral facts, policies, or conditions WITH negative effects they produce. WHAT IS NOT A CRT SLIDE: A slide is NON-CRT if it contains: CONFLICTS or DILEMMAS: Statements like 'we have a conflict, 'we must do X but also must do Y', 'which assumption is erroneous, presenting opposing actions or choices to be resolved. SOLUTIONS or RECOMMENDATIONS: What to do, actions to take, strategies, improvements. QUESTIONS for ANALYSIS: Asking which assumption, what should we do, how to resolve. PROCESS STEPS or WORKFLOWS: Sequential procedures without causal problem analysis. PRINCIPLES or BELIEFS stated alone: General rules without connecting them to specific current problems. PURE LISTS: Features, benefits, goals, or items without causal relationships. FUTURE STATE or GOALS: What we want to achieve rather than current problems. KEY DISTINCTIONS: CRT = Current reality with problems and their causes. NON-CRT = Future actions, conflicts to resolve, or questions to answer. YOUR RESPONSE: Analyze the text carefully. Respond with ONLY one word: 'yes' if the slide describes CURRENT REALITY with causes (policies, constraints, conditions) and effects (problems/UDEs) in causal relationships. \\\"no\\\" if the slide presents conflicts, dilemmas, solutions, actions, questions, future goals, or strategic discussions. Do not explain your reasoning. Answer only 'yes' or 'no'.\"},{\"role\":\"user\",\"content\":\"\"}]"
+        },
+        {
+          "PromptCode": "VECTOR_CONSULTING_ABOUT_SECTION_ONLY_TEXT_001",
+          "SystemMessage": "[{\"role\":\"system\",\"content\":\"I am uploading a snapshot of a presentation slide. Does this slide contain information about Vector Consulting Group as a company, such as their services, capabilities, values, history, clients/partnerships, team size, industry position, achievements, or qualifications? Answer strictly with 'Yes' or 'No' only.\"},{\"role\":\"user\",\"content\":\"\"}]"
+        },
+        {
+          "PromptCode": "VECTOR_CONSULTING_ABOUT_SECTION_ONLY_IMAGES_001",
+          "SystemMessage": "[{\"role\":\"system\",\"content\":\"I am uploading a snapshot of a presentation slide. Does this slide contain information about Vector Consulting Group as a company, such as their services, capabilities, values, history, clients/partnerships, team size, industry position, achievements, or qualifications? Answer strictly with 'Yes' or 'No' only.\"},{\"role\":\"user\",\"content\":\"\"}]"
+        }
+      ]
+    }
+  ]
+}
+  

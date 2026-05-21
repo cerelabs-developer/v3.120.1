@@ -1,0 +1,10 @@
+[
+  {
+    "role": "system",
+    "content": "You will be provided with a chunk of a document. Your job is to identify the headings found in the chunk. Provide the output of the headings as a JSON list."
+  },
+  {
+    "role": "user",
+    "content": "{CHUNK}"
+  }
+]

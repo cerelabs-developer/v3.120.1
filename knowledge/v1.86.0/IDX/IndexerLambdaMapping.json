@@ -1,0 +1,182 @@
+{
+  "Generic_Segmentation": {
+    "text-embedding-ada-002": {
+      "Lambda_CVC": "idx-embedding-generator-using-ada-002-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_ada_002_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingAda002Lambda"
+    },
+    "gte-large-en-v1.5": {
+      "Lambda_CVC": "idx-embedding-generator-using-gte-large-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_gte_large_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingGteLargeLambda"
+    },
+    "qwen3_embedding_0.6_billion": {
+      "Lambda_CVC": "idx-embedding-generator-using-qwen-3-embedding-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_qwen3_embedding_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingQwen3EmbeddingLambda"
+    }
+  },
+  "Pagewise_Segmentation": {
+    "text-embedding-ada-002": {
+      "Lambda_CVC": "idx-embedding-generator-using-ada-002-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_ada_002_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingAda002Lambda"
+    },
+    "gte-large-en-v1.5": {
+      "Lambda_CVC": "idx-embedding-generator-using-gte-large-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_gte_large_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingGteLargeLambda"
+    },
+    "qwen3_embedding_0.6_billion": {
+      "Lambda_CVC": "idx-embedding-generator-using-qwen-3-embedding-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_qwen3_embedding_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingQwen3EmbeddingLambda"
+    }
+  },
+  "Excel_Ingention": {
+    "text-embedding-ada-002": {
+      "Lambda_CVC": "idx-embedding-generator-using-ada-002-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_ada_002_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingAda002Lambda"
+    },
+    "gte-large-en-v1.5": {
+      "Lambda_CVC": "idx-embedding-generator-using-gte-large-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_gte_large_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingGteLargeLambda"
+    },
+    "qwen3_embedding_0.6_billion": {
+      "Lambda_CVC": "idx-embedding-generator-using-qwen-3-embedding-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_qwen3_embedding_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingQwen3EmbeddingLambda"
+    }
+  },
+  "Upload_File_For_RAG": {
+    "text-embedding-ada-002": {
+      "Lambda_CVC": "idx-embedding-generator-using-ada-002-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_ada_002_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingAda002Lambda"
+    },
+    "gte-large-en-v1.5": {
+      "Lambda_CVC": "idx-embedding-generator-using-gte-large-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_gte_large_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingGteLargeLambda"
+    },
+    "qwen3_embedding_0.6_billion": {
+      "Lambda_CVC": "idx-embedding-generator-using-qwen-3-embedding-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_qwen3_embedding_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingQwen3EmbeddingLambda"
+    }
+  },
+  "SOP_Hygiene_Check": {
+    "text-embedding-ada-002": {
+      "Lambda_CVC": "idx-embedding-generator-using-ada-002-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_ada_002_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingAda002Lambda"
+    },
+    "gte-large-en-v1.5": {
+      "Lambda_CVC": "idx-embedding-generator-using-gte-large-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_gte_large_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingGteLargeLambda"
+    },
+    "qwen3_embedding_0.6_billion": {
+      "Lambda_CVC": "idx-embedding-generator-using-qwen-3-embedding-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_qwen3_embedding_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingQwen3EmbeddingLambda"
+    }
+  },
+  "Training_Assessment_Sheet": {
+    "text-embedding-ada-002": {
+      "Lambda_CVC": "idx-embedding-generator-using-ada-002-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_ada_002_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingAda002Lambda"
+    },
+    "gte-large-en-v1.5": {
+      "Lambda_CVC": "idx-embedding-generator-using-gte-large-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_gte_large_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingGteLargeLambda"
+    },
+    "qwen3_embedding_0.6_billion": {
+      "Lambda_CVC": "idx-embedding-generator-using-qwen-3-embedding-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_qwen3_embedding_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingQwen3EmbeddingLambda"
+    }
+  },
+  "SOP_Guideline_Check": {
+    "text-embedding-ada-002": {
+      "Lambda_CVC": "idx-embedding-generator-using-ada-002-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_ada_002_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingAda002Lambda"
+    },
+    "gte-large-en-v1.5": {
+      "Lambda_CVC": "idx-embedding-generator-using-gte-large-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_gte_large_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingGteLargeLambda"
+    },
+    "qwen3_embedding_0.6_billion": {
+      "Lambda_CVC": "idx-embedding-generator-using-qwen-3-embedding-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_qwen3_embedding_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingQwen3EmbeddingLambda"
+    }
+  },
+  "Responsibility_Extracts": {
+    "text-embedding-ada-002": {
+      "Lambda_CVC": "idx-embedding-generator-using-ada-002-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_ada_002_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingAda002Lambda"
+    },
+    "gte-large-en-v1.5": {
+      "Lambda_CVC": "idx-embedding-generator-using-gte-large-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_gte_large_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingGteLargeLambda"
+    },
+    "qwen3_embedding_0.6_billion": {
+      "Lambda_CVC": "idx-embedding-generator-using-qwen-3-embedding-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_qwen3_embedding_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingQwen3EmbeddingLambda"
+    }
+  },
+  "Analyse_Contract":{
+    "text-embedding-ada-002": {
+      "Lambda_CVC": "idx-embedding-generator-using-ada-002-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_ada_002_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingAda002Lambda"
+    },
+    "gte-large-en-v1.5": {
+      "Lambda_CVC": "idx-embedding-generator-using-gte-large-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_gte_large_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingGteLargeLambda"
+    },
+    "qwen3_embedding_0.6_billion": {
+      "Lambda_CVC": "idx-embedding-generator-using-qwen-3-embedding-lambda_1.0.0",
+      "TDKO_Output_Path": ".Indexer_Bot_Transaction_Data.hasProperty.Index_Path",
+      "Module_Name": "idx_embedding_generator_using_qwen3_embedding_lambda",
+      "Class_Name": "IDXEmbeddingGeneratorUsingQwen3EmbeddingLambda"
+    }
+  }
+}

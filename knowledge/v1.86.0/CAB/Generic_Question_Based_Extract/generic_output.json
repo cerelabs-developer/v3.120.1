@@ -1,0 +1,10 @@
+{
+  "docx": {
+    "FileName": " Extract",
+    "FileInformation": "Presenting your extract output in a visually appealing DOCX format. Explore the analysis below in docx"
+  },
+  "pdf": {
+    "FileName": " Extract",
+    "FileInformation": "Presenting your extract output in a visually appealing PDF format. Explore the analysis below in pdf"
+  }
+}

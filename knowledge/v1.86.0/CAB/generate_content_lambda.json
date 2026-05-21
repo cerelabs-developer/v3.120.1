@@ -1,0 +1,475 @@
+{
+  "C_001": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "odcs_generic_lambda",
+        "Class_Name": "OdcsGenericLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_002": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "odcs_generic_lambda",
+        "Class_Name": "OdcsGenericLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_003": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "contract_comparison_lambda_for_godrej",
+        "Class_Name": "ContractComparisonLambdaForGodrej",
+        "Order": 1
+      }
+    ]
+  },
+  "C_004": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "generic_contract_comparison_lambda",
+        "Class_Name": "GenericContractComparisonLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_005": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "epc_legal_team_summary_lambda",
+        "Class_Name": "EPCLegalTeamSummaryLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_006": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "epc_execution_team_summary_lambda",
+        "Class_Name": "EPCExecutionTeamSummaryLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_007": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "generic_question_based_extract_lambda",
+        "Class_Name": "GenericQuestionBasedExtractLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_008": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "odcs_ingest_html_from_query_lambda",
+        "Class_Name": "OdcsIngestHtmlFromQueryLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_009": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "generic_annual_report_lambda",
+        "Class_Name": "GenericAnnualReportLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_010": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "generic_qa_extract_lambda",
+        "Class_Name": "GenericQaExtractLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_011": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "process_user_query_without_rag_lambda",
+        "Class_Name": "ProcessUserQueryWithoutRagLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_0011": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "generic_question_bank_extract_lambda",
+        "Class_Name": "GenericQuestionBankExtractLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_012": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "ld_chronology_lambda",
+        "Class_Name": "LdChronologyLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_013": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "reference_finder_lambda",
+        "Class_Name": "ReferenceFinderLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_014": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "ld_org_chart_general_lambda",
+        "Class_Name": "LdOrgChartGeneralLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_015": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "generic_assessment_sheet_extract_lambda",
+        "Class_Name": "GenericAssessmentSheetExtractLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_016": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "generic_comparison_using_topic_lambda",
+        "Class_Name": "GenericComparisonUsingTopicLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_017": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "generic_comparison_using_topic_lambda",
+        "Class_Name": "GenericComparisonUsingTopicLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_018": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "generic_comparison_using_topic_lambda",
+        "Class_Name": "GenericComparisonUsingTopicLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_019": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "add_file_to_content_lambda",
+        "Class_Name": "AddFileToContentLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_020": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "extract_information_using_predefined_questions_lambda",
+        "Class_Name": "ExtractInformationUsingPredefinedQuestionsLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_021": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "upload_file_to_folder_browser_lambda",
+        "Class_Name": "UploadFileToFolderBrowserLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_022": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "generic_highlights_extract_lambda",
+        "Class_Name": "GenericHighlightsExtractLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_023": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "sop_hygiene_check_lambda",
+        "Class_Name": "SOPHygieneCheckLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_024": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "rb_upload_file_to_project_bench_lambda",
+        "Class_Name": "RbUploadFileToProjectBenchLambda",
+        "Order": 1
+      },
+      {
+        "Module_Name": "rb_cab_preinvocation_for_sop_hygiene_check_lambda",
+        "Class_Name": "RbCabPreinvocationForSopHygieneCheckLambda",
+        "Order": 2
+      },
+      {
+        "Module_Name": "rb_save_conversation_lambda",
+        "Class_Name": "RbSaveConversationLambda",
+        "Order": 3
+      },
+      {
+        "Module_Name": "sop_hygiene_check_lambda",
+        "Class_Name": "SOPHygieneCheckLambda",
+        "Order": 4
+      },
+      {
+        "Module_Name": "rb_save_conversation_lambda",
+        "Class_Name": "RbSaveConversationLambda",
+        "Order": 5
+      }
+    ]
+  },
+  "C_025": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "generate_semantic_sections_lambda",
+        "Class_Name": "GenerateSemanticSectionsLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_026": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "sop_guidelines_check_lambda",
+        "Class_Name": "SOPGuidelinesCheckLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_027": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "generate_training_assessment_sheet_lambda",
+        "Class_Name": "GenerateTrainingAssessmentSheetLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_028": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "generate_sop_summary_lambda",
+        "Class_Name": "GenerateSOPSummaryLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_031": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "extract_list_of_fields_lambda",
+        "Class_Name": "ExtractListOfFieldsLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_032": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "independent_claim_identifier_lambda",
+        "Class_Name": "IndependentClaimIdentifierLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_033": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "identify_patent_category_lambda",
+        "Class_Name": "IdentifyPatentCategoryLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_034": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "independent_claim_identifier_lambda",
+        "Class_Name": "IndependentClaimIdentifierLambda",
+        "Order": 1
+      },
+      {
+        "Module_Name": "identify_patent_category_lambda",
+        "Class_Name": "IdentifyPatentCategoryLambda",
+        "Order": 2
+      }
+    ]
+  },
+  "C_035": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "generate_patent_focus_lambda",
+        "Class_Name": "GeneratePatentFocusLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_036": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "decimer_detect_extract_lambda",
+        "Class_Name": "DecimerDetectExtractLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_037": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "perform_text_2_sql_lambda",
+        "Class_Name": "PerformText2SQLLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_038": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "download_uspto_patent_lambda",
+        "Class_Name": "DownloadUsptoPatentLambda",
+        "Order": 1
+      },
+      {
+        "Module_Name": "independent_claim_identifier_lambda",
+        "Class_Name": "IndependentClaimIdentifierLambda",
+        "Order": 2
+      },
+      {
+        "Module_Name": "identify_patent_category_lambda",
+        "Class_Name": "IdentifyPatentCategoryLambda",
+        "Order": 3
+      },
+      {
+        "Module_Name": "generate_patent_focus_lambda",
+        "Class_Name": "GeneratePatentFocusLambda",
+        "Order": 4
+      },
+      {
+        "Module_Name": "decimer_detect_extract_lambda",
+        "Class_Name": "DecimerDetectExtractLambda",
+        "Order": 5
+      },
+      {
+        "Module_Name": "pharsights_consolidate_output_lambda",
+        "Class_Name": "PharsightsConsolidateOutputLambda",
+        "Order": 6
+      }
+    ]
+  },
+  "C_039": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "thinkghar_primary_questionnaire_lambda",
+        "Class_Name": "ThinkGharPrimaryQuestionnaireLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_040": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "generate_listing_lambda",
+        "Class_Name": "GenerateListingLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_041": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "thinkghar_paid_report_generation_lambda",
+        "Class_Name": "ThinkGharPaidReportGenerationLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_042": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "thinkghar_paid_report_qa_lambda",
+        "Class_Name": "ThinkgharPaidReportQA",
+        "Order": 1
+      }
+    ]
+  },
+    "C_044": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "sop_hygiene_check_lambda",
+        "Class_Name": "SOPHygieneCheckLambda",
+        "Order": 1
+      }
+    ]
+  },
+    "C_045": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "generate_training_assessment_sheet_lambda",
+        "Class_Name": "GenerateTrainingAssessmentSheetLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_046": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "responsibility_extracts_lambda",
+        "Class_Name": "ResponsibilityExtractsLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_047": {
+    "Lambda_Information": [
+      {
+        "Module_Name": "sop_extracts_lambda",
+        "Class_Name": "SOPExtractsLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_048": {
+    "Lambda_Information": [
+        {
+        "Module_Name": "sop_guidelines_check_lambda",
+        "Class_Name": "SOPGuidelinesCheckLambda",
+        "Order": 1
+      }
+    ]
+  },
+  "C_049": {
+    "Lambda_Information": [
+        {
+        "Module_Name": "analyse_contract_lambda",
+        "Class_Name": "AnalyseContractLambda",
+        "Order": 1
+      }
+    ]
+  }
+}

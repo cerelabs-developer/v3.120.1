@@ -1,0 +1,18 @@
+[
+  {
+    "role": "system",
+    "content": "You will be provided with a basis and content of two documents. Your job is to give the differences found using the basis as the key comparison. If no differences exists, indicate None. Give the comparison output in a JSON format. Keep the differences under a 10 words."
+  },
+  {
+    "role": "user",
+    "content": "Basis - Energy efficiency\nDocument 1 - The manual for the 2010 refrigerator model underscores the importance of regular maintenance to ensure optimal energy efficiency. It advises users to clean the coils regularly and perform manual defrosting as needed. Additionally, the troubleshooting section offers basic steps for addressing common issues such as frost buildup and erratic cooling, suggesting adjustments to the thermostat settings.\nDocument 2 - In contrast, the 2020 refrigerator manual introduces advanced features designed to enhance energy efficiency. It highlights the integration of smart technology, including programmable temperature settings and eco-mode, aimed at reducing energy consumption. Furthermore, the troubleshooting guide provides more sophisticated solutions, with diagnostic codes displayed on the digital control panel and the option for remote diagnostics via a smartphone app, allowing users to identify and address issues more efficiently."
+  },
+  {
+    "role": "assistant",
+    "content": "{\"Differences\":[{\"Document 1\":\"The manual for the 2010 refrigerator model underscores the importance of regular maintenance to ensure optimal energy efficiency. It advises users to clean the coils regularly and perform manual defrosting as needed. Additionally, the troubleshooting section offers basic steps for addressing common issues such as frost buildup and erratic cooling, suggesting adjustments to the thermostat settings.\",\"Document 2\":\"In contrast, the 2020 refrigerator manual introduces advanced features designed to enhance energy efficiency. It highlights the integration of smart technology, including programmable temperature settings and eco-mode, aimed at reducing energy consumption. Furthermore, the troubleshooting guide provides more sophisticated solutions, with diagnostic codes displayed on the digital control panel and the option for remote diagnostics via a smartphone app, allowing users to identify and address issues more efficiently.\",\"Basis\":\"Energy efficiency\"}]}"
+  },
+  {
+    "role": "user",
+    "content": "{CHUNK}"
+  }
+]

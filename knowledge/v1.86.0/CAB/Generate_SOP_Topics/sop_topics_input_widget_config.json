@@ -1,0 +1,14 @@
+{
+    "Generate_SOP_Topics": [
+      {
+        "Order": -1,
+        "Data_Type": "string",
+        "Default_Value": "",
+        "Is_Mandatory": false,
+        "Title": "SOP document",
+        "Field_Type": "dropdown",
+        "ID": "sop_document",
+        "Allowed_Values": []
+      }
+    ]
+  }

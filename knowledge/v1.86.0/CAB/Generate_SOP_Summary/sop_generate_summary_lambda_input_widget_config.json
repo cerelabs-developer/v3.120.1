@@ -1,0 +1,14 @@
+{
+    "Sop_Generate_Summary": [
+        {
+            "Order": -1,
+            "Data_Type": "string",
+            "Default_Value": "",
+            "Is_Mandatory": true,
+            "Title": "Document",
+            "Field_Type": "dropdown",
+            "ID": "document",
+            "Allowed_Values": []
+        }
+    ]
+}

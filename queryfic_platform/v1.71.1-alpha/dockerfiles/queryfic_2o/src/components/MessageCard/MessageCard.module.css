@@ -1,0 +1,547 @@
+/* ========================================
+   QnA Card container
+======================================== */
+
+.qnaCard {
+  background: #1f1f1f !important;
+  /* border-radius: 12px !important; */
+  padding: 0 !important;
+  width: 100%;
+  max-width: none !important;
+  margin: 0 auto 18px auto;
+  box-shadow: none !important;
+  color: white;
+}
+
+/* Ant Card body override */
+.qnaCard :global(.ant-card-body) {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 14px 0px !important;
+  background: #1f1f1f !important;
+  cursor: pointer;
+  margin-bottom: 20px;
+  border-radius: 0px;
+}
+
+/* ========================================
+   QUESTION HEADER
+======================================== */
+
+.qnaHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 0px 10px 4px 10px;
+  margin-bottom: 3px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.qnaHeaderLeft {
+  display: flex;
+  gap: 25px;
+  flex: 1;
+}
+
+.qnaHeaderLeft :global(.ant-input-textarea) {
+  background-color: #303030;
+  color: white;
+  border: 1px solid black;
+  border-radius: 6px;
+  width: 620px;
+  font-size: 0.72rem !important;
+}
+
+.qnaHeaderRight {
+  display: flex;
+  justify-content: end;
+  align-items: end;
+}
+
+.qnaQuestion {
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 400;
+  line-height: 1.4;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  width: 90%;
+  text-align: start;
+}
+
+.qnaMeta {
+  font-size: 0.72rem;
+  text-align: end;
+  margin-right: 10px;
+  color: #9ca3af;
+}
+
+/* Buttons */
+
+.qnaCard :global(.ant-btn) {
+  width: 28px !important;
+  height: 28px !important;
+  min-width: 28px !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  color: #9ca3af !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition:
+    color 120ms ease,
+    background-color 120ms ease,
+    transform 100ms ease;
+}
+
+.qnaHeaderRight :global(.ant-btn:hover) {
+  color: #ffffff !important;
+  background: rgba(255, 255, 255, 0.05) !important;
+}
+.qnaHeaderRight :global(.ant-btn){
+  font-size: 11px;
+}
+
+/* ========================================
+   BODY
+======================================== */
+
+.qnaBody {
+  padding-top: 4px;
+  font-size: 0.72rem;
+  color: #e0e0e0;
+  line-height: 1.6;
+  /* padding-bottom: 25px; */
+}
+
+/* Answer */
+
+.qnaAnswerDate {
+  text-align: start;
+  padding-left: 10px;
+  font-size: 0.72rem;
+  margin-bottom: 10px;
+  color: #9ca3af;
+}
+
+.qnaAnswerRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.qnaAnswer {
+  width: 90%;
+  margin-bottom: 12px;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  color: #ffffff;
+  line-height: 1.6;
+  text-align: start;
+  margin-left: 10px;
+}
+
+/* ========================================
+   LOADING
+======================================== */
+
+.qnaLoadingContainer {
+  display: flex;
+  align-items: center;
+  padding: 8px 0;
+  padding-left: 10px;
+}
+
+.loadingSpinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(158, 153, 153, 0.2);
+  border-top: 2px solid #9e9999;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin-right: 10px;
+}
+.userIcon{
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+  filter: brightness(0) invert(1);
+}
+.qnaLoadingText {
+  color: #9e9999;
+  animation: chatgptFade 2.2s ease-in-out infinite;
+  font-size: 0.72rem !important;
+}
+
+.dots {
+  display: inline-block;
+  margin-left: 2px;
+  animation: fadeDots 1.4s infinite ease-in-out;
+}
+
+/* ========================================
+   DOCUMENTS
+======================================== */
+
+.qnaDocList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+  margin-left: 10px;
+}
+
+.docTitle {
+  font-size: 13px;
+  cursor: pointer;
+  text-decoration: underline;
+  line-height: 1.4;
+  flex: 1;
+}
+
+.analysisFileList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 8px 10px 14px 10px;
+}
+
+.analysisFileButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  width: min(220px, 100%);
+  min-height: 52px;
+  padding: 9px 12px;
+  border-radius: 7px;
+  border: none;
+  background: #494747;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 0.82rem;
+  line-height: 1.35;
+  text-align: left;
+}
+
+.analysisFileButton span {
+  min-width: 0;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  white-space: normal;
+}
+
+.analysisFileButton :global(.anticon) {
+  flex: 0 0 auto;
+  font-size: 26px;
+  color: #ffffff;
+}
+
+.analysisFileButton:hover {
+  background: #565353;
+}
+
+.analysisFileButton:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+/* ========================================
+   ACTIONS
+======================================== */
+
+.qnaDocCta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-left: 10px;
+}
+
+.qnaActions {
+  display: flex;
+}
+
+
+.qnaActions :global(.ant-btn) {
+  background: transparent !important;
+  border: none !important;
+  color: #ffffff;
+  padding: 0 !important;
+  width: 28px !important;
+  height: 28px !important;
+  min-width: 28px !important;
+  font-size: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qnaActions :global(.ant-btn:hover) {
+  background: rgba(255, 255, 255, 0.05) !important;
+}
+
+.disabled {
+  pointer-events: none;
+  opacity: 0.45;
+}
+
+/* ========================================
+   ANIMATIONS
+======================================== */
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes chatgptFade {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeDots {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 768px) {
+  .qnaCard {
+    width: 100% !important;
+    margin: 0 0 12px 0;
+    border-radius: 8px !important;
+  }
+
+  .qnaHeader {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .qnaHeaderLeft {
+    width: 100%;
+  }
+
+  .qnaHeaderRight {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .qnaDocCta {
+    margin-bottom: 16px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .qnaQuestion,
+  .qnaBody {
+    font-size: 0.82rem !important;
+  }
+
+  .qnaLoadingText {
+    font-size: 0.82rem !important;
+  }
+}
+.qnaCard :global(.ant-tooltip-inner) {
+  color: #1F2020 !important;
+}
+/* Feedback */
+.feedbackActions {
+  display: flex;
+  /* gap: 8px; */
+  align-items: center;
+}
+.feedbackBox{
+  padding: 10px;
+  font-size: var(--font-base);
+}
+
+
+/* ==============================
+   INPUTS (TEXT + PASSWORD)
+============================== */
+
+.input {
+  height: 44px !important;
+  background: #1f1f1f !important;
+  border: 1px solid #3a3a3a !important;
+  border-radius: 10px !important;
+  color: #ffffff !important;
+  font-size: 13px !important;
+  padding: 0 14px !important;
+}
+
+
+/* Password wrapper */
+.input:global(.ant-input-affix-wrapper) {
+  background: #1f1f1f !important;
+  border: 1px solid #3a3a3a !important;
+  border-radius: 10px !important;
+}
+
+
+/* Inner password input */
+.input:global(.ant-input-affix-wrapper input) {
+  background: transparent !important;
+  color: #ffffff !important;
+}
+
+
+/* ==============================
+   PLACEHOLDER
+============================== */
+
+.input::placeholder {
+  color: #9f9f9f !important;
+  font-size: 0.9em;
+}
+
+
+/* ==============================
+   FOCUS / ACTIVE
+============================== */
+
+.input:focus,
+.input:global(.ant-input-focused) {
+  border-color: #555 !important;
+  box-shadow: none !important;
+}
+.feedbackModal :global(.ant-modal-container) {
+  background: #2a2a2a !important;
+}
+
+.feedbackModal :global(.ant-modal-title) {
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+.feedbackModal :global(.ant-modal-close) {
+  color: #ffffff !important;
+}
+.feedbackModal
+  :global(.ant-form-item-label > label) {
+  color: #ffffff !important;
+  font-size: 0.72rem;
+}
+
+.feedbackModal
+  :global(.ant-input-password-icon) {
+  color: #ffffff !important;
+}
+
+.feedbackModal
+  :global(.ant-input-password-icon:hover) {
+  color: #e5e7eb !important;
+}
+.feedbackModal
+  :global(.ant-form-item-explain-error) {
+  color: #ef4444 !important;
+  font-size: 12px;
+}
+/* Chrome / Google autofill fix (inside Ant wrapper) */
+.feedbackModal
+  :global(.ant-input-affix-wrapper input:-webkit-autofill),
+.feedbackModal
+  :global(.ant-input-affix-wrapper input:-webkit-autofill:hover),
+.feedbackModal
+  :global(.ant-input-affix-wrapper input:-webkit-autofill:focus) {
+  -webkit-box-shadow: 0 0 0 1000px #1f1f1f inset !important;
+  -webkit-text-fill-color: #ffffff !important;
+  background-color: #1f1f1f !important;
+  caret-color: #ffffff !important;
+}
+/* Close button size */
+.feedbackModal :global(.ant-modal-close) {
+  width: 28px !important;
+  height: 28px !important;
+  border-radius: 50%;
+  top:21px;
+}
+.feedbackModal :global(.ant-modal-close):hover{
+    background: #161616;
+}
+.feedbackModal :global(.ant-modal-close-x) {
+  font-size: 12px !important;
+  line-height: 28px !important;
+  border-radius: 50%;
+
+}
+
+/* ==============================
+   MODAL HEADER ALIGN FIX
+============================== */
+
+.feedbackModal :global(.ant-modal-header) {
+  background: transparent !important;
+  border-bottom: none !important;
+  padding: 0 !important;
+  margin-bottom: 30px !important;
+}
+
+
+.submitWrapper{
+   margin-top: 16px;
+  text-align: right;
+}
+
+.submitBtn {
+  border-radius: 6px;
+  padding: 6px;
+  background: #302e2e;
+  border: none;
+  color: #ffffff;
+  transition: background 0.2s ease;
+  min-width: 65px;
+  font-size: 0.8em;
+  cursor: pointer;
+  box-shadow: 0 2px 0 rgba(5,145,255,0.1);
+}
+
+.submitBtn:hover {
+  background: #3f3c3c;
+}
+
+.submitBtn:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.feedbackModal :global(.ant-modal-content) {
+  background: #2a2a2a !important;
+  border-radius: 7px !important;
+  padding: 24px !important;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.8);
+}
+
+.feedbackModal {
+  max-width: 380px;
+}
+
+
+.feedbackBox {
+  min-height: 70px !important;
+  resize: none;
+  padding: 10px !important;
+}
+.feedbackModal :global(.ant-modal) {
+  width: 380px !important;
+  max-width: 380px !important;
+}

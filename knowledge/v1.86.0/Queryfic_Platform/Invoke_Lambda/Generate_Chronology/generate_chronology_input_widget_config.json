@@ -1,0 +1,36 @@
+{
+  "Generate_Chronology": [
+    {
+      "Order": -1,
+      "Data_Type": "string",
+      "Default_Value": "",
+      "Is_Mandatory": true,
+      "Title": "SOP Document",
+      "Field_Type": "searchable_dropdown",
+      "ID": "document",
+      "Allowed_Values": []
+    },
+    {
+      "Order": -1,
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Title": "Enter summary question",
+      "Data_Type": "string",
+      "Hidden": true,
+      "Field_Type": "text",
+      "ID": "Summary_Question",
+      "Allowed_Values": []
+    },
+    {
+      "Order": 2,
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Title": "Enter chronology question",
+      "Data_Type": "string",
+      "Hidden": true,
+      "Field_Type": "text",
+      "ID": "Chronology_Question",
+      "Allowed_Values": []
+    }
+  ]
+}

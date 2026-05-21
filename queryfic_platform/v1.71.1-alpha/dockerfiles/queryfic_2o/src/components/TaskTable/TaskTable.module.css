@@ -1,0 +1,544 @@
+/* ===============================
+   MAIN CONTAINER
+================================ */
+
+.taskTableContainer {
+  padding: 20px 100px;
+  border-radius: 10px;
+  margin-top: 1px;
+  height: calc(100vh - 27vh);
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+  max-width: 100%;
+
+}
+/* Remove header white border / glow */
+.taskTableContainer {
+  background: transparent;
+}
+
+.customAntTable {
+  background: transparent !important;
+}
+
+.customAntTable :global(.ant-table-container) {
+  border: none !important;
+}
+
+.customAntTable :global(.ant-table-header) {
+  background: #212121 !important;
+  box-shadow: none !important;
+}
+.taskTableContainer :global(.ant-table){
+  background: transparent;
+}
+/* ===============================
+   TEXT
+================================ */
+
+.tableText {
+  white-space: normal;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+
+
+.ellipsisText {
+  max-width: 100%;
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ===============================
+   HEADER
+================================ */
+
+.tableHeader,
+.tableHeaderSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.tableHeaderSection {
+  margin: 0;
+}
+
+.entriesDropdown span {
+
+  font-size: 14px;
+  color: white;
+
+
+}
+
+.entriesDropdown select {
+  color: #e0e0e0;
+  border: 2px solid #777;
+  border-radius: 5px;
+  padding: 5px 8px;
+  font-size: 14px;
+}
+
+.filter {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.filterIcon {
+  cursor: pointer;
+}
+
+/* ===============================
+   TABLE WRAPPER
+================================ */
+
+.tableScrollWrapper {
+  flex-grow: 1;
+  position: relative;
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.tableScrollWrapper :global(.ant-table-thead > tr > th) {
+  background-color: #212121;
+  color: #acacac;
+  border-bottom: none;
+}
+/* Scrollbar */
+
+.tableScrollWrapper::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+.tableScrollWrapper::-webkit-scrollbar-track {
+  background: #3a3a3a;
+  border-radius: 10px;
+}
+
+.tableScrollWrapper::-webkit-scrollbar-thumb {
+  background-color: #555;
+  border-radius: 10px;
+  border: 3px solid #3a3a3a;
+}
+
+.tableScrollWrapper::-webkit-scrollbar-thumb:hover {
+  background-color: #777;
+}
+
+/* ===============================
+   COLUMN TITLE
+================================ */
+
+.tableColumnTitle {
+  font-size: 14px;
+  color: #acacac;
+}
+
+/* ===============================
+   ROW STATUS
+================================ */
+
+.statusProcessing {
+  font-weight: 450;
+}
+
+.statusCompleted {
+  font-weight: 300;
+  color: #ffffff80;
+}
+
+.statusFailed {
+  color: #ff6b6b;
+}
+
+/* ===============================
+   ACTION ICONS
+================================ */
+
+.actionIcon {
+  font-size: 13px;
+  margin: 0 6px;
+  opacity: 0.85;
+  cursor: pointer;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.actionIcon:hover {
+  opacity: 1;
+  transform: translateY(-1px);
+}
+
+.deleteIcon,
+.downloadIcon,
+.uploadIcon {
+  color: #ffffff;
+}
+
+/* ===============================
+   DOWNLOAD DROPDOWN
+================================ */
+
+.downloadDropdownWrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.downloadDropdown {
+  position: fixed;  
+  right: 200px; 
+  background: #2e2e2e;
+  border: 1px solid #444;
+  border-radius: 6px;
+ min-width: 180px;  
+  max-width: 400px;   
+  overflow-y: auto;
+  z-index: 99999;   
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.downloadDropdown ul {
+  list-style: none;
+  margin: 0;
+  padding: 6px 0;
+}
+
+.downloadDropdown li {
+  padding: 8px 12px;
+  cursor: pointer;
+  color: #e0e0e0;
+  display: flex;
+  align-items: center;
+  font-size: 10px;
+}
+
+.downloadDropdown li:hover {
+  background: #3a3a3a;
+}
+
+.dropdownLoading,
+.dropdownEmpty {
+  color: #aaa;
+  cursor: default;
+}
+
+.dropdownLoading:hover,
+.dropdownEmpty:hover {
+  background: none;
+}
+
+/* ===============================
+   ANT DESIGN (GLOBAL)
+================================ */
+
+.customAntTable {
+  min-width: 60vw;
+  height: 40vh;
+}
+
+/* Header */
+
+:global(.customAntTable .ant-table-thead > tr > th) {
+  background: #212121 !important;
+  color: #acacac !important;
+  font-weight: 500;
+  border-bottom: 1px solid #3a3a3a !important;
+  position: sticky !important;
+  top: 0;
+  z-index: 10;
+}
+
+/* Body */
+
+:global(.customAntTable .ant-table-tbody > tr > td) {
+  background: var(--primary-bg) !important;
+  color: #e0e0e0 !important;
+  transition: background-color 0.15s ease-in-out;
+}
+
+:global(.customAntTable .ant-table-tbody > tr:hover > td) {
+  background: #383838 !important;
+}
+
+
+/* Container */
+
+:global(.customAntTable .ant-table-container) {
+  border-radius: 8px;
+  overflow: visible;
+  margin-bottom: 20px;
+
+}
+
+/* Pagination */
+
+/* ===============================
+   FORCE ANT TABLE COLORS
+================================ */
+
+.customAntTable :global(.ant-table-cell),
+.customAntTable :global(.ant-table-thead th),
+.customAntTable :global(.ant-pagination),
+.customAntTable :global(.ant-pagination-item),
+.customAntTable :global(.ant-pagination-item a) {
+  color: #e0e0e0 !important;
+  background: transparent !important;
+
+}
+.customAntTable :global(.ant-pagination-item-active) {
+  border: 1.5px solid white !important;
+  background: transparent !important;
+  border-radius: 5px;
+}
+
+/* ===============================
+   SOP MODAL
+================================ */
+
+.sopHilOuterModal :global(.ant-modal-container) {
+  width: 90vw !important;
+  max-width: 1100px;
+  min-height: fit-content !important;
+  background: none;
+  box-shadow: none;
+  padding: 0px;
+}
+.sopHilOuterModal :global(.ant-modal-content) {
+  width: 100%;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+  .taskTableContainer {
+    padding: 10px;
+    max-width: 550px;
+  }
+
+  .actionIcon {
+    font-size: 25px;
+    margin: 0 4px;
+  }
+
+  :global(.customAntTable .ant-table-cell),
+  :global(.customAntTable .ant-table-thead th) {
+    padding: 8px 10px !important;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .taskTableContainer {
+    padding: 10px;
+    max-width: 338px;
+  }
+
+  .actionIcon {
+    font-size: 24px;
+  }
+
+  :global(.customAntTable .ant-table-cell),
+  :global(.customAntTable .ant-table-thead > tr > th) {
+    padding: 6px 8px !important;
+    font-size: 12px;
+  }
+
+  :global(.customAntTable .ant-table-thead > tr > th) {
+    position: relative !important;
+    top: auto !important;
+  }
+
+  :global(.customAntTable .ant-table-header) {
+    box-shadow: none;
+  }
+}
+
+/* Entries dropdown outline */
+.entriesDropdown select {
+  background-color: #444444;
+  color: #ffffff;
+  border: 2px solid #777 !important;
+  border-radius: 6px;
+  padding: 5px 10px;
+}
+
+.entriesDropdown select:focus {
+  outline: none;
+  border-color: #ffffff !important;
+}
+/* Push filter to right */
+.filter {
+  margin-left: 10px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+/* Strong hover fix */
+.customAntTable :global(.ant-table-tbody > tr:hover) {
+  background: #383838 !important;
+}
+
+.customAntTable :global(.ant-table-tbody > tr:hover > td) {
+  background: #383838 !important;
+}
+/* Hide table scrollbar */
+.customAntTable :global(.ant-table-body) {
+  scrollbar-width: none; /* Firefox */
+}
+
+.customAntTable :global(.ant-table-body::-webkit-scrollbar) {
+  display: none; /* Chrome/Safari */
+}
+/* Force all table text color */
+.customAntTable :global(.ant-table-cell),
+.customAntTable :global(.ant-table-thead th),
+.customAntTable :global(.ant-pagination),
+.customAntTable :global(.ant-pagination-item),
+.customAntTable :global(.ant-pagination-item a) {
+  color: #e0e0e0 !important;
+}
+.entriesDropdown{
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ gap: 10px;
+
+}
+.filterIcon {
+  cursor: pointer;
+  font-size: 14px;
+  color: #e0e0e0;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.filterIcon:hover {
+  color: #ffffff;
+  transform: scale(1.1);
+}
+/* ===============================
+   SEARCH BOX - ALWAYS GRAY OUTLINE
+================================ */
+
+.taskTableContainer .ant-input,
+.taskTableContainer .ant-input-affix-wrapper,
+.taskTableContainer .ant-input-search {
+  border: 1.5px solid #777 !important;
+  background: #2a2a2a;
+  color: #e0e0e0;
+}
+
+/* Hover */
+.taskTableContainer .ant-input:hover,
+.taskTableContainer .ant-input-affix-wrapper:hover {
+  border-color: #888 !important;
+}
+
+/* Focus */
+.taskTableContainer .ant-input:focus,
+.taskTableContainer .ant-input-focused,
+.taskTableContainer .ant-input-affix-wrapper-focused {
+  border-color: #777 !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.taskTableContainer :global(.ant-pagination .ant-pagination-next button){
+  color: white;
+}
+
+.taskTableContainer :global(.ant-pagination .ant-pagination-prev button){
+  color: white;
+}
+/* ===== No Records / Empty Row Background ===== */
+
+.customAntTable
+  :global(.ant-table-wrapper
+    .ant-table.ant-table-small
+    .ant-table-expanded-row-fixed) {
+  background-color: #454343 !important;
+}
+.customAntTable
+  :global(.ant-table-tbody > tr.ant-table-placeholder > td) {
+  background-color: #454343 !important;
+  color: #fff;
+}
+/* ===== Empty Row Hover (No Records) ===== */
+
+.customAntTable
+  :global(.ant-table-tbody > tr.ant-table-placeholder:hover > td) {
+  background-color: #383838 !important;
+  color: #fff !important;
+}
+
+/* Also cover expanded empty rows */
+
+.customAntTable
+  :global(.ant-table-expanded-row-fixed:hover) {
+  background-color: #383838 !important;
+}
+
+/* Empty row (TR itself) */
+.customAntTable
+  :global(.ant-table-tbody > tr.ant-table-placeholder) {
+  background: #454343 !important;
+}
+
+.customAntTable
+  :global(.ant-table-tbody > tr.ant-table-placeholder > td) {
+  border-radius: 0 0 8px 8px !important;
+  border-top: none !important;
+  background-color: #454343 !important;
+  overflow: hidden;
+}
+/* Target the empty state cell specifically */
+.customAntTable :global(.ant-table-tbody > tr.ant-table-placeholder > td) {
+  border-radius: 0 0 6px 6px !important;
+  border-top: none !important;
+  overflow: hidden; /* Ensures the inner div doesn't bleed out */
+}
+
+/* Ensure the inner fixed div you mentioned doesn't overlap the corners */
+.customAntTable :global(.ant-table-expanded-row-fixed) {
+  background: transparent !important; /* Let the TD handle the color */
+  border-radius: 0 0 6px 6px !important;
+}
+.sopHilOuterModal .ant-modal-close .anticon,
+.sopHilOuterModal .ant-modal-close-x .anticon {
+  color: white !important;
+}
+.sopHilOuterModal .ant-modal-close-icon .anticon {
+  color: white !important;
+  fill: white !important;   /* ← important for <svg> */
+}
+.sopHilOuterModal .anticon {
+  color: white !important;
+  fill: white !important;
+}
+.sopHilOuterModal .ant-modal-close {
+  color: white !important;
+}
+
+.sopHilOuterModal .ant-modal-close .anticon {
+  color: currentColor !important;
+  fill: currentColor !important;
+}
+
+/* Optional — nicer hover */
+.sopHilOuterModal .ant-modal-close:hover {
+  color: rgba(255, 255, 255, 0.65) !important;
+}
+.actionIcon {
+  font-size: clamp(13px, 1vw, 16px);
+}

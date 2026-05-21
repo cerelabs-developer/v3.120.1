@@ -1,0 +1,49 @@
+@media print {
+    @page {
+      size: A4;
+      margin: 6rem 3rem;
+      @top-right {
+        content: element(header);
+      }
+    }
+    #header {
+      position: running(header);
+    }
+    footer {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+    }
+    #footer {
+      display: flex;
+      justify-content: space-between;
+      color: gray;
+      font-size: 14px;
+      margin-bottom: 0;
+    }
+    .left-footer {
+      bottom: 0;
+      left: 0;
+    }
+    .right-footer {
+      bottom: 0;
+      right: 0;
+    }
+    img {
+      height: 3.5rem;
+    }
+    body {
+      margin: 0px;
+    }
+    table {
+      table-layout: fixed;
+      word-wrap: break-word;
+      border: 1px solid black; /* Add border for table outline */
+      border-collapse: collapse; /* Ensure borders are collapsed */
+    }
+    th, td {
+      border: 1px solid black; /* Add border for table cells */
+    }
+  }
+  

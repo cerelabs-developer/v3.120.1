@@ -1,0 +1,210 @@
+/* ================= Layout ================= */
+
+.homeLayout {
+  min-height: 100vh;
+  background: #1F1F1F;
+}
+
+
+
+/* ================= Content ================= */
+
+.homeContent {
+  padding: 40px;
+}
+
+.homeTitle {
+  color: #ffffff !important;
+
+  margin-bottom: 24px !important;
+
+  text-align: left;
+}
+
+
+/* ================= Loader ================= */
+
+.loader {
+  display: flex;
+  justify-content: center;
+
+  margin-top: 80px;
+}
+
+
+/* ================= Apps Grid ================= */
+
+/* .appsRow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 16px;
+} */
+.appsRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+  width: 100%;
+  align-items: start;
+}
+
+
+/* ================= App Tile ================= */
+
+.appTile {
+  background: linear-gradient(180deg, #2b2b2b 0%, #1f1f1f 100%);
+
+  border-radius: 10px;
+  
+  border: 1px solid #4a4a4a;
+
+  padding: 18px;
+
+  height: 185px;
+  width: 220px;
+
+  cursor: pointer;
+
+  display: flex;
+  flex-direction: column;
+
+  transition: all 0.25s ease;
+}
+
+.appTile:hover {
+  transform: translateY(-4px);
+  border-color: #6a6a6a;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+
+/* ================= Tile Header ================= */
+
+.tileHeader {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid #777777;
+}
+
+
+/* Icon */
+
+.tileIcon {
+  width: 38px;
+  height: 38px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+  background: #353535;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.tileIcon img {
+  width: 80%;
+  height: 80%;
+
+  object-fit: contain;
+
+  filter: brightness(0) invert(1);
+}
+
+
+/* Title + Type */
+
+.tileHeading {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.tileHeading h4 {
+  margin: 0;
+  font-weight: 600;
+  line-height: 1.4;
+  font-size: 0.72rem;
+  color: #ffffff;
+}
+
+.tileHeading span {
+  font-size: 10px;
+
+  margin-top: 3px;
+
+  letter-spacing: 0.7px;
+
+  color: #9c9c9c;
+}
+
+
+/* ================= Description ================= */
+
+.tileDesc {
+  margin-top: 4px;
+
+  line-height: 1.45;
+
+  color: #d4d4d4;
+  
+  display: -webkit-box;
+
+  -webkit-box-orient: vertical;
+
+
+  overflow: hidden;
+  font-size: 0.8em;
+}
+
+
+/* ================= Responsive ================= */
+
+@media (max-width: 768px) {
+
+  .homeContent {
+    padding: 40px;
+  }
+
+  .homeHeader {
+    padding: 0 12px;
+  }
+
+  .appsRow {
+    justify-content: center;
+  }
+}
+
+/* ================= App Tile Animation ================= */
+
+@keyframes tileFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.appTile {
+  animation: tileFadeIn 0.12s ease-out;
+}
+.noApps {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  color: #888;
+  font-size: 16px;
+}

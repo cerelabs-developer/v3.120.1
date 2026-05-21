@@ -1,0 +1,59 @@
+{
+  "usecases": [
+    {
+      "buttonImageURL": "Library.svg",
+      "buttonText": "Knowledge Repository",
+      "buttonInfo": "Your organization's knowledge",
+      "buttonLink": "http://localhost:51129/collator/?",
+      "usecase": "",
+      "selection": "",
+      "function": "useDocumentLibrary"
+    }
+  ],
+  "showUsecases": true,
+  "tasks": [],
+  "showTasks": false,
+  "configurations": [
+    {
+      "buttonText": "Knowledge Sources",
+      "buttonLink": "knowledge_sources",
+      "function": "ConfigureKnowledgeSources"
+    },
+    {
+      "buttonText": "Channels",
+      "buttonLink": "channels",
+      "function": "ConfigureChannels"
+    },
+    {
+      "buttonText": "Document Processors",
+      "buttonLink": "document_processors",
+      "function": "ConfigureDocumentProcessors"
+    },
+    {
+      "buttonText": "Manage Protofacts",
+      "buttonLink": "protoFact",
+      "function": "useProtofact"
+    },
+    {
+      "buttonText": "Manage Facts",
+      "buttonLink": "fact",
+      "function": "useFact"
+    },
+    {
+      "buttonText": "Admin Panel",
+      "buttonLink": "http://localhost:51130/AdminPanel",
+      "function": "useBillingAdminPanel"
+    },
+    {
+      "buttonText": "Custom Actions",
+      "buttonLink": "http://localhost:51136/?",
+      "function": "CustomFunctionConfiguration"
+    },
+    {
+      "buttonText": "Configure Project Type",
+      "buttonLink": "project_type",
+      "function": "ProjectTypeConfiguration"
+    }
+  ],
+  "showConfigurations": true
+}

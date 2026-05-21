@@ -1,0 +1,107 @@
+.header {
+  height: 60px;
+  background: #1F1F1F;
+  border-bottom: 1px solid #6B6B6B;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+/* Home Header Override */  
+.homeHeader {
+  background-color: #303030 !important;
+}
+
+/* Logo */
+
+.logoBox {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.logo {
+  height: auto;
+  width: 100%;
+  max-width: 80px;
+  object-fit: contain;
+}
+
+.logoText {
+  font-size: 16px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* Right Section */
+
+.rightSection {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+
+
+/* User */
+
+.userBox {
+  display: flex;
+  align-items: center;
+  gap: 55px;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.5px !important;
+
+}
+
+.userIcon {
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+  filter: brightness(0) invert(1);
+}
+
+/* Dropdown */
+
+/* Dropdown wrapper */
+.userDropdown {
+  background: #2a2a2a !important;
+  border: 1px solid #3a3a3a !important;
+}
+
+/* Actual menu container */
+.userDropdown :global(.ant-dropdown-menu) {
+  background: #2a2a2a !important;
+  border-radius: 8px;
+  padding: 6px 0;
+}
+
+/* Menu item text */
+.userDropdown :global(.ant-dropdown-menu-item) {
+  color: #ffffff !important;
+  font-size: 0.72rem !important; 
+}
+
+/* Hover state */
+.userDropdown :global(.ant-dropdown-menu-item:hover) {
+  background: #3a3a3a !important;
+  color: #ffffff !important;
+}
+
+/* Divider (if ever added) */
+.userDropdown :global(.ant-dropdown-menu-item-divider) {
+  background: #3a3a3a !important;
+}
+
+.userDropdown :global(.ant-dropdown-menu-item .anticon) {
+  color: #ffffff !important;
+  font-size: 13px;
+  margin-right: 15px;
+}
+.userDropdown :global(.ant-dropdown-menu-item .ant-dropdown-menu-item-icon) {
+  color: #ffffff !important;
+  font-size: 13px;
+  margin-right: 15px;
+}

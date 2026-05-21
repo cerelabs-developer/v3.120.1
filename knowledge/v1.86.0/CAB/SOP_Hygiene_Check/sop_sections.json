@@ -1,0 +1,23 @@
+{
+  "Manifacturing": {
+    "Equipment": [
+      {
+        "Section": "Purpose",
+        "Sub_Sections": []
+      },
+      {
+        "Section": "Scope",
+        "Sub_Sections": []
+      },
+      {
+        "Section": "Responsibilty",
+        "Sub_Sections": [
+          {
+            "Section": "Roles",
+            "Sub_Sections": []
+          }
+        ]
+      }
+    ]
+  }
+}

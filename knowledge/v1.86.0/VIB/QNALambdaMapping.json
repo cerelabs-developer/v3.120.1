@@ -1,0 +1,2323 @@
+{
+  "Generic_QAFast": {
+    "Get Answer": [
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "openai_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_ada_002_lambda",
+            "class_name": "GenerateTextEmbeddingUsingAda002Lambda",
+            "ui_message": "Searching relevant projects",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "ui_message": "Finding correct source material",
+            "order": 2
+          },
+          {
+            "module_name": "vib_generate_prompt_lambda",
+            "class_name": "VIBGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "ui_message": "Generating answer",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          },
+          {
+            "module_name": "generate_summary_of_question_and_answer_lambda",
+            "class_name": "GenerateSummaryOfQuestionAndAnswerLambda",
+            "order": 6
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "openai_helper",
+        "document_type_code": [
+          "CRT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "crt_multi_hop_qna_lambda",
+            "class_name": "CrtMultiHopQnALambda",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "openai_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_gte_large_lambda",
+            "class_name": "GenerateTextEmbeddingUsingGteLargeLambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_generate_prompt_lambda",
+            "class_name": "VIBGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          },
+          {
+            "module_name": "generate_summary_of_question_and_answer_lambda",
+            "class_name": "GenerateSummaryOfQuestionAndAnswerLambda",
+            "order": 6
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "openai_helper",
+        "document_type_code": [
+          "CRT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "crt_multi_hop_qna_lambda",
+            "class_name": "CrtMultiHopQnALambda",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "ollama_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_ada_002_lambda",
+            "class_name": "GenerateTextEmbeddingUsingAda002Lambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_ollama_generate_prompt_lambda",
+            "class_name": "VIBOllamaGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_ollama_lambda",
+            "class_name": "QueryOllamaLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          },
+          {
+            "module_name": "generate_summary_of_question_and_answer_lambda",
+            "class_name": "GenerateSummaryOfQuestionAndAnswerLambda",
+            "order": 6
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "ollama_helper",
+        "document_type_code": [
+          "CRT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "crt_multi_hop_qna_lambda",
+            "class_name": "CrtMultiHopQnALambda",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "ollama_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_gte_large_lambda",
+            "class_name": "GenerateTextEmbeddingUsingGteLargeLambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_ollama_generate_prompt_lambda",
+            "class_name": "VIBOllamaGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_ollama_lambda",
+            "class_name": "QueryOllamaLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          },
+          {
+            "module_name": "generate_summary_of_question_and_answer_lambda",
+            "class_name": "GenerateSummaryOfQuestionAndAnswerLambda",
+            "order": 6
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "ollama_helper",
+        "document_type_code": [
+          "CRT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "crt_multi_hop_qna_lambda",
+            "class_name": "CrtMultiHopQnALambda",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "azure_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_ada_002_lambda",
+            "class_name": "GenerateTextEmbeddingUsingAda002Lambda",
+            "ui_message": "Searching relevant projects",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "ui_message": "Finding correct source material",
+            "order": 2
+          },
+          {
+            "module_name": "vib_generate_prompt_lambda",
+            "class_name": "VIBGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "ui_message": "Generating answer",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          },
+          {
+            "module_name": "generate_summary_of_question_and_answer_lambda",
+            "class_name": "GenerateSummaryOfQuestionAndAnswerLambda",
+            "order": 6
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "azure_helper",
+        "document_type_code": [
+          "CRT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "crt_multi_hop_qna_lambda",
+            "class_name": "CrtMultiHopQnALambda",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "azure_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_gte_large_lambda",
+            "class_name": "GenerateTextEmbeddingUsingGteLargeLambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_generate_prompt_lambda",
+            "class_name": "VIBGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          },
+          {
+            "module_name": "generate_summary_of_question_and_answer_lambda",
+            "class_name": "GenerateSummaryOfQuestionAndAnswerLambda",
+            "order": 6
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "azure_helper",
+        "document_type_code": [
+          "CRT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "crt_multi_hop_qna_lambda",
+            "class_name": "CrtMultiHopQnALambda",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "qwen3-06b-8q",
+        "large_language_model_helper_module_name": "ollama_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_qwen3_embedding_model_lambda",
+            "class_name": "GenerateTextEmbeddingUsingQwen3EmbeddingModelLambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_ollama_generate_prompt_lambda",
+            "class_name": "VIBOllamaGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_ollama_lambda",
+            "class_name": "QueryOllamaLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          },
+          {
+            "module_name": "generate_summary_of_question_and_answer_lambda",
+            "class_name": "GenerateSummaryOfQuestionAndAnswerLambda",
+            "order": 6
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "qwen3-06b-8q",
+        "large_language_model_helper_module_name": "ollama_helper",
+        "document_type_code": [
+          "CRT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "crt_multi_hop_qna_lambda",
+            "class_name": "CrtMultiHopQnALambda",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "qwen3-06b-8q",
+        "large_language_model_helper_module_name": "azure_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_qwen3_embedding_model_lambda",
+            "class_name": "GenerateTextEmbeddingUsingQwen3EmbeddingModelLambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_generate_prompt_lambda",
+            "class_name": "VIBGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          },
+          {
+            "module_name": "generate_summary_of_question_and_answer_lambda",
+            "class_name": "GenerateSummaryOfQuestionAndAnswerLambda",
+            "order": 6
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "qwen3-06b-8q",
+        "large_language_model_helper_module_name": "azure_helper",
+        "document_type_code": [
+          "CRT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "crt_multi_hop_qna_lambda",
+            "class_name": "CrtMultiHopQnALambda",
+            "order": 1
+          }
+        ]
+      }
+    ],
+    "Get Document": [
+      {
+        "text_embedding_model_code": "ada-002",
+        "lambdas": [
+          {
+            "module_name": "topic_detection_lambda",
+            "class_name": "TopicDetectionLambda",
+            "ui_message":"Finding relevant documents",
+            "order": 1
+          },          
+          {
+            "module_name": "metadata_retrieval_lambda",
+            "class_name": "MetaDataRetrievalLambda",
+            "ui_message": "Refining results and preparing best matches",
+            "order": 2
+          },
+          {
+            "module_name": "generate_text_embedding_using_ada_002_lambda",
+            "class_name": "GenerateTextEmbeddingUsingAda002Lambda",
+            "order": 3
+          },
+          {
+            "module_name": "embedding_search_retrieval_lambda",
+            "class_name": "EmbeddingSearchRetrievalLambda",
+            "ui_message": "Matching your query with the most relevant documents",
+            "order": 4
+          },
+          {
+            "module_name": "document_searchability_consolidate_output_lambda",
+            "class_name": "DocumentSearchabilityConsolidateOutputLambda",
+            "ui_message":"Preparing final results",
+            "order": 5
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_gte_large_lambda",
+            "class_name": "GenerateTextEmbeddingUsingGteLargeLambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "qa_retrieve_schema_for_tabular_data",
+            "class_name": "QARetrieveSchemaForTabularData",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "qa_retrieve_sql_query_for_tabular_data",
+            "class_name": "QARetrieveSQLQueryForTabularData",
+            "order": 5
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 6
+          },
+          {
+            "module_name": "retrieve_rows_using_sql_query_for_excel_lambda",
+            "class_name": "RetrieveRowsUsingSqlQueryForExcelLambda",
+            "order": 7
+          },
+          {
+            "module_name": "qa_response_formatter_for_sql_data",
+            "class_name": "QAResponseFormatterForSQLData",
+            "order": 8
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 9
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 10
+          }
+        ]
+      }
+    ]
+  },
+  "Generic_QAFast_For_Excel": {
+    "Get Answer": [
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "openai_helper",
+        "document_type_code": [
+          "E01"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_ada_002_lambda",
+            "class_name": "GenerateTextEmbeddingUsingAda002Lambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "qa_retrieve_schema_for_tabular_data",
+            "class_name": "QARetrieveSchemaForTabularData",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "qa_retrieve_sql_query_for_tabular_data",
+            "class_name": "QARetrieveSQLQueryForTabularData",
+            "order": 5
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 6
+          },
+          {
+            "module_name": "retrieve_rows_using_sql_query_for_excel_lambda",
+            "class_name": "RetrieveRowsUsingSqlQueryForExcelLambda",
+            "order": 7
+          },
+          {
+            "module_name": "qa_response_formatter_for_sql_data",
+            "class_name": "QAResponseFormatterForSQLData",
+            "order": 8
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 9
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 10
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "openai_helper",
+        "document_type_code": [
+          "E01"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_gte_large_lambda",
+            "class_name": "GenerateTextEmbeddingUsingGteLargeLambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "qa_retrieve_schema_for_tabular_data",
+            "class_name": "QARetrieveSchemaForTabularData",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "qa_retrieve_sql_query_for_tabular_data",
+            "class_name": "QARetrieveSQLQueryForTabularData",
+            "order": 5
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 6
+          },
+          {
+            "module_name": "retrieve_rows_using_sql_query_for_excel_lambda",
+            "class_name": "RetrieveRowsUsingSqlQueryForExcelLambda",
+            "order": 7
+          },
+          {
+            "module_name": "qa_response_formatter_for_sql_data",
+            "class_name": "QAResponseFormatterForSQLData",
+            "order": 8
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 9
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 10
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "ollama_helper",
+        "document_type_code": [
+          "E01"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_ada_002_lambda",
+            "class_name": "GenerateTextEmbeddingUsingAda002Lambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "qa_ollama_retrieve_schema_for_tabular_data",
+            "class_name": "QAOllamaRetrieveSchemaForTabularData",
+            "order": 3
+          },
+          {
+            "module_name": "query_ollama_lambda",
+            "class_name": "QueryOllamaLambda",
+            "order": 4
+          },
+          {
+            "module_name": "qa_ollama_retrieve_sql_query_for_tabular_data",
+            "class_name": "QAOllamaRetrieveSQLQueryForTabularData",
+            "order": 5
+          },
+          {
+            "module_name": "query_ollama_lambda",
+            "class_name": "QueryOllamaLambda",
+            "order": 6
+          },
+          {
+            "module_name": "retrieve_rows_using_sql_query_for_excel_lambda",
+            "class_name": "RetrieveRowsUsingSqlQueryForExcelLambda",
+            "order": 7
+          },
+          {
+            "module_name": "qa_ollama_response_formatter_for_sql_data",
+            "class_name": "QAOllamaResponseFormatterForSQLData",
+            "order": 8
+          },
+          {
+            "module_name": "query_ollama_lambda",
+            "class_name": "QueryOllamaLambda",
+            "order": 9
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 10
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "ollama_helper",
+        "document_type_code": [
+          "E01"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_gte_large_lambda",
+            "class_name": "GenerateTextEmbeddingUsingGteLargeLambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "qa_ollama_retrieve_schema_for_tabular_data",
+            "class_name": "QAOllamaRetrieveSchemaForTabularData",
+            "order": 3
+          },
+          {
+            "module_name": "query_ollama_lambda",
+            "class_name": "QueryOllamaLambda",
+            "order": 4
+          },
+          {
+            "module_name": "qa_ollama_retrieve_sql_query_for_tabular_data",
+            "class_name": "QAOllamaRetrieveSQLQueryForTabularData",
+            "order": 5
+          },
+          {
+            "module_name": "query_ollama_lambda",
+            "class_name": "QueryOllamaLambda",
+            "order": 6
+          },
+          {
+            "module_name": "retrieve_rows_using_sql_query_for_excel_lambda",
+            "class_name": "RetrieveRowsUsingSqlQueryForExcelLambda",
+            "order": 7
+          },
+          {
+            "module_name": "qa_ollama_response_formatter_for_sql_data",
+            "class_name": "QAOllamaResponseFormatterForSQLData",
+            "order": 8
+          },
+          {
+            "module_name": "query_ollama_lambda",
+            "class_name": "QueryOllamaLambda",
+            "order": 9
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 10
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "azure_helper",
+        "document_type_code": [
+          "E01"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_ada_002_lambda",
+            "class_name": "GenerateTextEmbeddingUsingAda002Lambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "qa_retrieve_schema_for_tabular_data",
+            "class_name": "QARetrieveSchemaForTabularData",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "qa_retrieve_sql_query_for_tabular_data",
+            "class_name": "QARetrieveSQLQueryForTabularData",
+            "order": 5
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 6
+          },
+          {
+            "module_name": "retrieve_rows_using_sql_query_for_excel_lambda",
+            "class_name": "RetrieveRowsUsingSqlQueryForExcelLambda",
+            "order": 7
+          },
+          {
+            "module_name": "qa_response_formatter_for_sql_data",
+            "class_name": "QAResponseFormatterForSQLData",
+            "order": 8
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 9
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 10
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "azure_helper",
+        "document_type_code": [
+          "E01"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_gte_large_lambda",
+            "class_name": "GenerateTextEmbeddingUsingGteLargeLambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "qa_retrieve_schema_for_tabular_data",
+            "class_name": "QARetrieveSchemaForTabularData",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "qa_retrieve_sql_query_for_tabular_data",
+            "class_name": "QARetrieveSQLQueryForTabularData",
+            "order": 5
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 6
+          },
+          {
+            "module_name": "retrieve_rows_using_sql_query_for_excel_lambda",
+            "class_name": "RetrieveRowsUsingSqlQueryForExcelLambda",
+            "order": 7
+          },
+          {
+            "module_name": "qa_response_formatter_for_sql_data",
+            "class_name": "QAResponseFormatterForSQLData",
+            "order": 8
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 9
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 10
+          }
+        ]
+      }
+    ]
+  },
+  "Conversation_Search": {
+    "Get Answer": [
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "openai_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "openai_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "ollama_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "query_ollama_lambda",
+            "class_name": "QueryOllamaLambda",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "ollama_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "query_ollama_lambda",
+            "class_name": "QueryOllamaLambda",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "azure_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "azure_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 1
+          }
+        ]
+      }
+    ]
+  },
+  "Conversation_Search_QAFast": {
+    "Get Answer": [
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "openai_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_ada_002_lambda",
+            "class_name": "GenerateTextEmbeddingUsingAda002Lambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_generate_prompt_lambda",
+            "class_name": "VIBGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "openai_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_gte_large_lambda",
+            "class_name": "GenerateTextEmbeddingUsingGteLargeLambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_generate_prompt_lambda",
+            "class_name": "VIBGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "ollama_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_ada_002_lambda",
+            "class_name": "GenerateTextEmbeddingUsingAda002Lambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_ollama_generate_prompt_lambda",
+            "class_name": "VIBOllamaGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_ollama_lambda",
+            "class_name": "QueryOllamaLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "ollama_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_gte_large_lambda",
+            "class_name": "GenerateTextEmbeddingUsingGteLargeLambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_ollama_generate_prompt_lambda",
+            "class_name": "VIBOllamaGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_ollama_lambda",
+            "class_name": "QueryOllamaLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "azure_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_ada_002_lambda",
+            "class_name": "GenerateTextEmbeddingUsingAda002Lambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_generate_prompt_lambda",
+            "class_name": "VIBGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "azure_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_gte_large_lambda",
+            "class_name": "GenerateTextEmbeddingUsingGteLargeLambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_generate_prompt_lambda",
+            "class_name": "VIBGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          }
+        ]
+      }
+    ]
+  },
+  "Generic_QBasedExtract": {
+    "Get Answer": [
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "openai_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_ada_002_lambda",
+            "class_name": "GenerateTextEmbeddingUsingAda002Lambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_generate_prompt_lambda",
+            "class_name": "VIBGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "openai_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_gte_large_lambda",
+            "class_name": "GenerateTextEmbeddingUsingGteLargeLambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_generate_prompt_lambda",
+            "class_name": "VIBGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "ollama_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_ada_002_lambda",
+            "class_name": "GenerateTextEmbeddingUsingAda002Lambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_ollama_generate_prompt_lambda",
+            "class_name": "VIBOllamaGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_ollama_lambda",
+            "class_name": "QueryOllamaLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "ollama_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_gte_large_lambda",
+            "class_name": "GenerateTextEmbeddingUsingGteLargeLambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_ollama_generate_prompt_lambda",
+            "class_name": "VIBOllamaGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_ollama_lambda",
+            "class_name": "QueryOllamaLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "azure_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_ada_002_lambda",
+            "class_name": "GenerateTextEmbeddingUsingAda002Lambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_generate_prompt_lambda",
+            "class_name": "VIBGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "azure_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_gte_large_lambda",
+            "class_name": "GenerateTextEmbeddingUsingGteLargeLambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_generate_prompt_lambda",
+            "class_name": "VIBGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          }
+        ]
+      }
+    ]
+  },
+  "Generic_QA_For_Contract": {
+    "Get Answer": [
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "openai_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_ada_002_lambda",
+            "class_name": "GenerateTextEmbeddingUsingAda002Lambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_generate_prompt_lambda",
+            "class_name": "VIBGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "openai_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_gte_large_lambda",
+            "class_name": "GenerateTextEmbeddingUsingGteLargeLambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_generate_prompt_lambda",
+            "class_name": "VIBGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "ollama_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_ada_002_lambda",
+            "class_name": "GenerateTextEmbeddingUsingAda002Lambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_ollama_generate_prompt_lambda",
+            "class_name": "VIBOllamaGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_ollama_lambda",
+            "class_name": "QueryOllamaLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "ollama_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_gte_large_lambda",
+            "class_name": "GenerateTextEmbeddingUsingGteLargeLambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_ollama_generate_prompt_lambda",
+            "class_name": "VIBOllamaGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_ollama_lambda",
+            "class_name": "QueryOllamaLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "azure_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_ada_002_lambda",
+            "class_name": "GenerateTextEmbeddingUsingAda002Lambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_generate_prompt_lambda",
+            "class_name": "VIBGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "azure_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "CRT001",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_gte_large_lambda",
+            "class_name": "GenerateTextEmbeddingUsingGteLargeLambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_generate_prompt_lambda",
+            "class_name": "VIBGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          }
+        ]
+      }
+    ]
+  },
+  "Question_And_Answer": {
+    "Get Answer": [
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "openai_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_ada_002_lambda",
+            "class_name": "GenerateTextEmbeddingUsingAda002Lambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_generate_prompt_lambda",
+            "class_name": "VIBGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          },
+          {
+            "module_name": "generate_summary_of_question_and_answer_lambda",
+            "class_name": "GenerateSummaryOfQuestionAndAnswerLambda",
+            "order": 6
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "openai_helper",
+        "document_type_code": [
+          "CRT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "crt_multi_hop_qna_lambda",
+            "class_name": "CrtMultiHopQnALambda",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "openai_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_gte_large_lambda",
+            "class_name": "GenerateTextEmbeddingUsingGteLargeLambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_generate_prompt_lambda",
+            "class_name": "VIBGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          },
+          {
+            "module_name": "generate_summary_of_question_and_answer_lambda",
+            "class_name": "GenerateSummaryOfQuestionAndAnswerLambda",
+            "order": 6
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "openai_helper",
+        "document_type_code": [
+          "CRT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "crt_multi_hop_qna_lambda",
+            "class_name": "CrtMultiHopQnALambda",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "ollama_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_ada_002_lambda",
+            "class_name": "GenerateTextEmbeddingUsingAda002Lambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_ollama_generate_prompt_lambda",
+            "class_name": "VIBOllamaGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_ollama_lambda",
+            "class_name": "QueryOllamaLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          },
+          {
+            "module_name": "generate_summary_of_question_and_answer_lambda",
+            "class_name": "GenerateSummaryOfQuestionAndAnswerLambda",
+            "order": 6
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "ollama_helper",
+        "document_type_code": [
+          "CRT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "crt_multi_hop_qna_lambda",
+            "class_name": "CrtMultiHopQnALambda",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "ollama_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_gte_large_lambda",
+            "class_name": "GenerateTextEmbeddingUsingGteLargeLambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_ollama_generate_prompt_lambda",
+            "class_name": "VIBOllamaGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_ollama_lambda",
+            "class_name": "QueryOllamaLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          },
+          {
+            "module_name": "generate_summary_of_question_and_answer_lambda",
+            "class_name": "GenerateSummaryOfQuestionAndAnswerLambda",
+            "order": 6
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "ollama_helper",
+        "document_type_code": [
+          "CRT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "crt_multi_hop_qna_lambda",
+            "class_name": "CrtMultiHopQnALambda",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "azure_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_ada_002_lambda",
+            "class_name": "GenerateTextEmbeddingUsingAda002Lambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_generate_prompt_lambda",
+            "class_name": "VIBGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          },
+          {
+            "module_name": "generate_summary_of_question_and_answer_lambda",
+            "class_name": "GenerateSummaryOfQuestionAndAnswerLambda",
+            "order": 6
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "ada-002",
+        "large_language_model_helper_module_name": "azure_helper",
+        "document_type_code": [
+          "CRT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "crt_multi_hop_qna_lambda",
+            "class_name": "CrtMultiHopQnALambda",
+            "order": 1
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "azure_helper",
+        "document_type_code": [
+          "O01",
+          "C01",
+          "L01",
+          "AN01",
+          "R01",
+          "P01",
+          "E01",
+          "S01",
+          "SNT001",
+          "PD001",
+          "CRTSNT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "generate_text_embedding_using_gte_large_lambda",
+            "class_name": "GenerateTextEmbeddingUsingGteLargeLambda",
+            "order": 1
+          },
+          {
+            "module_name": "vib_filter_and_search_vectors_lambda",
+            "class_name": "VIBFilterAndSearchVectorsLambda",
+            "order": 2
+          },
+          {
+            "module_name": "vib_generate_prompt_lambda",
+            "class_name": "VIBGeneratePromptLambda",
+            "order": 3
+          },
+          {
+            "module_name": "query_gpt_lambda",
+            "class_name": "QueryGptLambda",
+            "order": 4
+          },
+          {
+            "module_name": "vib_response_formatter_lambda",
+            "class_name": "VIBResponseFormatterLambda",
+            "order": 5
+          },
+          {
+            "module_name": "generate_summary_of_question_and_answer_lambda",
+            "class_name": "GenerateSummaryOfQuestionAndAnswerLambda",
+            "order": 6
+          }
+        ]
+      },
+      {
+        "text_embedding_model_code": "gte-large",
+        "large_language_model_helper_module_name": "azure_helper",
+        "document_type_code": [
+          "CRT001"
+        ],
+        "lambdas": [
+          {
+            "module_name": "crt_multi_hop_qna_lambda",
+            "class_name": "CrtMultiHopQnALambda",
+            "order": 1
+          }
+        ]
+      }
+    ]
+  }
+}

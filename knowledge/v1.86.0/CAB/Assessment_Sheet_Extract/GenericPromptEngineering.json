@@ -1,0 +1,15 @@
+{
+  "PromptEngineering": [
+    {
+      "DataObjectType": "0001",
+      "Prompt": [
+        {
+          "PromptCode": "C_0011",
+          "PromptAnswerFilename": " Question Bank",
+          "PromptResponse": "Presenting your standards Question Bank in a visually appealing PDF format.",
+          "SystemMessage": "[{\"role\":\"system\",\"content\":\"Based on the given SOP, generate 5 multiple choice questions that will help assess the understanding of the person who is reading this SOP for training purposes. Let some of the questions be related to the process flow. Every questions should have four answer choices. One of it should be correct and the other three should be wrong. Also indicate the choice which is the correct answer. The output should be in a JSON format provided in the assistant. Make sure that the provided output is a valid JSON. Try to provide the output under the number of tokens do not give incomplete JSON as output.\"},{\"role\":\"user\",\"content\":\"The User account creation/ modification/ Password reset/ Unlock / disable process shall be\\nfollowed as per SOP AL/IT/029.\\nUpon receipt of disable request through ITSM, User ID shall be disabled or removed based on\\nthe capability of individual software. Otherwise, removal of access rights / privilege roles or\\nlocking of account or resetting the password of account shall be performed where applicable.\\nIT Head/Designee should be responsible to maintain the administrator credentials of\\nAdministrator / Master Admin in a sealed envelope. The default password shall be changed\\nprior to storage of sealed envelope based on the capability of individual software.\\nThe System / Software shall be validated as per the current version of applicable validation\\nprocedure. The Validation document includes the security configuration and associated\\ntesting.\\nNote: Wherever LDAP enabled in specific application user / supervisor shall ensure the\\navailability of account in active directory to map the account in respective application while\\ncreation of new ID.\\nIn case of Chromeleon user is qualified for HPLC and not qualified for GC, only HPLC\\naccess group shall be selected in ITSM application.\\n*IT Administrator shall initiate ITSM request to ensure the newly added systems are included\\nfor user management scope.\"},{\"role\":\"assistant\",\"content\":\"[{\\\"Question\\\":\\\"who shall be validated as per the current version of applicable validation procedure.?\\\",\\\"Options\\\":[{\\\"1\\\":\\\"Head/Designee\\\",\\\"2\\\":\\\"System / Software\\\",\\\"3\\\":\\\"User\\\",\\\"4\\\":\\\"IT\\\"}],\\\"Correct Answer\\\":\\\"System / Software\\\"}]\"}]"
+        }
+      ]
+    }
+  ]
+}

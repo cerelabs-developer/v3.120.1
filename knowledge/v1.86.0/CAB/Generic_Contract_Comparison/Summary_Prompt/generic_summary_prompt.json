@@ -1,0 +1,10 @@
+[
+    {
+      "role": "system",
+      "content": "User will provide text from a document, please give a summary of the content."
+    },
+    {
+      "role": "user",
+      "content": "Context: {CHUNK}"
+    }
+  ]

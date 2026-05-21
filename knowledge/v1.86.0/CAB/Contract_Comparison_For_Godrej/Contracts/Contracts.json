@@ -1,0 +1,14 @@
+{
+  "PromptEngineering": [
+    {
+      "PromptCode": "C_003",
+      "PromptAnswerFilename": " Contract Comparison",
+      "PromptResponse": "Presenting your standards contract comparison in a visually appealing PDF format. Explore the analysis below"
+    },
+    {
+      "PromptCode": "C_004",
+      "PromptAnswerFilename": " Contract Comparison",
+      "PromptResponse": "Presenting your standards contract comparison in a visually appealing PDF format. Explore the analysis below"
+    }
+  ]
+}

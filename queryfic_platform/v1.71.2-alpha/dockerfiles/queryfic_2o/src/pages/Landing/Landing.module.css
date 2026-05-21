@@ -1,0 +1,206 @@
+/* ================= Layout ================= */
+
+.landingLayout {
+  height: 100vh;
+  width: 100%;
+  background-color: #1F1F1F;
+  overflow: hidden;
+  font-weight: lighter;
+}
+
+
+/* ================= Button ================= */
+
+.landingLoginBtn {
+  border-radius: 6px;
+  padding: 6px 20px;
+
+  background: #302e2e !important;
+  border-color: #303030 !important;
+
+  color: #fff;
+
+  border: none;
+}
+.landingLoginBtn:hover{
+  border: none !important;
+  background: #3f3c3c !important;
+}
+
+/* ================= Content ================= */
+
+.landingContent {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  background: #1F1F1F !important;
+
+  min-height: calc(100vh - 64px);
+  width: 100%;
+
+  overflow: hidden;
+}
+
+
+/* ================= Row ================= */
+
+.landingRow {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+
+  padding: 40px 120px;
+}
+
+
+/* ================= Text ================= */
+
+.landingTextBox {
+  text-align: left;
+  padding-right: 40px;
+}
+
+
+.landingTextBox h2 {
+  color: #ffffff;
+  margin-bottom: 30px;
+}
+
+
+.landingDescription {
+  color: #e5e5e5;
+  font-size: 0.82rem;
+  line-height: 1.7;
+  margin-right: 16px;
+  /* max-height: 220px;
+  overflow: hidden; */
+}
+:global(.landingDescriptionHighlight) {
+  font-weight:600;
+}
+
+
+
+/* ================= Image ================= */
+
+.landingImageBox {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-left: 40px;
+}
+
+
+.landingImage {
+  width: 100% !important;
+  max-width: 600px;  
+  height: auto !important;
+  object-fit: contain;
+  margin-left: 30px;
+}
+
+/* ========== Large Screens (1400px+) ========== */
+@media (min-width: 1400px) {
+  .landingImage {
+    max-width: 650px;
+  }
+
+  .landingRow {
+    padding: 60px 180px;
+  }
+}
+
+
+/* ========== Medium Screens (992px - 1399px) ========== */
+@media (max-width: 1399px) {
+  .landingImage {
+    max-width: 500px;
+  }
+}
+
+
+/* ========== Tablet ========== */
+@media (max-width: 991px) {
+  .landingRow {
+    padding: 40px 60px;
+  }
+
+  .landingImage {
+    max-width: 420px;
+    margin-left: 0;
+    margin-top: 40px;
+  }
+
+  .landingTextBox {
+    padding-right: 0;
+    text-align: center;
+  }
+}
+
+
+/* ========== Mobile ========== */
+@media (max-width: 576px) {
+  .landingRow {
+    padding: 30px 20px;
+  }
+
+  .landingImage {
+    max-width: 300px;
+  }
+
+  .landingDescription {
+    font-size: 0.75rem;
+  }
+}
+
+
+@media (min-width: 1400px) {
+  .landingDescription {
+    font-size: 1.05rem;
+  }
+}
+@media (min-width: 1800px) {
+  .landingDescription {
+    font-size: 1.15rem;
+  }
+}
+@media (min-width: 2560px) {
+  .landingDescription {
+    font-size: 1.6rem;
+    line-height: 1.9;
+    color: red;
+  }
+}
+
+/* ================= Animations ================= */
+
+@keyframes slideFadeLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideFadeRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.textAnimate {
+  animation: slideFadeLeft 0.9s ease forwards;
+}
+
+.imageAnimate {
+  animation: slideFadeRight 0.9s ease forwards;
+}

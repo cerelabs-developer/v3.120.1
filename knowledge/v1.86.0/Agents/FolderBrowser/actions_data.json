@@ -1,0 +1,134 @@
+{
+  "Document_Browser_For_Folder": {
+    "Contract": [
+      {
+        "Order": 1,
+        "Action_Text": "Comparison of standards",
+        "Code": "C_001",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "",
+        "Output_data": [
+          {
+            "Output_Type": "pdf",
+            "Code": "C_0013",
+            "Title": "Comparison of standards"
+          }
+        ]
+      },
+      {
+        "Order": 2,
+        "Action_Text": "Summary in numbered list format",
+        "Code": "C_002",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "",
+        "Output_data": [
+          {
+            "Output_Type": "pdf",
+            "Title": "Summary in numbered list format",
+            "Code": "C_0013"
+          }
+        ]
+      },
+      {
+        "Order": 3,
+        "Action_Text": "Compare contracts",
+        "Code": "C_003",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "",
+        "Output_data": [
+          {
+            "Output_Type": "pdf",
+            "Code": "C_0013",
+            "Title": "Compare contracts"
+          }
+        ]
+      },
+      {
+        "Order": 4,
+        "Action_Text": "Generic contracts Comparison",
+        "Code": "C_004",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "",
+        "Output_data": [
+          {
+            "Output_Type": "pdf",
+            "Code": "C_0013",
+            "Title": "Generic contracts Comparison"
+          }
+        ]
+      },
+      {
+        "Order": 5,
+        "Action_Text": "Perform web crawling",
+        "Code": "C_008",
+        "Function_Name": "User_Input_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "",
+        "Output_data": [
+          {
+            "Output_Type": "pdf",
+            "Code": "C_0013",
+            "Title": "Perform web crawling"
+          }
+        ]
+      },
+      {
+        "Order": 6,
+        "Action_Text": "Compare AMC",
+        "Code": "C_009",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "",
+        "Output_data": [
+          {
+            "Output_Type": "xlsx",
+            "Code": "C_0013",
+            "Title": "Compare AMC"
+          }
+        ]
+      },
+      {
+        "Order": 7,
+        "Action_Text": "Advance query",
+        "Code": "C_010",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": true,
+        "Widget_Render_Key": "Question_Based_Action_Normal",
+        "Output_data": [
+          {
+            "Output_Type": "qna",
+            "Code": "C_0012",
+            "Title": "Advance query"
+          }
+        ]
+      },
+      {
+        "Order": 8,
+        "Action_Text": "Find references",
+        "Code": "C_013",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "Find_References_Input",
+        "Output_data": [
+          {
+            "Output_Type": "qna",
+            "Code": "C_0012",
+            "Title": "Find references"
+          }
+        ]
+      }
+    ]
+  }
+}

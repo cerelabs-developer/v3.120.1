@@ -1,0 +1,23 @@
+  .signupBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 110px;   
+  height: 34px;
+  border-radius: 20px;
+  padding: 6px 18px;
+  background: #d6d6d6ea !important;
+  border: none !important;
+  color: #1f1f1f !important;
+  font-size: 0.82rem;
+  transition: all 0.25s ease;
+}
+
+.signupBtn:hover {
+  background: #eaeaea !important;
+}
+
+.signupBtn:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}

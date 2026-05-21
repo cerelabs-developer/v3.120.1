@@ -1,0 +1,824 @@
+/* ===============================
+   ROOT
+================================ */
+
+.sidebarRoot {
+  width: 100%;
+  height: 100vh !important;
+  background: #1f1f1f;
+  border-right: 2px solid #404040;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* ===============================
+   HEADER / LOGO
+================================ */
+
+.sidebarHeader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0px 10px;
+  min-height: 60px;
+  position: relative; 
+}
+
+
+
+
+.sidebarLogo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  cursor: pointer;
+  margin-bottom: 2px;
+}
+
+.sidebarLogo img {
+  height: auto;
+  width: 100%;
+  max-width: 80px;
+  object-fit: contain;
+}
+
+.logoText {
+  font-size: 18px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* ===============================
+   ACTION BUTTONS
+================================ */
+
+.sidebarActions {
+  margin: 0px 10px 0px 10px;
+  padding: 8px 0;
+  display: flex;
+  flex-direction: column;
+
+  background: #1f1f1f;
+}
+
+
+
+.sidebarActions span {
+  font-size: 0.72rem !important;
+  letter-spacing: 0.01em;
+  padding:2px 0px ;
+}
+
+.sidebarBtn {
+  color: #ffffff !important;
+  text-align: left;
+
+  height: 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  border: none !important;
+  box-shadow: none !important;
+
+  padding: 0 12px;
+
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.sidebarBtn:hover {
+  background: #303030 !important;
+}
+
+.sidebarBtn:focus,
+.sidebarBtn:active {
+  background: #3c3a3a !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* ===============================
+   CHAT HEADER
+================================ */
+
+.sidebarSubtitle {
+  padding: 0px 0px 10px 14px;
+  margin: 8px 8px 4px;
+
+  font-size: 0.72rem !important;
+  color: #9ca3af;
+
+  letter-spacing: 0.2px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  cursor: pointer;
+  user-select: none;
+}
+
+.dropdownHeader {
+  display: flex;
+  justify-content: flex-start;
+  gap: 5px;
+
+  cursor: pointer;
+  user-select: none;
+}
+
+.yourChat {
+  font-weight: 400;
+  color: #9ca3af;
+  font-size: 0.72rem;
+  padding: 2px 0px;
+  margin-left: 3px;
+}
+
+.yourChatIcon {
+  font-size: 9px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  padding-top: 2px;
+}
+
+/* ===============================
+   CHAT LIST
+================================ */
+
+.sidebarChats {
+  flex: 1;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  padding: 0px 0px 0px 12px;
+  margin-bottom: 10px;
+  scrollbar-gutter: stable;
+}
+
+.sidebarTasklist{
+   flex: 1;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+  margin-bottom: 10px;
+  padding: 0px 4px;
+}
+
+/* Scrollbar */
+
+.sidebarChats::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebarChats::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sidebarChats::-webkit-scrollbar-thumb {
+  background: #4a4a4a;
+  border-radius: 3px;
+}
+
+.sidebarChats::-webkit-scrollbar-thumb:hover {
+  background: #5a5a5a;
+}
+
+/* ===============================
+   CHAT ITEM
+================================ */
+
+.chatItem {
+  height: 35px;
+  padding: 5px;
+  padding-left: 12px;
+  margin-bottom: 4px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  border: 1px solid transparent;
+  width: 95%;
+}
+.taskItem {
+    height: 35px;
+    padding: 5px;
+    margin-bottom: 4px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    border: 1px solid transparent;
+    margin: 0px 5px;
+    margin-bottom: 4px;
+  
+}
+.sidebarCollapsed .taskItem{
+  justify-content: center;
+}
+
+.chatItemActive {
+  background: #303030;
+  border: 1px solid #404040;
+}
+
+/* Hover = lighter */
+.chatItem:hover {
+ background: #494949;
+}
+
+/* Selected / Active = stronger */
+.chatItemActive {
+ background: #303030;
+ border: none;
+}
+
+/* Keep chat highlighted when menu is open */
+.chatItem:has(.ant-dropdown-open) {
+  background: #991212 !important;
+  border: 1px solid #404040;
+}
+
+
+/* ===============================
+   CHAT CONTENT
+================================ */
+
+.chatContent {
+  max-width: 100%;
+
+  white-space: nowrap;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.chatContent input {
+  font-size: 0.72rem !important;
+}
+
+.chatContent span {
+  letter-spacing: 0.01em;
+  font-size: 0.72rem;
+}
+
+.chatTitle {
+  color: #ffffff;
+
+  font-size: 0.72rem;
+  font-weight: 400;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ===============================
+   INLINE RENAME INPUT
+================================ */
+
+.chatInlineInput {
+  background: #1f1f1f !important;
+  border: 1px solid #3a3a3a !important;
+
+  color: white !important;
+
+  font-size: 14px;
+
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.chatInlineInput:focus {
+  border-color: #303030 !important;
+  box-shadow: none !important;
+}
+
+/* ===============================
+   OPTIONS BUTTON
+================================ */
+
+.chatOptions {
+  color: white !important;
+
+  padding: 4px !important;
+
+  min-width: 32px;
+  height: 32px;
+
+  rotate: 90deg;
+
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 120ms ease, background 120ms ease;
+}
+
+.chatItem:hover :global(.ant-btn){
+  opacity: 1;
+  visibility: visible;
+}
+
+.chatOptions:hover {
+  border-radius: 6px;
+}
+
+/* ===============================
+   EMPTY / NO CHAT
+================================ */
+
+.noChatsText {
+  color: #ffffff;
+
+  font-size: 14px;
+  opacity: 0.7;
+
+  padding: 12px 0;
+
+  text-align: center;
+}
+
+/* ===============================
+   DELETE MENU ITEM
+================================ */
+
+.chatDeleteItem span {
+  color: #d92d20 !important;
+}
+
+.chatDeleteItem :global(.anticon) {
+  color: #d92d20 !important;
+}
+
+.chatDeleteItem:hover {
+  background-color: rgba(217, 45, 32, 0.08) !important;
+}
+
+/* ===============================
+   SKELETON LOADER
+================================ */
+
+.sidebarLoading {
+  padding: 6px 4px;
+}
+
+.sidebarItemSkeleton {
+  padding: 10px 12px;
+
+  border-radius: 8px;
+
+  margin-bottom: 6px;
+}
+
+.skeletonText {
+  height: 14px;
+  width: 85%;
+
+  border-radius: 6px;
+
+  background-color: #2a2b32;
+}
+
+/* Shimmer */
+
+.shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.shimmer::after {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+
+  transform: translateX(-100%);
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.08),
+    transparent
+  );
+
+  animation: shimmer 1.4s infinite;
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+/* ===============================
+   ACCESSIBILITY
+================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  .shimmer::after {
+    animation: none;
+  }
+}
+
+/* ===============================
+   MOBILE
+================================ */
+
+@media (max-width: 768px) {
+  .sidebarRoot {
+    height: 100% !important;
+  }
+
+  .sidebarSubtitle {
+    padding: 5px 0px 15px 14px;
+  }
+
+  .chatOptions {
+    visibility: visible;
+  }
+}
+
+/* ===============================
+   LARGE SCREEN
+================================ */
+
+@media (min-width: 1440px) {
+  .sidebarActions span,
+  .chatContent span {
+    font-size: 0.82rem !important;
+  }
+
+  .yourChat {
+    font-size: 14px;
+  }
+
+  .chatContent input {
+    font-size: 0.82rem !important;
+  }
+}
+/* ===============================
+   CHAT DROPDOWN 
+================================ */
+
+.chatDropdown :global(.ant-dropdown-menu) {
+  background: #303030;
+  border: 1px solid #404040;
+  border-radius: 8px;
+  margin-top: 3px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+/* Menu Items */
+.chatDropdown :global(.ant-dropdown-menu-item) {
+  color: #ffffff !important;
+  font-size: 13px;
+  padding: 0 10px;         
+  display: flex;
+  align-items: center;     
+  border-radius: 6px;
+
+}
+.chatDropdown :global(.ant-dropdown-menu-title-content){
+  font-size: 0.72rem;
+}
+/* Hover */
+.chatDropdown :global(.ant-dropdown-menu-item:hover) {
+  background: #2D2D2D;
+}
+
+/* Selected */
+.chatDropdown :global(.ant-dropdown-menu-item-selected) {
+  background: #303030;
+}
+
+/* Delete item */
+.chatDropdown :global(.ant-dropdown-menu-item-danger),
+.chatDropdown :global(.ant-dropdown-menu-item-danger span),
+.chatDropdown :global(.ant-dropdown-menu-item-danger .anticon) {
+  color: #d92d20 !important;
+}
+
+/* Icons */
+.chatDropdown :global(.anticon) {
+  font-size: 14px;     
+  color: #ffffff;
+}
+
+.chatDropdown
+  :global(.ant-dropdown-menu-item:nth-child(3)),
+.chatDropdown
+  :global(.ant-dropdown-menu-item:nth-child(3) span),
+.chatDropdown
+  :global(.ant-dropdown-menu-item:nth-child(3) .anticon) {
+  color: #d92d20 !important;
+}
+/* Force dropdown hover background */
+.chatDropdown :global(.ant-dropdown-menu-item:hover),
+.chatDropdown :global(.ant-dropdown-menu-item-active) {
+  background: #404040 !important;
+}
+
+
+/* ===============================
+   MINI SIDEBAR (FINAL)
+================================ */
+
+.sidebarCollapsed .sidebarActions {
+  margin: 0;
+  padding: 8px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.sidebarActions .sidebarBtn{
+  margin-bottom: 4px;
+}
+.sidebarActions button:hover{
+background-color: #494949 !important;
+}
+.sidebarCollapsed .sidebarBtn {
+  width: 35px;
+  height: 35px;
+
+  padding: 0 !important;
+
+  display: flex !important;
+  align-items: center;
+  justify-content: center !important;
+
+  border-radius: 8px;
+}
+
+/* Icon size */
+.sidebarCollapsed .sidebarBtn .anticon {
+  font-size: 18px;
+}
+
+/* Remove left padding */
+.sidebarCollapsed .sidebarChats {
+  padding-left: 0;
+}
+
+/* Hide chat text */
+.sidebarCollapsed .chatContent {
+  display: none;
+}
+.miniLogo {
+  width: 26px !important;
+  height: 26px !important;
+  max-width: 26px !important;
+  object-fit: contain;
+}
+/* Remove active highlight when sidebar is collapsed */
+.sidebarCollapsed .chatItemActive {
+  background: transparent !important;
+  border: 1px solid transparent !important;
+}
+/* ===============================
+   COLLAPSED SIDEBAR FIXES
+================================ */
+
+/* Remove hover background in collapsed mode */
+.sidebarCollapsed .chatItem:hover {
+  background: transparent !important;
+}
+
+/* Remove active background in collapsed mode */
+.sidebarCollapsed .chatItemActive {
+  background: transparent !important;
+  border: 1px solid transparent !important;
+}
+
+/* Hide options ( ... ) button in collapsed mode */
+.sidebarCollapsed .chatOptions {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+}
+
+/* Prevent hover from showing options button */
+.sidebarCollapsed .chatItem:hover :global(.ant-btn) {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+}
+/* Remove pointer cursor in collapsed sidebar */
+.sidebarCollapsed .chatItem {
+  cursor: default !important;
+}
+
+/* ===============================
+   COLLAPSED MODE – REMOVE POINTERS
+================================ */
+
+/* Remove pointer from chat header section */
+.sidebarCollapsed .sidebarSubtitle,
+.sidebarCollapsed .dropdownHeader {
+  cursor: default !important;
+}
+
+/* Remove pointer from logo */
+.sidebarCollapsed .sidebarLogo {
+  cursor: default !important;
+}
+
+/* Remove pointer from logo image */
+.sidebarCollapsed .sidebarLogo img {
+  cursor: default !important;
+}
+/* Keep chat highlighted when dropdown is open */
+.chatItem:has(.ant-dropdown-open) {
+  background: #303030 !important;
+  border: 1px solid #404040 !important;
+}
+
+/* Ensure hover never overrides active/menu-open */
+.chatItem:has(.ant-dropdown-open):hover {
+  background: #303030 !important;
+}
+/* Highlight when menu is open */
+.chatItemMenuOpen {
+  background: #303030 !important;
+}
+
+/* Protect from hover override */
+.chatItemMenuOpen:hover {
+  background: #303030 !important;
+}
+/* Keep dots visible while menu open */
+.chatItemMenuOpen .chatOptions {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* Keep active style when renaming */
+.chatItemActive .chatInlineInput {
+  background: #303030 !important;
+}
+.chatItemActive:hover .chatInlineInput {
+  background: #494949 !important;
+}
+/* Remove rename input border completely */
+.chatInlineInput,
+.chatInlineInput input,
+.chatInlineInput .ant-input {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+}
+/* Task icon wrapper */
+.taskIconWrapper {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  margin-right: 10px;
+  align-items: center;
+  justify-content: center;
+}
+.sidebarCollapsed .taskIconWrapper{
+  margin-right: 0px;
+}
+/* SVG icons */
+.taskIcon {
+  width: 25px;
+  height: 25px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+.taskItem:hover{
+  background: #494949;
+}
+
+/* Default fallback icon */
+.defaultTaskIcon {
+  font-size: 16px;
+  color: #ffffff;
+}
+
+.taskLoadingBackground {
+  position: relative;
+  overflow: hidden;
+}
+
+.taskLoadingBackground::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.05),
+    transparent
+  );
+  animation: shimmer 1.2s infinite;
+}
+
+/* Remove scrollbar completely in collapsed mode */
+.sidebarCollapsed .sidebarChats {
+  overflow: hidden !important;
+}
+.sidebarCollapsed .noChatsText{
+  display: none;
+}
+.noTasksText{
+  color: #9ca3af;
+}
+.sidebarCollapsed .noTasksText{
+  display: none;
+}
+
+
+.sidebarIconAndMenu{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.sidebarIcon{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+
+  width: 100%;
+}
+/* Burger Menu */
+
+.menuOutlined {
+  color: #ffffff !important;
+  font-size: 16px !important;
+  display: flex;
+  align-items: center;
+}
+.menuOutlined:hover{
+ background-color: #494949 !important;
+ cursor: url("/assets/queryfic/resize-cursor.svg") 10 10, auto !important;
+}
+
+
+
+@media (max-width: 767px) {
+  .usernameText {
+    display: none;
+  }
+  .rightSection {
+  min-width: 10px; 
+}
+.logoText {
+  font-size: 13px;
+  color: #ffffff;
+}
+.leftSection {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0px;
+}
+ /* Hamburger icon size */
+  .menuOutlined :global(.anticon) {
+    font-size: 12px !important;
+  }
+}
+
+/* wrapper for mini logo + hamburger */
+.miniLogoWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* hamburger hidden initially */
+.sidebarCollapsed .miniLogoWrapper .menuOutlined {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* hide logo on hover */
+.sidebarCollapsed .miniLogoWrapper:hover .miniLogo {
+  opacity: 0;
+}
+
+/* show hamburger on hover */
+.sidebarCollapsed .miniLogoWrapper:hover .menuOutlined {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+/* center hamburger */
+.sidebarCollapsed .menuOutlined {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+

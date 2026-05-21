@@ -1,0 +1,14 @@
+{
+  "Generate_Semantic_Sections": [
+    {
+      "Order": -1,
+      "Data_Type": "string",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Title": "Document",
+      "Field_Type": "searchable_dropdown",
+      "ID": "document",
+      "Allowed_Values": []
+    }
+  ]
+}

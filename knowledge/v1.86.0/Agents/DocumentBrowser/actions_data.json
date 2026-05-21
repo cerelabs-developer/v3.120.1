@@ -1,0 +1,466 @@
+{
+  "Document_Browser_For_Document": {
+    "Contract": [
+      {
+        "Order": 1,
+        "Action_Text": "Comparison of standards",
+        "Code": "C_001",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "",
+        "Output_data": [
+          {
+            "Output_Type": "pdf",
+            "Code": "C_0013",
+            "Title": "Comparison of standards"
+          }
+        ]
+      },
+      {
+        "Order": 2,
+        "Action_Text": "Summary in numbered list format",
+        "Code": "C_002",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "",
+        "Output_data": [
+          {
+            "Output_Type": "pdf",
+            "Title": "Summary in numbered list format",
+            "Code": "C_0013"
+          }
+        ]
+      },
+      {
+        "Order": 3,
+        "Action_Text": "Detail of the document",
+        "Code": "C_007",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "",
+        "Output_data": [
+          {
+            "Output_Type": "pdf",
+            "Code": "C_0013",
+            "Title": "Detail of the document"
+          }
+        ]
+      },
+      {
+        "Order": 4,
+        "Action_Text": "Advance extract",
+        "Code": "C_007",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "Question_Based_Action",
+        "Output_data": [
+          {
+            "Output_Type": "pdf",
+            "Code": "C_0013",
+            "Title": "Advance extract"
+          }
+        ]
+      },
+      {
+        "Order": 5,
+        "Action_Text": "Advance query",
+        "Code": "C_010",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": true,
+        "Widget_Render_Key": "Question_Based_Action_Normal",
+        "Output_data": [
+          {
+            "Output_Type": "qna",
+            "Code": "C_0012",
+            "Title": "Advance query"
+          }
+        ]
+      },
+      {
+        "Order": 6,
+        "Action_Text": "Ask Queryfic",
+        "Code": "C_011",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "Question_Based_Action_Without_Rag",
+        "Output_data": [
+          {
+            "Output_Type": "qna",
+            "Code": "C_0012",
+            "Title": "Ask Queryfic"
+          }
+        ]
+      },
+      {
+        "Order": 7,
+        "Action_Text": "Generate Chronology",
+        "Code": "C_012",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "Chronology_Input",
+        "Output_data": [
+          {
+            "Output_Type": "qna",
+            "Code": "C_0012",
+            "Title": "Generate Chronology"
+          }
+        ]
+      },
+      {
+        "Order": 8,
+        "Action_Text": "Find references",
+        "Code": "C_013",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "Find_References_Input",
+        "Output_data": [
+          {
+            "Output_Type": "qna",
+            "Code": "C_0012",
+            "Title": "Find references"
+          }
+        ]
+      }
+    ],
+    "Other": [
+      {
+        "Order": 1,
+        "Action_Text": "Detail of the document",
+        "Code": "C_007",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "widget_render_key": "",
+        "Output_data": [
+          {
+            "Output_Type": "pdf",
+            "Code": "C_0013",
+            "Title": "Detail of the document"
+          }
+        ]
+      },
+      {
+        "Order": 2,
+        "Action_Text": "Ask Queryfic",
+        "Code": "C_011",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "Question_Based_Action_Without_Rag",
+        "Output_data": [
+          {
+            "Output_Type": "qna",
+            "Code": "C_0012",
+            "Title": "Ask Queryfic"
+          }
+        ]
+      },
+      {
+        "Order": 3,
+        "Action_Text": "Generate Chronology",
+        "Code": "C_012",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "Chronology_Input",
+        "Output_data": [
+          {
+            "Output_Type": "qna",
+            "Code": "C_0012",
+            "Title": "Generate Chronology"
+          }
+        ]
+      },
+      {
+        "Order": 4,
+        "Action_Text": "Find references",
+        "Code": "C_013",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "Find_References_Input",
+        "Output_data": [
+          {
+            "Output_Type": "qna",
+            "Code": "C_0012",
+            "Title": "Find references"
+          }
+        ]
+      }
+    ],
+    "SoP": [
+      {
+        "Order": 1,
+        "Action_Text": "Auto generation of Question Bank for SoP",
+        "Code": "C_0011",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "",
+        "Output_data": [
+          {
+            "Output_Type": "pdf",
+            "Code": "C_0013",
+            "Title": "Auto generation of Question Bank for SoP"
+          }
+        ]
+      },
+      {
+        "Order": 2,
+        "Action_Text": "Ask Queryfic",
+        "Code": "C_011",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "Question_Based_Action_Without_Rag",
+        "Output_data": [
+          {
+            "Output_Type": "qna",
+            "Code": "C_0012",
+            "Title": "Ask Queryfic"
+          }
+        ]
+      },
+      {
+        "Order": 3,
+        "Action_Text": "Advance extract",
+        "Code": "C_007",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "",
+        "Output_data": [
+          {
+            "Output_Type": "pdf",
+            "Code": "C_0013",
+            "Title": "Advance extract"
+          }
+        ]
+      },
+      {
+        "Order": 4,
+        "Action_Text": "Find references",
+        "Code": "C_013",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "Find_References_Input",
+        "Output_data": [
+          {
+            "Output_Type": "qna",
+            "Code": "C_0012",
+            "Title": "Find references"
+          }
+        ]
+      },
+      {
+        "Order": 5,
+        "Action_Text": "Advance extract in doc",
+        "Code": "C_007",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Widget_Render_Key": "",
+        "Output_data": [
+          {
+            "Output_Type": "docx",
+            "Code": "C_0014",
+            "Title": "Advance extract in doc"
+          }
+        ]
+      },
+      {
+        "Order": 6,
+        "Action_Text": "Auto generation of Question Bank for SoP in doc",
+        "Code": "C_0011",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Widget_Render_Key": "",
+        "Output_data": [
+          {
+            "Output_Type": "docx",
+            "Code": "C_0014",
+            "Title": "Auto generation of Question Bank for SoP in doc"
+          }
+        ]
+      }
+    ],
+    "Annual Report": [
+      {
+        "Order": 1,
+        "Action_Text": "Compare AMC",
+        "Code": "C_009",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "widget_render_key": "",
+        "Output_data": [
+          {
+            "Output_Type": "pdf",
+            "Code": "C_0013",
+            "Title": "Compare AMC"
+          }
+        ]
+      },
+      {
+        "Order": 2,
+        "Action_Text": "Ask Queryfic",
+        "Code": "C_011",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "Question_Based_Action_Without_Rag",
+        "Output_data": [
+          {
+            "Output_Type": "qna",
+            "Code": "C_0012",
+            "Title": "Ask Queryfic"
+          }
+        ]
+      },
+      {
+        "Order": 3,
+        "Action_Text": "Find references",
+        "Code": "C_013",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "Find_References_Input",
+        "Output_data": [
+          {
+            "Output_Type": "qna",
+            "Code": "C_0012",
+            "Title": "Find references"
+          }
+        ]
+      }
+    ],
+    "Legal": [
+      {
+        "Order": 1,
+        "Action_Text": "Ask Queryfic",
+        "Code": "C_011",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "Question_Based_Action_Without_Rag",
+        "Output_data": [
+          {
+            "Output_Type": "qna",
+            "Code": "C_0012",
+            "Title": "Ask Queryfic"
+          }
+        ]
+      },
+      {
+        "Order": 2,
+        "Action_Text": "Find references",
+        "Code": "C_013",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "Find_References_Input",
+        "Output_data": [
+          {
+            "Output_Type": "qna",
+            "Code": "C_0012",
+            "Title": "Find references"
+          }
+        ]
+      }
+    ],
+    "Resume": [
+      {
+        "Order": 1,
+        "Action_Text": "Ask Queryfic",
+        "Code": "C_011",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "Question_Based_Action_Without_Rag",
+        "Output_data": [
+          {
+            "Output_Type": "qna",
+            "Code": "C_0012",
+            "Title": "Ask Queryfic"
+          }
+        ]
+      },
+      {
+        "Order": 2,
+        "Action_Text": "Find references",
+        "Code": "C_013",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "Find_References_Input",
+        "Output_data": [
+          {
+            "Output_Type": "qna",
+            "Code": "C_0012",
+            "Title": "Find references"
+          }
+        ]
+      }
+    ],
+    "Patent": [
+      {
+        "Order": 1,
+        "Action_Text": "Ask Queryfic",
+        "Code": "C_011",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "Question_Based_Action_Without_Rag",
+        "Output_data": [
+          {
+            "Output_Type": "qna",
+            "Code": "C_0012",
+            "Title": "Ask Queryfic"
+          }
+        ]
+      },
+      {
+        "Order": 2,
+        "Action_Text": "Find references",
+        "Code": "C_013",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "Find_References_Input",
+        "Output_data": [
+          {
+            "Output_Type": "qna",
+            "Code": "C_0012",
+            "Title": "Find references"
+          }
+        ]
+      }
+    ],
+    "Excel": [
+      {
+        "Order": 1,
+        "Action_Text": "Ask Queryfic",
+        "Code": "C_011",
+        "Function_Name": "Generic_Action",
+        "Task_Function": "CAB",
+        "Advance_Query": false,
+        "Widget_Render_Key": "Question_Based_Action_Without_Rag",
+        "Output_data": [
+          {
+            "Output_Type": "qna",
+            "Code": "C_0012",
+            "Title": "Ask Queryfic"
+          }
+        ]
+      }
+    ]
+  }
+}

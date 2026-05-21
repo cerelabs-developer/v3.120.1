@@ -1,0 +1,5 @@
+{
+  "Extract_Clauses_and_data": "Extract all the clause and their infomation from the document and mention each point present in the document for the clause. Create a key-value pair as dictionary where the key is the title of the clause name and the value is the information of clause information extracted from the document and append the dictionary in the list. Make sure that the provided output is a list. Output should be in this format ```[{\"clase_name\":\"clasue_information\"}]```. Try to provide the output under the number of output tokens do not give incomplete or invalid list as output.",
+  "Compare_Documents": "compare the term of trust clause in the term sheet and the term of trust clause in the trust deed and highlight any discrepancy or ambiguity that can be detrimental to the interests of the beneficiaries",
+  "Extract_Clauses_data": "Extract clause information from the document, mention each point present in the document for the clause in short."
+}

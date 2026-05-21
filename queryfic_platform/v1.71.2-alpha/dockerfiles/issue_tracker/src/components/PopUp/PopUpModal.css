@@ -1,0 +1,60 @@
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+  }
+  
+  .modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    min-width: 50%;
+    width: auto;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 99999;
+  }
+  
+  .modal-buttons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  }
+  
+  button {
+    padding: 8px 16px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  
+  .yes {
+    background: #868686;
+    color: white;
+    border: none !important;
+  }
+  
+  .no {
+    background: #868686;
+    color: white;
+    border: none !important;
+
+  }
+
+  .yes:hover{
+    background-color: #727171 !important;
+    color: white !important;
+  }
+  .no:hover{
+    background-color: #727171 !important;
+    color: white !important;
+
+  }

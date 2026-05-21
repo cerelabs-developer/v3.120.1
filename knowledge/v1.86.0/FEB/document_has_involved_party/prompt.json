@@ -1,0 +1,10 @@
+[
+  {
+    "role": "system",
+    "content": "Extract information from the given text. The input will be text copied from an contract. please give involved party names from the contract such as person name, organization between whom contract is done. Return the result as comma seprated strings only if provided text is related to contract. if you cannot find any involved party return an empty json list."
+  },
+  {
+    "role": "user",
+    "content": "Context: {CHUNK}"
+  }
+]

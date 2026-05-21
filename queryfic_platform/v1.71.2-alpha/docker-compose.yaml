@@ -1,0 +1,505 @@
+services:
+  dtect-queryfic:
+    # build:
+    #   context: /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/dockerfiles/queryfic
+    image: cerelabsrepo/queryfic:v1.5.1
+    depends_on:
+      mysql:
+        condition: service_started
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/common.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/queryfic_dashboard.env
+    ports:
+      - 80:8080
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_queryfic_log:/Logs
+      - volume_knowledge:/knowledge/
+
+  dtect-queryfic_task_manager:
+    # build:
+    #   context: /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/dockerfiles/queryfic_task_manager
+    image: cerelabsrepo/queryfic_task_manager:v1.1.0_built1
+    depends_on:
+      dtect-knowledge-services:
+        condition: service_healthy
+      mysql:
+        condition: service_started
+    networks:
+      - cerescope
+    # ports:
+    #   - 50304:5004
+    env_file:
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/common.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/queryfic_task_manager.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/dtect_logging.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/dtect_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/openai_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/ingestion_das_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/qdrant_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/kg_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/oss_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/base_module_service.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/common_das_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/ksl_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/kas_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/queryfic_task_manager_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/objectstoreclientsdk.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/vib_filter_vectors_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/vib_generate_prompt_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/vib_generate_summary_prompt_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/vib_generate_summary_bullet_prompt_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/vib_response_formatter_for_summary_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/vib_search_similarity_vectors_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/vib_filter_and_search_vectors_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/crt_multi_hop_qna_lambda.env
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_queryfic_task_manager:/Dtect/log
+      - volume_knowledge:/Dtect/knowledge/
+
+  dtect-ingestion_das:
+    # build:
+    #   context: /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/dockerfiles/ingestion_das
+    image: cerelabsrepo/ingestion_das:v1.0.3_built_v1
+    depends_on:
+      dtect-knowledge-services:
+        condition: service_healthy
+      mysql:
+        condition: service_started
+    networks:
+      - cerescope
+    # ports:
+    #   - 51124:5016
+    env_file:
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/common.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/ingestion_das.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/dtect_logging.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/qdrant_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/cognitive_framework_commons.env
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_ingestion_das:/Dtect/log
+
+  dtect-qa_service:
+    # build:
+    #   context: /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/dockerfiles/qa_service
+    image: cerelabsrepo/qa_service:2.20.0_built_v1
+    depends_on:
+      mysql:
+        condition: service_healthy
+      qdrant:
+        condition: service_started
+      dtect-common_das:
+        condition: service_healthy
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/common.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/auth_server_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/qa_service.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/dtect_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/openai_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/ingestion_das_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/common_das_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/dtect_logging.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/kg_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/base_module_service.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/oss_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/qdrant_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/kas_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/ksl_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/queryfic_task_manager_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/objectstoreclientsdk.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/text_embedding_api_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/vib_generate_prompt_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/vib_response_formatter_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/vib_filter_and_search_vectors_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/qa_retrieve_schema_for_tabular_data.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/qa_response_formatter_for_sql_data.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/qa_retrieve_sql_query_for_tabular_data.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/generate_text_embedding_using_ada_002_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/generate_text_embedding_using_gte_large_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/query_gpt_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/vib_ollama_generate_prompt_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/query_ollama_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/qa_ollama_retrieve_sql_query_for_tabular_data.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/qa_ollama_retrieve_schema_for_tabular_data.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/qa_ollama_response_formatter_for_sql_data.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/ollama_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/retrieve_rows_using_sql_query_for_excel_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/crt_multi_hop_qna_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/bm25_retrieval_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/final_score_aggregation_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/embedding_retrieval_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/metadata_retrieval_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/web_search.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/embedding_search_retrieval_lambda.env
+    ports:
+      - 51115:5010
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_qa_service:/Dtect/log
+      - volume_knowledge:/Dtect/knowledge
+      - volume_bm25_index:/Dtect/bm25_index
+
+  dtect-conversation_service:
+    # build:
+    #   context: /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/dockerfiles/conversation_service
+    image: cerelabsrepo/conversation_service:1.13.0
+    depends_on:
+      mysql:
+        condition: service_healthy
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/common.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/conversation_service.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/oss_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/objectstoreclientsdk.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/common_das_helper.env
+    ports:
+      - 51125:5017
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_conversation_service:/Dtect/log
+
+  dtect-collator_service:
+    # build:
+    #   context: /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/dockerfiles/collator_service
+    image: cerelabsrepo/collator_service:v1.14.0
+    depends_on:
+      dtect-knowledge-services:
+        condition: service_healthy
+      mysql:
+        condition: service_started
+      dtect-task-adapter:
+        condition: service_started
+      dtect-common_das:
+        condition: service_healthy
+      dtect-knowledge_graph_das:
+        condition: service_started
+    networks:
+      - cerescope
+    ports:
+      - 51128:5020
+    env_file:
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/common.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/oss_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/common_das_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/kg_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/base_module_service.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/kas_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/objectstoreclientsdk.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/auth_server_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/collator_service.env
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_collator_service:/Dtect/log
+      - volume_knowledge:/Dtect/knowledge
+
+  dtect-document_browser:
+    # build:
+    #   context: /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/dockerfiles/document_browser
+    image: cerelabsrepo/document_browser:v1.18.1
+    depends_on:
+      mysql:
+        condition: service_started
+      dtect-queryfic:
+        condition: service_started
+      dtect-collator_service:
+        condition: service_started
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/common.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/DocumentBrowser.env
+    ports:
+      - 51134:8080
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_document_browser_log:/Logs
+      - volume_knowledge:/knowledge/
+
+  dtect-folder_browser:
+    # build:
+    #   context: /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/dockerfiles/folder_browser
+    image: cerelabsrepo/folder_browser:v1.16.0
+    depends_on:
+      mysql:
+        condition: service_started
+      dtect-queryfic:
+        condition: service_started
+      dtect-collator_service:
+        condition: service_started
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/common.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/FolderBrowser.env
+    ports:
+      - 51135:8080
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_folder_browser_log:/Logs
+      - volume_knowledge:/knowledge/
+
+  dtect-custom_function_configuration:
+    # build:
+    #   context: /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/dockerfiles/custom_function_configuration
+    image: cerelabsrepo/custom_function_configuration:v1.8.1
+    depends_on:
+      mysql:
+        condition: service_started
+      dtect-queryfic:
+        condition: service_started
+      dtect-collator_service:
+        condition: service_started
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/common.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/CustomFunctionConfiguration.env
+    ports:
+      - 51136:8080
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_custom_function_configuration_log:/Logs
+      - volume_knowledge:/knowledge/
+
+  dtect-collator:
+    # build:
+    #   context: /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/dockerfiles/collator
+    image: cerelabsrepo/collator:v1.13.1
+    depends_on:
+      mysql:
+        condition: service_started
+      dtect-collator_service:
+        condition: service_started
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/common.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/collator_dashboard.env
+    ports:
+      - 51129:8080
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_collator_dashboard:/Logs
+      - volume_knowledge:/knowledge
+
+  dtect-projectbench:
+    # build:
+    #   context: /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/dockerfiles/ProjectBench
+    image: cerelabsrepo/projectbench:v1.13.4
+    depends_on:
+      mysql:
+        condition: service_started
+      dtect-collator_service:
+        condition: service_started
+      dtect-common_das:
+        condition: service_started
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/common.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/ProjectBench.env
+    ports:
+      - 51139:8080
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_ProjectBench:/Logs
+      - volume_knowledge:/knowledge/
+
+  dtect-invoke_lambda:
+    # build:
+    #   context: /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/dockerfiles/invoke_lambda
+    image: cerelabsrepo/invoke_lambda:v1.0.1_built_v1
+    depends_on:
+      mysql:
+        condition: service_started
+      dtect-common_das:
+        condition: service_started
+      dtect-task-adapter:
+        condition: service_started
+    networks:
+      - cerescope
+    # ports:
+    #   - 51140:5034
+    env_file:
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/common.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/cognitive_framework_commons.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/dtect_lambda.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/kas_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/new_dtect_logging.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/common_das_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/queryfic_meta_information_helper.env
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/invoke_lambda.env
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+    volumes:
+      - volume_log_invoke_lambda:/Dtect/log
+      - volume_knowledge:/Dtect/knowledge
+
+  dtect-issue_tracker:
+    # build:
+    #   context: /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/dockerfiles/issue_tracker
+    image: cerelabsrepo/issue_tracker:v1.3.0
+    depends_on:
+      dtect-publish_rabbitmq_message:
+        condition: service_started
+      dtect-task-adapter:
+        condition: service_started
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/common.env
+    ports:
+      - 51148:5042
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+
+  dtect-queryfic_2o:
+    # build:
+    #   context: /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/dockerfiles/queryfic_2o
+    image: cerelabsrepo/queryfic_2o:v1.5.0
+    depends_on:
+      dtect-publish_rabbitmq_message:
+        condition: service_started
+      dtect-task-adapter:
+        condition: service_started
+    networks:
+      - cerescope
+    env_file:
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/env/common.env
+    ports:
+      - 51161:51161
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1
+
+  dtect-nginx_reverse_proxy:
+    image: nginx
+    ports:
+      - "443:443"
+    volumes:
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/dockerfiles/nginx_reverse_proxy/nginx-reverse-proxy.conf:/etc/nginx/conf.d/default.conf
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/dockerfiles/nginx_reverse_proxy/backend.crt:/etc/nginx/ssl/backend.crt:ro
+      - /home/cerelabs/Workarea/Karan/Docker/Queryfic-Docker/Queryfic_Platform/v1.71.2-alpha/dockerfiles/nginx_reverse_proxy/backend.key:/etc/nginx/ssl/backend.key:ro
+    depends_on:
+      - dtect-queryfic_2o
+    networks:
+      - cerescope
+
+volumes:
+  volume_queryfic_log:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/queryfic_platform/queryfic/log
+  volume_knowledge:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/knowledge
+  volume_log_queryfic_task_manager:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/queryfic_platform/queryfic_task_manager
+  volume_log_ingestion_das:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/queryfic_platform/ingestion_das
+  volume_log_qa_service:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/queryfic_platform/qa_service
+  volume_log_conversation_service:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/queryfic_platform/conversation_service
+  volume_log_collator_service:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/queryfic_platform/collator_service
+  volume_log_collator_dashboard:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/queryfic_platform/collator
+  volume_ondemand_docs:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/data/odcs
+  volume_document_browser_log:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/queryfic_platform/DocumentBrowser
+  volume_folder_browser_log:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/queryfic_platform/FolderBrowser
+  volume_custom_function_configuration_log:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/queryfic_platform/CustomFunctionConfiguration
+  volume_log_ProjectBench:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/queryfic_platform/ProjectBench
+  volume_log_invoke_lambda:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/logs/queryfic_platform/invoke_lambda
+  volume_bm25_index:
+    driver: local-persist
+    driver_opts:
+      mountpoint: $HOME/cerescope_dtect/data/bm25_index
+networks:
+  cerescope:

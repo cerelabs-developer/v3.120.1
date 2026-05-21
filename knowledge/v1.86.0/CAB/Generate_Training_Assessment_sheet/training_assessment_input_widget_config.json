@@ -1,0 +1,34 @@
+{
+  "Training_Assessment_Sheet": [
+    {
+      "Order": -1,
+      "Data_Type": "string",
+      "Default_Value": "",
+      "Is_Mandatory": true,
+      "Title": "SOP dcument",
+      "Field_Type": "searchable_dropdown",
+      "ID": "sop_document",
+      "Allowed_Values": []
+    },
+    {
+      "Title": "Training role",
+      "ID": "training_role",
+      "Default_Value": "Operator",
+      "Is_Mandatory": true,
+      "Field_Type": "dropdown",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": ["Operator", "Officer"]
+    },
+    {
+      "Title": "Number of questions",
+      "ID": "number_of_questions",
+      "Default_Value": 15,
+      "Is_Mandatory": true,
+      "Field_Type": "text",
+      "Order": -1,
+      "Data_Type": "int",
+      "Allowed_Values": []
+    }
+  ]
+}

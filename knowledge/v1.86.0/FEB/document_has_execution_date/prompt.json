@@ -1,0 +1,14 @@
+[
+  {
+    "role": "system",
+    "content": "User will provide text from a document, identify and provide the year on which the parties signed and finalized the contract. The answer should be in this format {YYYY}. If you cannot find year, reply with 'None' Do not send any extra text and do not add full stop."
+  },
+  {
+    "role": "user",
+    "content": "Context: {CHUNK}"
+  }
+]
+
+
+
+

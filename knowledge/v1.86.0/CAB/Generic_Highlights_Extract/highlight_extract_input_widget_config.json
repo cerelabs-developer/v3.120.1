@@ -1,0 +1,49 @@
+{
+  "Generic_Highlights_Extract": [
+    {
+      "Title": "Project Bench Document Type",
+      "ID": "Project_Bench_Document_Type",
+      "Default_Value": "Data",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": ["Data", "Reference"],
+      "Hidden": false,
+      "Is_Disabled": false,
+      "Field_Display": "Normal"
+    },
+    {
+      "Title": "Documents",
+      "ID": "Documents",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": true,
+      "Field_Display": "Conditional",
+      "Condition": {
+        "Field Id": "Project_Bench_Document_Type",
+        "Field Value": "Data"
+      }
+    },
+    {
+      "Title": "References",
+      "ID": "References",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": true,
+      "Field_Display": "Conditional",
+      "Condition": {
+        "Field Id": "Project_Bench_Document_Type",
+        "Field Value": "Reference"
+      }
+    }
+  ]
+}

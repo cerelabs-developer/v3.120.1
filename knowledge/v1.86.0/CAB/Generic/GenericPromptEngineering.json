@@ -1,0 +1,21 @@
+{
+  "PromptEngineering": [
+    {
+      "DataObjectType": "0001",
+      "Prompt": [
+        {
+          "PromptCode": "C_001",
+          "PromptAnswerFilename": " comparison",
+          "PromptResponse": "Presenting your standards comparison in a visually appealing PDF format. Explore the analysis below",
+          "SystemMessage": "[{\"role\":\"system\",\"content\":\"Based on the information given in Material, answer the question given in query. \\nYour job is to use the given material as knowledge and you should not give any generalized answer which is not present in the information given in material.\"},{\"role\":\"user\",\"content\":\"Compare the standards provided to you and provide the output in a table format.\"}]"
+        },
+        {
+          "PromptCode": "C_002",
+          "PromptAnswerFilename": " summary",
+          "PromptResponse": "Presenting your summary in a visually appealing PDF format. Explore the analysis below",
+          "SystemMessage": "[{\"role\":\"system\",\"content\":\"Based on the information given in Material, answer the question given in query. \\nYour job is to use the given material as knowledge and you should not give any generalized answer which is not present in the information given in material.\"},{\"role\":\"user\",\"content\":\"Short summary of the provided contract type document in numbered list.\"}]"
+        }
+      ]
+    }
+  ]
+}

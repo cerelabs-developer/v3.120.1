@@ -1,0 +1,48 @@
+{
+    "O01": {
+      "module_name": "feb_extract_concepts_for_content_generation_lambda",
+      "class_name": "FEBExtractConceptsForContentGenerationLambda"
+    },
+    "C01": {
+      "module_name": "feb_extract_concepts_for_content_generation_lambda",
+      "class_name": "FEBExtractConceptsForContentGenerationLambda"
+    },
+    "L01": {
+      "module_name": "feb_extract_concepts_for_content_generation_lambda",
+      "class_name": "FEBExtractConceptsForContentGenerationLambda"
+    },
+    "AN01": {
+      "module_name": "feb_extract_concepts_for_content_generation_lambda",
+      "class_name": "FEBExtractConceptsForContentGenerationLambda"
+    },
+    "R01": {
+      "module_name": "feb_extract_concepts_for_content_generation_lambda",
+      "class_name": "FEBExtractConceptsForContentGenerationLambda"
+    },
+    "P01": {
+      "module_name": "feb_extract_concepts_for_content_generation_lambda",
+      "class_name": "FEBExtractConceptsForContentGenerationLambda"
+    },
+    "E01": {
+        "module_name": "feb_extract_concepts_for_content_generation_lambda",
+        "class_name": "FEBExtractConceptsForContentGenerationLambda"
+    },
+    "S01": {
+      "module_name": "feb_extract_concepts_for_content_generation_lambda",
+      "class_name": "FEBExtractConceptsForContentGenerationLambda"
+    },
+    "SNT001": {
+      "module_name": "feb_extract_concepts_for_content_generation_lambda",
+      "class_name": "FEBExtractConceptsForContentGenerationLambda"
+    },
+    "CRT001": {
+      "module_name": "feb_extract_concepts_for_content_generation_lambda",
+      "class_name": "FEBExtractConceptsForContentGenerationLambda"
+    },
+    "CRTSNT001":{
+       "module_name": "feb_extract_concepts_for_content_generation_lambda",
+      "class_name": "FEBExtractConceptsForContentGenerationLambda"
+    }
+    
+}
+  

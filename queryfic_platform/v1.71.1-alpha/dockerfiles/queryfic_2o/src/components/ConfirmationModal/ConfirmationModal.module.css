@@ -1,0 +1,152 @@
+/* ===============================
+   ANIMATION
+================================ */
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* ===============================
+   OVERLAY
+================================ */
+
+.confirmOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+/* ===============================
+   MODAL BOX
+================================ */
+
+.confirmBox {
+  background: #1e1e1e;
+  padding: 2rem;
+  border-radius: 16px;
+  text-align: center;
+  color: white;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.5);
+  width: 380px;
+  max-width: 100%;
+  animation: fadeInScale 0.2s ease-out;
+}
+
+/* ===============================
+   ICON
+================================ */
+
+.confirmIcon {
+  width: 60px;
+  height: 60px;
+  background: #1e1e1e;
+  color: #ff4d4f;
+  font-size: 32px;
+  font-weight: bold;
+  border-radius: 50%;
+  border: 6px solid #ff4d4f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 1rem auto;
+}
+
+/* ===============================
+   TEXT
+================================ */
+
+.confirmBox h1 {
+  margin-bottom: 0.5rem;
+  font-size: 1.5rem;
+  color: white;
+}
+
+.confirmBox p {
+  margin-bottom: 1.5rem;
+  font-size: 14px;
+  color: #bbb;
+  line-height: 1.5;
+}
+
+/* ===============================
+   ACTIONS
+================================ */
+
+.confirmActions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+
+.noBtn,
+.yesBtn {
+  padding: 0.6rem 1.4rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+/* No Button */
+
+.noBtn {
+  background: #555;
+  color: white;
+}
+
+.noBtn:hover {
+  background: #666;
+  transform: translateY(-2px);
+}
+
+/* Yes Button */
+
+.yesBtn {
+  background: #ff4d4f;
+  color: white;
+}
+
+.yesBtn:hover {
+  background: #e63c3e;
+  transform: translateY(-2px);
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 400px) {
+  .confirmBox {
+    padding: 1.5rem;
+  }
+
+  .confirmBox h1 {
+    font-size: 1.25rem;
+  }
+
+  .confirmBox p {
+    font-size: 0.9rem;
+  }
+}

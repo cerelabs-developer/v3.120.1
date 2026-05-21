@@ -1,0 +1,8 @@
+services:
+  dtect-issue_tracker:
+    build:
+      context: .
+    deploy:
+      restart_policy:
+        condition: on-failure
+      replicas: 1

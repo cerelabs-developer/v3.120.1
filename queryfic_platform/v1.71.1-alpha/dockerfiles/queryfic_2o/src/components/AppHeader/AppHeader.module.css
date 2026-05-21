@@ -1,0 +1,277 @@
+.header {
+  height: 60px;
+  background: #303030;
+  border-bottom: 1px solid #6B6B6B;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+  padding: 0 10px;
+}
+
+/* Logo */
+
+.logoTextOuter {
+  display: flex;
+  align-items: center;
+  margin-left: 1em;
+}
+
+.logo {
+  height: auto;
+  width: 100%;
+  max-width: 80px;
+  object-fit: contain;
+}
+/* .logoText {
+  font-size: 16px;
+  color: #ffffff;
+} */
+
+.logoText {
+  font-size: 21px;
+  color: #ffffff;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.logoText.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Right Section */
+
+/* .rightSection {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  min-width: 280px; 
+} */
+.rightSection {
+  display: flex;
+  align-items: center;
+  gap: 55px;
+}
+
+
+
+
+
+/* Dropdown */
+
+/* Dropdown wrapper */
+.userDropdown {
+  background: #2a2a2a !important;
+  border: 1px solid #3a3a3a !important;
+}
+
+/* Actual menu container */
+.userDropdown :global(.ant-dropdown-menu) {
+  background: #2a2a2a !important;
+  border-radius: 8px;
+  padding: 6px 0;
+}
+
+/* Menu item text */
+.userDropdown :global(.ant-dropdown-menu-item) {
+  color: #ffffff !important;
+  font-size: 0.72rem !important;
+}
+
+/* Hover state */
+.userDropdown :global(.ant-dropdown-menu-item:hover) {
+  background: #3a3a3a !important;
+  color: #ffffff !important;
+}
+
+/* Divider (if ever added) */
+.userDropdown :global(.ant-dropdown-menu-item-divider) {
+  background: #3a3a3a !important;
+}
+
+/* ================= Breadcrumb ================= */
+
+.appHeaderBreadcrumb {
+  cursor: pointer;
+}
+.appHeaderBreadcrumb :global(.ant-breadcrumb ol) { 
+  display: flex;
+  align-items: center !important; 
+}
+/* Main breadcrumb */
+.breadcrumb,
+.breadcrumb :global(.ant-typography) {
+  font-size: 0.75rem !important;
+  letter-spacing: 0.5px !important;
+  white-space: nowrap;
+  color: #ffffff;
+}
+
+/* Separator */
+.breadcrumb :global(.ant-breadcrumb-separator) {
+  font-size: 10px !important;
+  letter-spacing: 0.5px !important;
+  align-self: center;
+  color: #9aa0a6;
+}
+
+/* Home breadcrumb */
+.breadcrumbHome {
+  font-size: 16px !important;
+  letter-spacing: 0.5px !important;
+  cursor: pointer;
+  color: #acacac;
+}
+
+/* Current breadcrumb */
+.breadcrumbCurrent {
+  font-size: 14px !important;
+  letter-spacing: 0.5px !important;
+  color:white !important;
+  font-weight: 600;
+}
+
+/* ================= Responsive ================= */
+
+@media (max-width: 767px) {
+  .breadcrumb {
+    font-size: 13px !important;
+  }
+
+  .breadcrumbHome,
+  .breadcrumbCurrent {
+    font-size: 13px !important;
+  }
+
+  .breadcrumb :global(.ant-breadcrumb-separator) {
+    font-size: 10px !important;
+  }
+}
+
+@media (max-width: 267px) {
+  .breadcrumb {
+    font-size: 11px !important;
+  }
+
+  .breadcrumbHome,
+  .breadcrumbCurrent {
+    font-size: 11px !important;
+  }
+}
+/* Left Section */
+
+.leftSection {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Burger Menu */
+
+.menuOutlined {
+  color: #ffffff !important;
+  font-size: 16px !important;
+  display: flex;
+  align-items: center;
+}
+.menuOutlined:hover{
+ background-color: #494949 !important;
+ cursor: url("/assets/queryfic/resize-cursor.svg") 10 10, auto !important;
+}
+
+
+
+@media (max-width: 767px) {
+  .usernameText {
+    display: none;
+  }
+  .rightSection {
+  min-width: 10px; 
+  gap: 0px;
+}
+.logoText {
+  font-size: 14px;
+  color: #ffffff;
+  white-space: nowrap;
+}
+.leftSection {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 0px;
+}
+ /* Hamburger icon size */
+  .menuOutlined :global(.anticon) {
+    font-size: 12px !important;
+  }
+}
+.userDropdown :global(.ant-dropdown-menu-item .anticon) {
+  color: #ffffff !important;
+  font-size: 13px;
+  margin-right: 15px;
+}
+.userDropdown :global(.ant-dropdown-menu-item .ant-dropdown-menu-item-icon) {
+  color: #ffffff !important;
+  font-size: 13px;
+  margin-right: 15px;
+}
+.breadcrumb {
+  display: flex;
+  align-items: center;
+}
+
+.breadcrumb :global(.ant-breadcrumb) {
+  display: flex;
+  align-items: center;
+}
+
+.breadcrumb :global(.ant-breadcrumb-link) {
+  display: flex;
+  align-items: center;
+}
+.usernameText {
+  display: flex;
+  align-items: center;
+  font-weight: 600;
+  letter-spacing: 0.5px !important;
+  color: #ffffff;
+  font-size: 0.75rem;
+  line-height: 1;
+}
+.userIconBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.userIcon {
+  width: 22px;
+  height: 22px;
+  display: block;
+  cursor: pointer;
+  filter: brightness(0) invert(1);
+}
+.userIconBox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+/* Hover effect like sidebar */
+.userIconBox:hover {
+  background: #494949;
+  cursor: pointer;
+}
+@media (max-width: 767px) {
+  .appHeaderBreadcrumb {
+    display: none;   
+  }
+}

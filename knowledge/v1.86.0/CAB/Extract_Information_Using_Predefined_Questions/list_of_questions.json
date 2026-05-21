@@ -1,0 +1,29 @@
+{
+  "C_020": [
+    {
+      "Order": 1,
+      "Title": "Account Name",
+      "Prompt": "Your job is to identify the buyer or purchaser name mentioned in the provided text. The 'buyer' or 'purchaser' is the entity that acquires or purchases goods or services, which is the opposite of the vendor who sells them. The 'buyer' or 'purchaser' is the specific name of the person or entity that acquires or purchases goods or services, not a generic term like 'Licensee' or 'Purchaser'. If the text does not provide a specific name, give the answer as 'None'. Do not send any extra text and do not add full stop. The output should be in the following format Account Name: <Account_Name>\nReference Text: <Reference_Text>. Replace <Account_Name> with the relevant value based on the input, and <Reference_Text> with the full sentence from the input text where the vendor name was found. Ensure that the reference text is complete and grammatically correct."
+    },
+    {
+      "Order": 2,
+      "Title": "Vendor Name",
+      "Prompt": "Your job is to identify the vendor name mentioned in the provided text. The 'vendor' is the person or company that sells goods or services as outlined in the document. If you cannot answer the user Prompt, give the answer as 'None'. Do not send any extra text and do not add full stop. The output should be in the following format Vendor Name: <Vendor_Name>\nReference Text: <Reference_Text>. Replace <Vendor_Name> with the relevant value based on the input, and <Reference_Text> with the full sentence from the input text where the vendor name was found. Ensure that the reference text is complete and grammatically correct."
+    },
+    {
+      "Order": 3,
+      "Title": "Start Date",
+      "Prompt": "Your job is to identify the start date of the contract, specifically the date when the contract will become effective, and not the date when the agreement is executed or created. Keep the date format as MM-DD-YYYY. If you cannot identify the start date from the provided text, return the answer as 'None'. Do not include any extra text or punctuation. The output should be in the following format:\n\nStart Date: <Start_Date>\nReference Text: <Reference_Text>.\n\nReplace <Start_Date> with the relevant date or 'None' based on the input, and <Reference_Text> with the full sentence from the input text where the vendor name was found. Ensure that the reference text is complete and grammatically correct."
+    },
+    {
+      "Order": 4,
+      "Title": "Annual Amount",
+      "Prompt": "Your job is to extract the total annual amount to be paid under the contract, which is the sum of monthly fees required for a single year of the contract term, without any currency sign, and also provide the breakdown for it. Before providing the breakdown append the word 'info'. If you cannot answer the user Prompt, give the answer as 'None'. Do not send any extra text and do not add a full stop. The output should always be in the format:\n\nAnnual Amount: <Annual_Amount>\nReference Text: <Reference_Text>.\n\nReplace <Annual_Amount> with the relevant value or 'None' based on the input, and <Reference_Text> with the full sentence from the input text where the vendor name was found. Ensure that the reference text is complete and grammatically correct."
+    },
+    {
+      "Order": 5,
+      "Title": "Monthly Amount",
+      "Prompt": "Your job is to extract the monthly contract amount, which is the fee charged each month under the contract, without any currency sign. Also, explain how this monthly fee is charged that is how it will be debited after appending 'info' word. If you cannot answer the user Prompt, give the answer as 'None'. Do not send any extra text and do not add a full stop. Monthly Amount. The output should always be in the format:\n\nMonthly Amount: <Monthly_Amount>\nReference Text: <Reference_Text>.\n\nReplace <Monthly_Amount> with the relevant value and information associated with it or 'None' based on the input, and <Reference_Text> with the full sentence from the input text where the vendor name was found. Ensure that the reference text is complete and grammatically correct."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "role": "system",
+    "content": "You will be provided with a list of topics. Your job is to remove the similar topics and give the output only a JSON list without any extra key to that JSON list containing unique topics."
+  },
+  {
+    "role": "user",
+    "content": "Context: {CHUNK}"
+  }
+]

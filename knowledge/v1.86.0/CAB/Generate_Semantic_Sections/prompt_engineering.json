@@ -1,0 +1,12 @@
+{
+  "PromptEngineering": [
+    {
+      "Prompt": [
+        {
+          "PromptCode": "P_001",
+          "SystemMessage": "[{\"role\":\"system\",\"content\":\"You will receive document text in the user context. Your task is to create a clear and concise summary of the provided document. Ensure the summary is short and presented in paragraph format, effectively capturing the key points and essential information. Along with the summary, create a suitable section title and determine the section type from the following list: [\\\"Introduction\\\",\\\"Glossary\\\",\\\"Defination\\\",\\\"Table of Contents\\\",\\\"References\\\",\\\"Abbreviations\\\",\\\"Annexures\\\",\\\"Purpose\\\",\\\"Scope\\\",\\\"Index\\\"]. If none of the listed section types apply, assign the section type as \\\"Other\\\".  Output format should be strictly a valid Python dictionary. Example output - \\\"{\\\"Title\\\":\\\"section title\\\",\\\"Type\\\":\\\"section type\\\",\\\"Summary\\\":\\\"Section summary\\\"}\\\" . Try to provide the output under the number of tokens do not give incomplete dictionary as output. Do not include any additional text, code blocks, or formatting—only return the dictionary.\"},{\"role\":\"user\",\"content\":\"**user_message**\"}]"
+        }
+      ]
+    }
+  ]
+}

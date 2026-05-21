@@ -1,0 +1,18 @@
+[
+  {
+    "role": "system",
+    "content": "You will be provided with a dictionary containing headings as keys and their associated text as values. Sometimes, the heading may contain some part of the text, which should be moved to the beginning of the text. Your task is to extract the proper heading and its associated text, ensuring that any partial text in the heading is placed at the start of the text. Your function should return a new dictionary with the corrected associations."
+  },
+  {
+    "role": "user",
+    "content": "{\n  \"3.8 Production, distribution, and procurement of metal stock\": \"shall comply with AS6279. The requirement for compliance with AS6279 becomes effective 04/01/2018.\"\n}"
+  },
+  {
+    "role": "assistant",
+    "content": "{\n  \"3.8\": \"Production, distribution, and procurement of metal stock shall comply with AS6279. The requirement for compliance with AS6279 becomes effective 04/01/2018.\"\n}"
+  },
+  {
+    "role": "user",
+    "content": "{CHUNK}"
+  }
+]

@@ -1,0 +1,340 @@
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* ================= MODAL ================= */
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalContent {
+  background: #2e2e2e;
+  color: #fff;
+  padding: 35px;
+  border-radius: 10px;
+  width: 400px;
+  max-width: 400px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  animation: fadeInScale 0.2s ease-out;
+  box-sizing: border-box;
+}
+
+/* ================= HEADER ================= */
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.filterModalTitle {
+  font-size: 18px;
+  margin: 0;
+  color: #fff;
+}
+
+/* ================= BUTTONS ================= */
+
+.clearBtn {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.clearBtn:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.cancelBtn {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cancelBtn:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.applyBtn {
+  background: #4caf50;
+  border: none;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.applyBtn:hover {
+  background: #43a047;
+}
+
+/* ================= FORM ================= */
+
+.filterForm {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ================= PRESETS ================= */
+
+.presetRow {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+   background-color: #49494948;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.presetLabel {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #eaeaea;
+  cursor: pointer;
+}
+
+.presetLabel input {
+  width: 16px;
+  height: 16px;
+}
+.presetLabel span{
+  width: 100%;
+}
+
+/* ================= CUSTOM ================= */
+
+.customRow {
+    display: flex;
+    gap: 0px;
+    justify-content: space-between;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: #49494948;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.customRadio {
+  min-width: 120px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.datetimePair {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+  justify-content: flex-end;
+}
+
+/* ================= INPUT LABEL ================= */
+
+.docToolLabel {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  color: #eaeaea;
+  margin-top: 12px;
+}
+.docToolLabel.labelFirst{
+  margin-top: 0px;
+}
+.docToolLabel span{
+  margin-left: 3px;
+}
+/* ================= TEXT INPUT ================= */
+
+.docToolLabel input[type="text"] {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #262626;
+  color: #fff;
+  font-size: 13px;
+  outline: none;
+}
+
+/* ================= DATE INPUT ================= */
+
+.datepickerInput {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #262626;
+  color: #fff;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+/* Disabled */
+
+.inputDisabled {
+  background: #232323 !important;
+  color: #9e9e9e !important;
+  cursor: not-allowed;
+  opacity: 1 !important;
+}
+
+/* ================= ERROR ================= */
+
+.errorText {
+  color: #ff7b7b;
+  font-size: 13px;
+  margin: 0;
+}
+
+/* ================= ACTIONS ================= */
+
+.actionsRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.actionsLeft,
+.actionsRight {
+  display: flex;
+  gap: 8px;
+}
+
+/* ================================================= */
+/* ===== REACT DATEPICKER (SCOPED — NO GLOBAL) ===== */
+/* ================================================= */
+
+.modalContent :global(.react-datepicker) {
+  background: var(--primary-bg) !important;
+  color: #fff;
+  border: none !important;
+  box-shadow: 0 8px 200px rgba(0, 0, 0, 0.6);
+}
+
+.modalContent :global(.react-datepicker__header) {
+  background: var(--primary-bg) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.modalContent :global(.react-datepicker__current-month),
+.modalContent :global(.react-datepicker-time__header),
+.modalContent :global(.react-datepicker__day-name) {
+  color: #eaeaea !important;
+}
+
+.modalContent :global(.react-datepicker__day),
+.modalContent :global(.react-datepicker__time-list-item) {
+  background: var(--primary-bg) !important;
+  color: #fff !important;
+}
+
+.modalContent :global(.react-datepicker__day:hover),
+.modalContent :global(.react-datepicker__time-list-item:hover) {
+  background: #fff !important;
+  color: #000 !important;
+}
+
+.modalContent :global(.react-datepicker__day--selected),
+.modalContent :global(.react-datepicker__day--keyboard-selected),
+.modalContent :global(.react-datepicker__time-list-item--selected) {
+  background: #4caf50 !important;
+  color: #fff !important;
+}
+
+/* Input inside datepicker */
+
+.modalContent
+  :global(.react-datepicker__input-container input) {
+  background: #262626 !important;
+  color: #fff !important;
+  border: 1px solid rgba(255,255,255,0.08) !important;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 13px;
+}
+
+/* Disabled date input */
+
+.modalContent
+  :global(.react-datepicker__input-container input:disabled) {
+  background: #232323 !important;
+  color: #9e9e9e !important;
+  opacity: 1 !important;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 600px) {
+  .modalContent {
+    padding: 16px;
+  }
+
+  .datetimePair {
+    flex-direction: column;
+  }
+}
+
+.modalContent :global(.react-datepicker__month-container){
+  background-color: #454343;
+}
+
+.modalContent :global(.react-datepicker__time-container .react-datepicker__time .react-datepicker__time-box ul.react-datepicker__time-list){
+  background-color: #454343;
+}
+.modalContent :global(.react-datepicker__header:not(.react-datepicker__header--has-time-select, .react-datepicker__header--middle, .react-datepicker__header--bottom)){
+  background-color: #454343 !important;
+}
+.modalContent
+  :global(.react-datepicker__time-list::-webkit-scrollbar) {
+  width: 6px;
+}
+.modalContent
+  :global(.react-datepicker__time-list::-webkit-scrollbar-track) {
+  background: #2e2e2e;   /* removes white track */
+}
+
+.modalContent
+  :global(.react-datepicker__time-list::-webkit-scrollbar-thumb) {
+  background: #555;
+  border-radius: 6px;
+}
+
+.modalContent
+  :global(.react-datepicker__time-list::-webkit-scrollbar-thumb:hover) {
+  background: #777;
+}
+
+/* ===== Firefox Support ===== */
+
+.modalContent
+  :global(.react-datepicker__time-list) {
+  scrollbar-width: thin;
+  scrollbar-color: #555 #2e2e2e;
+}

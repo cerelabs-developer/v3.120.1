@@ -1,0 +1,221 @@
+[
+  {
+    "topic": "Financial Year ending",
+    "order": "1",
+    "isTotalRequired": false,
+    "is_separate_sheet_required": false,
+    "sub_topic": [
+      {
+        "topic": "Financial Year ending",
+        "prompt_code": "P_002",
+        "list_of_questions": false,
+        "questions": [],
+        "user_question": "give me the latest and greatest single value in two digit of financial year from given document. In this format 'FY (year)'",
+        "order": 1
+      },
+      {
+        "topic": "Management Fees",
+        "prompt_code": "P_002",
+        "list_of_questions": false,
+        "questions": [],
+        "user_question": "Standalone section - What is the management fees mentioned in the document for FY23?",
+        "order": 1
+      },
+      {
+        "topic": "Advisory Fees",
+        "prompt_code": "P_002",
+        "list_of_questions": false,
+        "questions": [],
+        "user_question": "what is Standalone advisory fees of Revenue from operation in FY23?",
+        "order": 2
+      },
+      {
+        "topic": "PMS+ AIF",
+        "prompt_code": "P_002",
+        "list_of_questions": false,
+        "questions": [],
+        "user_question": "What is the amount for PMS + AIF mentioned in the document for FY23?",
+        "order": 3
+      },
+      {
+        "topic": "Other Income",
+        "prompt_code": "P_002",
+        "list_of_questions": false,
+        "questions": [],
+        "user_question": "What is the Other Income mentioned in the standalone statement for FY23?",
+        "order": 4
+      },
+      {
+        "topic": "Total Income",
+        "prompt_code": "P_002",
+        "list_of_questions": false,
+        "questions": [],
+        "user_question": "In standalone section - what is amount of total income in FY23?",
+        "order": 5
+      }
+    ]
+  },
+  {
+    "topic": "",
+    "order": "2",
+    "isTotalRequired": false,
+    "total_title": "Expenses",
+    "is_separate_sheet_required": false,
+    "sub_topic": [
+      {
+        "topic": "Employee Costs",
+        "prompt_code": "P_002",
+        "list_of_questions": false,
+        "questions": [],
+        "user_question": "What is the employee benefit expenses mentioned in the standalone statement of profit and loss for FY23?",
+        "order": 1
+      },
+      {
+        "topic": "Scheme Expenses/ Fund / fees and commission expenses",
+        "prompt_code": "P_002",
+        "list_of_questions": true,
+        "questions": [
+          "What is the amount spent on Fees and comission fees mentioned in the standalone statement or profile and loss section of the document for FY23?",
+          "What is the amount spent on New Fund Offer and Mutual Fund Expenses mentioned in the standalone statement or profile and loss section of the document for FY23?",
+          "What is the amount spent on KYC Expenses mentioned in the standalone statement or profile and loss section of the document for FY23?",
+          "What is the amount spent on Filling fees and stamp duty mentioned in the other expenses for FY23?",
+          "What is the amount spent on Brokerage and Security transaction tax mentioned in standalone statement of the document for FY23?"
+        ],
+        "user_question": null,
+        "order": 2
+      },
+      {
+        "topic": "Advertisement, Publicity and Business Promotion / Development/ Marketing",
+        "prompt_code": "P_002",
+        "list_of_questions": true,
+        "questions": [
+          "What is the amount spent for Outsourced business service mentioned in the standalone statement for FY23?",
+          "What is the amount spent on Advertising and business promotion mentioned in the standalone financial statement under other expenses for FY23?"
+        ],
+        "user_question": null,
+        "order": 3
+      },
+      {
+        "topic": "IT/Information security",
+        "prompt_code": "P_002",
+        "list_of_questions": true,
+        "questions": [
+          "What is the total amount spent on Software Expenses and Allied Services mentioned in the standalone statement for FY23?",
+          "What is the sum of amount spent on Information Technology mentioned in statement of profit and loss other expenses for FY23?",
+          "What is the sum of amount spent on computer and office equipment, and computer consumables mentioned in the standalone statement for FY23? Provide with the final amount after adding."
+        ],
+        "user_question": null,
+        "order": 4
+      },
+      {
+        "topic": "Depreciation, Amortisation and Impairment",
+        "prompt_code": "P_002",
+        "list_of_questions": false,
+        "questions": [],
+        "user_question": "What is the total amount spent on Depreciation, Amortisation and Impairment mentioned in the standalone statement or profile and loss statement in FY-23? Your answer should only contain the final amount value and no sentences before or after the amount.",
+        "order": 5
+      },
+      {
+        "topic": "Finance Cost",
+        "prompt_code": "P_002",
+        "list_of_questions": false,
+        "questions": [],
+        "user_question": "What is the finance cost amount mentioned in the standalone or profit and loss section of the document for FY23?",
+        "order": 6
+      },
+      {
+        "topic": "CSR",
+        "prompt_code": "P_002",
+        "list_of_questions": false,
+        "questions": [],
+        "user_question": "What is the total amount spent towards CSR (Corporate Social Responsibility expenses) in FY-23 in the standalone statement? Your answer should only contain the final amount value and no sentences before or after the amount. If no fees are found then return None.",
+        "order": 7
+      },
+      {
+        "topic": "Other Expenses",
+        "prompt_code": "P_002",
+        "list_of_questions": false,
+        "questions": [],
+        "user_question": "What is the Other Expenses mentioned in the standalone statement for FY23?",
+        "order": 8
+      },
+      {
+        "topic": "Total Expenses",
+        "prompt_code": "P_002",
+        "list_of_questions": false,
+        "questions": [],
+        "user_question": "In standalone section - what is amount of total expenses in FY23?",
+        "order": 9
+      }
+    ]
+  },
+  {
+    "topic": "Exceptional Items/Prior Period Expenses",
+    "order": "3",
+    "isTotalRequired": false,
+    "total_title": "",
+    "is_separate_sheet_required": false,
+    "sub_topic": [
+      {
+        "topic": "PBT",
+        "prompt_code": "P_002",
+        "list_of_questions": false,
+        "user_question": "What is the PBT (Profit Before Tax) amount mentioned in the standalone section of the document for FY23? Your answer should only contain the final amount value and no sentences before or after the amount. If no fees are found then return None.",
+        "order": 1
+      },
+      {
+        "topic": "Tax",
+        "prompt_code": "P_002",
+        "list_of_questions": false,
+        "user_question": "What is the tax amount mentioned in the standalone or profit and loss statement of the document for FY23? Your answer should only contain the final amount value and no sentences before or after the amount. If no fees are found then return None.",
+        "order": 1
+      },
+      {
+        "topic": "PAT",
+        "prompt_code": "P_002",
+        "list_of_questions": false,
+        "user_question": "What is the PAT (Profit After Tax) amount mentioned in the standalone section of the document for FY23? Your answer should only contain the final amount value and no sentences before or after the amount. If no fees are found then return None.",
+        "order": 1
+      }
+    ]
+  },
+  {
+    "topic": "",
+    "order": "5",
+    "isTotalRequired": false,
+    "total_title": "",
+    "is_separate_sheet_required": false,
+    "sub_topic": [
+      {
+        "topic": "EPS(Basic)",
+        "prompt_code": "P_002",
+        "list_of_questions": false,
+        "user_question": "What is the Earning Per Share (EPS Basic) amount mentioned in the standalone section of the document for FY23? Your answer should only contain the final amount value and no sentences before or after the amount. If no fees are found then return None.",
+        "order": 1
+      }
+    ]
+  },
+  {
+    "topic": "Other Income & Other Expense",
+    "order": "6",
+    "isTotalRequired": false,
+    "total_title": "",
+    "is_separate_sheet_required": true,
+    "sub_topic": [
+      {
+        "topic": "Other Income Details",
+        "prompt_code": "P_001",
+        "list_of_questions": false,
+        "user_question": "Provide breakdown for the Other Income mentioned in the standalone statement of profit and loss for FY23 and Provide the output in a valid json format in key-value pair.",
+        "order": 1
+      },
+      {
+        "topic": "Other Expense Details",
+        "prompt_code": "P_001",
+        "list_of_questions": false,
+        "user_question": "Provide breakdown for the Other Expense mentioned in the standalone statement of profit and loss for FY23 and Provide the output in a valid json format in key-value pair.",
+        "order": 2
+      }
+    ]
+  }
+]

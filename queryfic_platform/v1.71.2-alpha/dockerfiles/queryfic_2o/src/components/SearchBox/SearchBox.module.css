@@ -1,0 +1,103 @@
+/* ===============================
+   SEARCH BOX
+================================ */
+
+.searchBox {
+    position: relative;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+/* Placeholder */
+
+.searchBox input::placeholder {
+  color: #777;
+}
+
+/* Search Icon */
+
+.searchIcon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #acacac;
+  cursor: pointer;
+}
+
+/* Suggestions List */
+
+.searchSuggestions {
+  position: absolute;
+  top: 100%;
+  left: 25%;
+  width: 75%;
+  background: #2e2e2e;
+  color: #e0e0e0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    Roboto, "Helvetica Neue", Arial, sans-serif;
+  border: 1px solid #444;
+  border-radius: 4px;
+  max-height: 150px;
+  z-index: 100;
+  margin-top: 4px;
+  padding: 0;
+  list-style: none;
+}
+
+/* Suggestion Item */
+
+.searchSuggestionItem {
+  padding: 8px;
+  cursor: pointer;
+}
+
+.searchSuggestionItem:hover {
+  background-color: #3a3a3a;
+}
+
+/* Search Input */
+
+.searchInput {
+  padding: 8px 12px;
+  padding-right: 35px;
+  background-color: #454343;
+  border: 2px solid #6B6B6B !important;
+  border-radius: 5px;
+  color: #e0e0e0;
+  font-size: 14px;
+  max-width: 200px;
+   transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 480px) {
+  .searchInput {
+    max-width: 150px;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 768px) {
+  .searchInput {
+    max-width: 150px;
+    box-sizing: border-box;
+  }
+}
+
+/* Remove default white outline and use custom focus */
+
+.searchInput:hover {
+  outline: none;
+  border: 2px solid #a8a7a7 !important; /* slightly lighter than #6B6B6B */
+  box-shadow: 0 0 0 1px #9c9c9c33; /* subtle glow (optional) */
+}
+.searchInput:focus {
+  outline: none;
+  border: 2px solid #a8a7a7 !important; /* slightly lighter than #6B6B6B */
+  box-shadow: 0 0 0 1px #8a8a8a33; /* subtle glow (optional) */
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "role": "system",
+    "content": "You will be provided with a list of headings. Your task is to identify and extract the top-level headings found in the list of headings. \nProvide the output of the top-level headings as a JSON list. If no matching headings are found, return an empty JSON list."
+  },
+  {
+    "role": "user",
+    "content": "{CHUNK}"
+  }
+]

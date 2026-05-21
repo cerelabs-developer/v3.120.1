@@ -1,0 +1,4184 @@
+[
+  {
+    "Generic_QAFast": {
+      "Human_Readable_Name": "QA Fast",
+      "Task_Chaining": [
+        {
+          "Order": 1,
+          "Use_Case_Code": "ConversationHistory"
+        },
+        {
+          "Order": 2,
+          "Use_Case_Code": "Generic_QAFast"
+        },
+        {
+          "Order": 3,
+          "Use_Case_Code": "ConversationHistory"
+        }
+      ],
+      "Use_Case_Profile": {
+        "Function_Identifier": "Generic_QAFast",
+        "Runtime_Variables": {
+          "Agent_Name": {
+            "Human_Readable_Name": "Agent Name",
+            "Code": "Agent Name",
+            "Value": "",
+            "Default_Value": "3",
+            "Allowed_Values": []
+          },
+          "Folder_Path": {
+            "Human_Readable_Name": "Folder Path",
+            "Code": "Folder Path",
+            "Value": "",
+            "Default_Value": "",
+            "Allowed_Values": []
+          },
+          "Type": {
+            "Human_Readable_Name": "QA type",
+            "Code": "Type",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code": {
+            "Human_Readable_Name": "Prompt Code",
+            "Code": "Prompt Code",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Source_of_documents": {
+            "Human_Readable_Name": "Prompt Code",
+            "Code": "Prompt Code",
+            "Value": "",
+            "Default_Value": false,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Reference_of_Sources": {
+            "Human_Readable_Name": "Prompt Code",
+            "Code": "Prompt Code",
+            "Value": "",
+            "Default_Value": false,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Content_Id": {
+            "Human_Readable_Name": "Content Id",
+            "Code": "Content_Id",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Stream_Output": {
+            "Human_Readable_Name": "Stream Output",
+            "Code": "Stream_Output",
+            "Value": "",
+            "Default_Value": "False",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": ["True", "False"]
+          },
+          "Conversation_Data_Source_Type": {
+            "Human_Readable_Name": "Conversation Data Source Type",
+            "Code": "Conversation_Data_Source_Type",
+            "Value": "",
+            "Default_Value": "Defined Folder",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": [
+              "Defined Folder",
+              "Set of Files",
+              "Knowledge Base"
+            ]
+          },
+          "Query_Type": {
+            "Human_Readable_Name": "Query Type",
+            "Code": "Query_Type",
+            "Value": "",
+            "Default_Value": "Get Answer",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": ["Get Answer", "Get Document"]
+          },
+          "Conversation_Context_Key": {
+            "Human_Readable_Name": "Conversation Context Key",
+            "Code": "Conversation_Context_Key",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Intermediate_Message": {
+            "Human_Readable_Name": "Intermediate_Message",
+            "Code": "Intermediate_Message",
+            "Value": "",
+            "Default_Value": "False",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": ["True", "False"]
+          }
+        }
+      }
+    }
+  },
+  {
+    "Pagewise_Segmentation": {
+      "Human_Readable_Name": "Pagewise Segmentation",
+      "Task_Chaining": [
+        {
+          "Order": 1,
+          "Use_Case_Code": "SEG"
+        },
+        {
+          "Order": 1,
+          "Use_Case_Code": "IDX"
+        },
+        {
+          "Order": 2,
+          "Use_Case_Code": "FactEr"
+        }
+      ],
+      "Use_Case_Profile": {
+        "Function_Identifier": "Pagewise_Segmentation",
+        "Runtime_Variables": {
+          "Pages_To_Process_For_Segmenter": {
+            "Human_Readable_Name": "Pages To Process",
+            "Code": "Pages_To_Process_For_Segmenter",
+            "Value": "",
+            "Default_Value": "all",
+            "Allowed_Values": []
+          },
+          "Chunk_Size_In_Tokens": {
+            "Human_Readable_Name": "Chunk Size In Tokens",
+            "Code": "Chunk_Size_In_Tokens",
+            "Value": "",
+            "Default_Value": "4000",
+            "Allowed_Values": []
+          },
+          "Data_Object_UUID": {
+            "Human_Readable_Name": "Data Object UUID",
+            "Code": "Data_Object_UUID",
+            "Value": "",
+            "Default_Value": "dummy_uuid",
+            "Allowed_Values": []
+          },
+          "User_Id": {
+            "Human_Readable_Name": "User Id",
+            "Code": "User_Id",
+            "Value": "",
+            "Default_Value": "1",
+            "Allowed_Values": []
+          },
+          "Pagewise_Segmentation": {
+            "Human_Readable_Name": "Pagewise Segmentation",
+            "Code": "Pagewise_Segmentation",
+            "Value": "",
+            "Default_Value": "True",
+            "Allowed_Values": ["True", "False"]
+          },
+          "Process_Document_As_Digital_For_Segmenter": {
+            "Human_Readable_Name": "Process Document as Digital for Segmenter",
+            "Code": "Process_Document_As_Digital_For_Segmenter",
+            "Value": "",
+            "Default_Value": "No",
+            "Allowed_Values": ["Yes", "No"]
+          },
+          "Industry": {
+            "Human_Readable_Name": "Industry",
+            "Code": "Industry",
+            "Value": "Textile",
+            "Default_Value": "Textile",
+            "Allowed_Values": []
+          },
+          "Plant_Type": {
+            "Human_Readable_Name": "Plant Type",
+            "Code": "Plant_Type",
+            "Value": "V",
+            "Default_Value": "V",
+            "Allowed_Values": []
+          }
+        }
+      }
+    }
+  },
+  {
+    "Conversation_Search": {
+      "Human_Readable_Name": "Conversation Search",
+      "Task_Chaining": [
+        {
+          "Order": 1,
+          "Use_Case_Code": "Conversation_Search"
+        }
+      ],
+      "Use_Case_Profile": {
+        "Function_Identifier": "Conversation_Search",
+        "Runtime_Variables": {
+          "Large_Language_Model": {
+            "Human_Readable_Name": "Large Language Model",
+            "Code": "Large_Language_Model",
+            "Value": "",
+            "Default_Value": "gpt4",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": ["gpt4", "gpt3_5", "ollama"]
+          }
+        }
+      }
+    }
+  },
+  {
+    "Conversation_Search_QAFast": {
+      "Human_Readable_Name": "Conversation Search QA Fast",
+      "Task_Chaining": [
+        {
+          "Order": 1,
+          "Use_Case_Code": "Generic_QAFast"
+        }
+      ],
+      "Use_Case_Profile": {
+        "Function_Identifier": "Conversation_Search_QAFast",
+        "Runtime_Variables": {
+          "Large_Language_Model": {
+            "Human_Readable_Name": "Large Language Model",
+            "Code": "Large_Language_Model",
+            "Value": "",
+            "Default_Value": "gpt4",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": ["gpt4", "gpt3_5", "ollama"]
+          }
+        }
+      }
+    }
+  },
+  {
+    "Excel_Ingention": {
+      "Human_Readable_Name": "Excel Ingention",
+      "Task_Chaining": [
+        {
+          "Order": 1,
+          "Use_Case_Code": "SEG"
+        },
+        {
+          "Order": 2,
+          "Use_Case_Code": "IDX"
+        },
+        {
+          "Order": 2,
+          "Use_Case_Code": "FactEr"
+        }
+      ],
+      "Use_Case_Profile": {
+        "Function_Identifier": "Excel_Ingention",
+        "Runtime_Variables": {
+          "Pages_To_Process_For_Segmenter": {
+            "Human_Readable_Name": "Pages To Process",
+            "Code": "Pages_To_Process_For_Segmenter",
+            "Value": "",
+            "Default_Value": "all",
+            "Allowed_Values": []
+          },
+          "Chunk_Size_In_Tokens": {
+            "Human_Readable_Name": "Chunk Size In Tokens",
+            "Code": "Chunk_Size_In_Tokens",
+            "Value": "",
+            "Default_Value": "200",
+            "Allowed_Values": []
+          },
+          "Data_Object_UUID": {
+            "Human_Readable_Name": "Data Object UUID",
+            "Code": "Data_Object_UUID",
+            "Value": "",
+            "Default_Value": "dummy_uuid",
+            "Allowed_Values": []
+          },
+          "User_Id": {
+            "Human_Readable_Name": "User Id",
+            "Code": "User_Id",
+            "Value": "",
+            "Default_Value": "1",
+            "Allowed_Values": []
+          },
+          "Chunk_Size_In_Characters": {
+            "Human_Readable_Name": "Chunk size in characters",
+            "Code": "Chunk_Size_In_Characters",
+            "Value": "",
+            "Default_Value": "20000",
+            "Allowed_Values": []
+          },
+          "Indexes_To_Generate": {
+            "Human_Readable_Name": "Indexes To Generate",
+            "Code": "Indexes_To_Generate",
+            "Value": "",
+            "Default_Value": "Ada_Embedding",
+            "Allowed_Values": ["Ada_Embedding"]
+          },
+          "LLM_Model_for_Ingestion": {
+            "Human_Readable_Name": "LLM Model for Ingestion",
+            "Code": "LLM_Model_for_Ingestion",
+            "Value": "",
+            "Default_Value": "gpt",
+            "Allowed_Values": ["gpt", "ollama"]
+          },
+          "Process_Document_As_Digital_For_Segmenter": {
+            "Human_Readable_Name": "Process Document as Digital for Segmenter",
+            "Code": "Process_Document_As_Digital_For_Segmenter",
+            "Value": "",
+            "Default_Value": "No",
+            "Allowed_Values": ["Yes", "No"]
+          }
+        }
+      }
+    }
+  },
+  {
+    "CAB": {
+      "Human_Readable_Name": "CAB",
+      "Button_Group": "",
+      "Is_Default_Function_For_Group": false,
+      "Task_Chaining": [
+        {
+          "Order": 1,
+          "Use_Case_Code": "ConversationHistory"
+        },
+        {
+          "Order": 1,
+          "Use_Case_Code": "CAB"
+        },
+        {
+          "Order": 2,
+          "Use_Case_Code": "ConversationHistory"
+        }
+      ],
+      "Use_Case_Profile": {
+        "Function_Identifier": "CAB",
+        "Runtime_Variables": {
+          "Agent_Name": {
+            "Human_Readable_Name": "Agent Name",
+            "Code": "Agent Name",
+            "Value": "",
+            "Default_Value": "3",
+            "Hidden": false,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Folder_Path": {
+            "Human_Readable_Name": "Folder Path",
+            "Code": "Folder Path",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Type": {
+            "Human_Readable_Name": "QA type",
+            "Code": "Type",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code": {
+            "Human_Readable_Name": "Prompt Code",
+            "Code": "Prompt Code",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "User_Id": {
+            "Human_Readable_Name": "User Id",
+            "Code": "User_Id",
+            "Value": "",
+            "Default_Value": "1",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Html_Query": {
+            "Human_Readable_Name": "Html query",
+            "Code": "Html_Query",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Action_Code": {
+            "Human_Readable_Name": "Action Code",
+            "Code": "Action_Code",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Input_Data": {
+            "Human_Readable_Name": "Input Data",
+            "Code": "Input_Data",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Data": {
+            "Human_Readable_Name": "Output Data",
+            "Code": "Output_Data",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "DocumentUUID": {
+            "Human_Readable_Name": "DocumentUUID",
+            "Code": "DocumentUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "FolderUUID": {
+            "Human_Readable_Name": "FolderUUID",
+            "Code": "FolderUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Content_Id": {
+            "Human_Readable_Name": "Content Id",
+            "Code": "Content_Id",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code_For_Non_Rag": {
+            "Human_Readable_Name": "Prompt Code for Non Rag",
+            "Code": "Prompt_Code_For_Non_Rag",
+            "Value": "",
+            "Default_Value": "P_003",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "LLM_Output_Token": {
+            "Human_Readable_Name": "LLM Output Token",
+            "Code": "LLM_Output_Token",
+            "Value": "",
+            "Default_Value": "2000",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Progress": {
+            "Human_Readable_Name": "Progress",
+            "Code": "Progress",
+            "Value": false,
+            "Default_Value": false,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Name": {
+            "Human_Readable_Name": "File name",
+            "Code": "File_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Description": {
+            "Human_Readable_Name": "File description",
+            "Code": "File_Description",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Variable_Name": {
+            "Human_Readable_Name": "Output variable name",
+            "Code": "Output_Variable_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Task_Start_Timestamp": {
+            "Human_Readable_Name": "Task Start Timestamp",
+            "Code": "Task_Start_Timestamp",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Conversation_Data_Source_Type": {
+            "Human_Readable_Name": "Conversation Data Source Type",
+            "Code": "Conversation_Data_Source_Type",
+            "Value": "",
+            "Default_Value": "Defined Folder",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": [
+              "Defined Folder",
+              "Set of Files",
+              "Knowledge Base"
+            ]
+          },
+          "Reference_of_Sources": {
+            "Human_Readable_Name": "Prompt Code",
+            "Code": "Prompt Code",
+            "Value": "",
+            "Default_Value": false,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          }
+        }
+      }
+    }
+  },
+  {
+    "Hygiene_Check_Correction": {
+      "Human_Readable_Name": "Hygiene Check Correction",
+      "Button_Group": "",
+      "Is_Default_Function_For_Group": false,
+      "Task_Chaining": [
+        {
+          "Order": 1,
+          "Use_Case_Code": "IssueTracker",
+          "Process": false,
+          "Action": {
+            "ComponentPreInvoke": {
+              "module_name": "hygiene_check_correction_pre_invoke_action_lambda",
+              "class_name": "HygieneCheckCorrectionPreInvokeActionLambda"
+            },
+            "ComponentPostInvoke": {
+              "module_name": "hygiene_check_correction_lambda",
+              "class_name": "HygieneCheckCorrectionLambda"
+            }
+          }
+        },
+        {
+          "Order": 1,
+          "Use_Case_Code": "ConversationHistory"
+        },
+        {
+          "Order": 2,
+          "Use_Case_Code": "ConversationHistory"
+        }
+      ],
+      "Use_Case_Profile": {
+        "Function_Identifier": "Hygiene_Check_Correction",
+        "Runtime_Variables": {
+          "Agent_Name": {
+            "Human_Readable_Name": "Agent Name",
+            "Code": "Agent Name",
+            "Value": "",
+            "Default_Value": "3",
+            "Hidden": false,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Folder_Path": {
+            "Human_Readable_Name": "Folder Path",
+            "Code": "Folder Path",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Type": {
+            "Human_Readable_Name": "QA type",
+            "Code": "Type",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code": {
+            "Human_Readable_Name": "Prompt Code",
+            "Code": "Prompt Code",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "User_Id": {
+            "Human_Readable_Name": "User Id",
+            "Code": "User_Id",
+            "Value": "",
+            "Default_Value": "1",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Html_Query": {
+            "Human_Readable_Name": "Html query",
+            "Code": "Html_Query",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Action_Code": {
+            "Human_Readable_Name": "Action Code",
+            "Code": "Action_Code",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Input_Data": {
+            "Human_Readable_Name": "Input Data",
+            "Code": "Input_Data",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Data": {
+            "Human_Readable_Name": "Output Data",
+            "Code": "Output_Data",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "DocumentUUID": {
+            "Human_Readable_Name": "DocumentUUID",
+            "Code": "DocumentUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "FolderUUID": {
+            "Human_Readable_Name": "FolderUUID",
+            "Code": "FolderUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Content_Id": {
+            "Human_Readable_Name": "Content Id",
+            "Code": "Content_Id",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code_For_Non_Rag": {
+            "Human_Readable_Name": "Prompt Code for Non Rag",
+            "Code": "Prompt_Code_For_Non_Rag",
+            "Value": "",
+            "Default_Value": "P_003",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "LLM_Output_Token": {
+            "Human_Readable_Name": "LLM Output Token",
+            "Code": "LLM_Output_Token",
+            "Value": "",
+            "Default_Value": "2000",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Progress": {
+            "Human_Readable_Name": "Progress",
+            "Code": "Progress",
+            "Value": false,
+            "Default_Value": false,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Name": {
+            "Human_Readable_Name": "File name",
+            "Code": "File_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Description": {
+            "Human_Readable_Name": "File description",
+            "Code": "File_Description",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Variable_Name": {
+            "Human_Readable_Name": "Output variable name",
+            "Code": "Output_Variable_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Conversation_Data_Source_Type": {
+            "Human_Readable_Name": "Conversation Data Source Type",
+            "Code": "Conversation_Data_Source_Type",
+            "Value": "",
+            "Default_Value": "Defined Folder",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": [
+              "Defined Folder",
+              "Set of Files",
+              "Knowledge Base"
+            ]
+          },
+          "Reference_of_Sources": {
+            "Human_Readable_Name": "Prompt Code",
+            "Code": "Prompt Code",
+            "Value": "",
+            "Default_Value": false,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          }
+        }
+      }
+    }
+  },
+  {
+    "Generic_QBasedExtract": {
+      "Human_Readable_Name": "QA Fast",
+      "Task_Chaining": [
+        {
+          "Order": 1,
+          "Use_Case_Code": "Generic_QAFast"
+        }
+      ],
+      "Use_Case_Profile": {
+        "Function_Identifier": "Generic_QBasedExtract",
+        "Runtime_Variables": {
+          "Agent_Name": {
+            "Human_Readable_Name": "Agent Name",
+            "Code": "Agent Name",
+            "Value": "",
+            "Default_Value": "3",
+            "Allowed_Values": []
+          },
+          "Folder_Path": {
+            "Human_Readable_Name": "Folder Path",
+            "Code": "Folder Path",
+            "Value": "",
+            "Default_Value": "",
+            "Allowed_Values": []
+          },
+          "Type": {
+            "Human_Readable_Name": "QA type",
+            "Code": "Type",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code": {
+            "Human_Readable_Name": "Prompt Code",
+            "Code": "Prompt Code",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Large_Language_Model": {
+            "Human_Readable_Name": "Large Language Model",
+            "Code": "Large_Language_Model",
+            "Value": "",
+            "Default_Value": "gpt4",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": ["gpt4", "gpt3_5", "ollama"]
+          },
+          "Query_Type": {
+            "Human_Readable_Name": "Query Type",
+            "Code": "Query_Type",
+            "Value": "",
+            "Default_Value": "Get Answer",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": ["Get Answer", "Get Document"]
+          }
+        }
+      }
+    }
+  },
+  {
+    "Rubicon_Ingestion_And_Custom_Action": {
+      "Human_Readable_Name": "Rubicon Ingestion And Custom Action",
+      "Button_Group": "",
+      "Is_Default_Function_For_Group": false,
+      "Task_Chaining": [
+        {
+          "Order": 1,
+          "Use_Case_Code": "CAB"
+        }
+      ],
+      "Use_Case_Profile": {
+        "Function_Identifier": "Rubicon_Ingestion_And_Custom_Action",
+        "Runtime_Variables": {
+          "Agent_Name": {
+            "Human_Readable_Name": "Agent Name",
+            "Code": "Agent Name",
+            "Value": "",
+            "Default_Value": "3",
+            "Hidden": false,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Folder_Path": {
+            "Human_Readable_Name": "Folder Path",
+            "Code": "Folder Path",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Type": {
+            "Human_Readable_Name": "QA type",
+            "Code": "Type",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code": {
+            "Human_Readable_Name": "Prompt Code",
+            "Code": "Prompt Code",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "User_Id": {
+            "Human_Readable_Name": "User Id",
+            "Code": "User_Id",
+            "Value": "",
+            "Default_Value": "1",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Html_Query": {
+            "Human_Readable_Name": "Html query",
+            "Code": "Html_Query",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Action_Code": {
+            "Human_Readable_Name": "Action Code",
+            "Code": "Action_Code",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Input_Data": {
+            "Human_Readable_Name": "Input Data",
+            "Code": "Input_Data",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Data": {
+            "Human_Readable_Name": "Output Data",
+            "Code": "Output_Data",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "DocumentUUID": {
+            "Human_Readable_Name": "DocumentUUID",
+            "Code": "DocumentUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "FolderUUID": {
+            "Human_Readable_Name": "FolderUUID",
+            "Code": "FolderUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Content_Id": {
+            "Human_Readable_Name": "Content Id",
+            "Code": "Content_Id",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code_For_Non_Rag": {
+            "Human_Readable_Name": "Prompt Code for Non Rag",
+            "Code": "Prompt_Code_For_Non_Rag",
+            "Value": "",
+            "Default_Value": "P_003",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "LLM_Output_Token": {
+            "Human_Readable_Name": "LLM Output Token",
+            "Code": "LLM_Output_Token",
+            "Value": "",
+            "Default_Value": "2000",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Progress": {
+            "Human_Readable_Name": "Progress",
+            "Code": "Progress",
+            "Value": false,
+            "Default_Value": false,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Name": {
+            "Human_Readable_Name": "File name",
+            "Code": "File_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Description": {
+            "Human_Readable_Name": "File description",
+            "Code": "File_Description",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          }
+        }
+      }
+    }
+  },
+  {
+    "Patent_Processing": {
+      "Human_Readable_Name": "Patent Processing",
+      "Button_Group": "",
+      "Is_Default_Function_For_Group": false,
+      "Task_Chaining": [
+        {
+          "Order": 1,
+          "Use_Case_Code": "CAB"
+        }
+      ],
+      "Use_Case_Profile": {
+        "Function_Identifier": "Patent_Processing",
+        "Runtime_Variables": {
+          "Agent_Name": {
+            "Human_Readable_Name": "Agent Name",
+            "Code": "Agent Name",
+            "Value": "",
+            "Default_Value": "3",
+            "Hidden": false,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Folder_Path": {
+            "Human_Readable_Name": "Folder Path",
+            "Code": "Folder Path",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Type": {
+            "Human_Readable_Name": "QA type",
+            "Code": "Type",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code": {
+            "Human_Readable_Name": "Prompt Code",
+            "Code": "Prompt Code",
+            "Value": "",
+            "Default_Value": "C_038",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "User_Id": {
+            "Human_Readable_Name": "User Id",
+            "Code": "User_Id",
+            "Value": "",
+            "Default_Value": "1",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Html_Query": {
+            "Human_Readable_Name": "Html query",
+            "Code": "Html_Query",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Action_Code": {
+            "Human_Readable_Name": "Action Code",
+            "Code": "Action_Code",
+            "Value": "",
+            "Default_Value": "C_038",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Input_Data": {
+            "Human_Readable_Name": "Input Data",
+            "Code": "Input_Data",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Data": {
+            "Human_Readable_Name": "Output Data",
+            "Code": "Output_Data",
+            "Value": "",
+            "Default_Value": "json",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "DocumentUUID": {
+            "Human_Readable_Name": "DocumentUUID",
+            "Code": "DocumentUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "FolderUUID": {
+            "Human_Readable_Name": "FolderUUID",
+            "Code": "FolderUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Content_Id": {
+            "Human_Readable_Name": "Content Id",
+            "Code": "Content_Id",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code_For_Non_Rag": {
+            "Human_Readable_Name": "Prompt Code for Non Rag",
+            "Code": "Prompt_Code_For_Non_Rag",
+            "Value": "",
+            "Default_Value": "P_003",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "LLM_Output_Token": {
+            "Human_Readable_Name": "LLM Output Token",
+            "Code": "LLM_Output_Token",
+            "Value": "",
+            "Default_Value": "2000",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Progress": {
+            "Human_Readable_Name": "Progress",
+            "Code": "Progress",
+            "Value": false,
+            "Default_Value": false,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Name": {
+            "Human_Readable_Name": "File name",
+            "Code": "File_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Description": {
+            "Human_Readable_Name": "File description",
+            "Code": "File_Description",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Variable_Name": {
+            "Human_Readable_Name": "Output variable name",
+            "Code": "Output_Variable_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Generate_Output": {
+            "Human_Readable_Name": "Generate output",
+            "Code": "Generate_Output",
+            "Value": "",
+            "Default_Value": "json",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          }
+        }
+      }
+    }
+  },
+  {
+    "ThinkGhar_User_Questionnaire": {
+      "Human_Readable_Name": "ThinkGhar User Questionnaire",
+      "Button_Group": "",
+      "Is_Default_Function_For_Group": false,
+      "Task_Chaining": [
+        {
+          "Order": 1,
+          "Use_Case_Code": "CAB"
+        }
+      ],
+      "Use_Case_Profile": {
+        "Function_Identifier": "ThinkGhar_User_Questionnaire",
+        "Runtime_Variables": {
+          "Agent_Name": {
+            "Human_Readable_Name": "Agent Name",
+            "Code": "Agent Name",
+            "Value": "",
+            "Default_Value": "3",
+            "Hidden": false,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Folder_Path": {
+            "Human_Readable_Name": "Folder Path",
+            "Code": "Folder Path",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Type": {
+            "Human_Readable_Name": "QA type",
+            "Code": "Type",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code": {
+            "Human_Readable_Name": "Prompt Code",
+            "Code": "Prompt Code",
+            "Value": "",
+            "Default_Value": "C_039",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "User_Id": {
+            "Human_Readable_Name": "User Id",
+            "Code": "User_Id",
+            "Value": "",
+            "Default_Value": "1",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Html_Query": {
+            "Human_Readable_Name": "Html query",
+            "Code": "Html_Query",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Action_Code": {
+            "Human_Readable_Name": "Action Code",
+            "Code": "Action_Code",
+            "Value": "",
+            "Default_Value": "C_039",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Input_Data": {
+            "Human_Readable_Name": "Input Data",
+            "Code": "Input_Data",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Data": {
+            "Human_Readable_Name": "Output Data",
+            "Code": "Output_Data",
+            "Value": "",
+            "Default_Value": "json",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "DocumentUUID": {
+            "Human_Readable_Name": "DocumentUUID",
+            "Code": "DocumentUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "FolderUUID": {
+            "Human_Readable_Name": "FolderUUID",
+            "Code": "FolderUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Content_Id": {
+            "Human_Readable_Name": "Content Id",
+            "Code": "Content_Id",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code_For_Non_Rag": {
+            "Human_Readable_Name": "Prompt Code for Non Rag",
+            "Code": "Prompt_Code_For_Non_Rag",
+            "Value": "",
+            "Default_Value": "P_003",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "LLM_Output_Token": {
+            "Human_Readable_Name": "LLM Output Token",
+            "Code": "LLM_Output_Token",
+            "Value": "",
+            "Default_Value": "2000",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Progress": {
+            "Human_Readable_Name": "Progress",
+            "Code": "Progress",
+            "Value": false,
+            "Default_Value": false,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Name": {
+            "Human_Readable_Name": "File name",
+            "Code": "File_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Description": {
+            "Human_Readable_Name": "File description",
+            "Code": "File_Description",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Variable_Name": {
+            "Human_Readable_Name": "Output variable name",
+            "Code": "Output_Variable_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Generate_Output": {
+            "Human_Readable_Name": "Generate output",
+            "Code": "Generate_Output",
+            "Value": "",
+            "Default_Value": "json",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          }
+        }
+      }
+    }
+  },
+  {
+    "Upload_File_For_RAG": {
+      "Human_Readable_Name": "Upload File For RAG",
+      "Task_Chaining": [
+        {
+          "Order": 1,
+          "Use_Case_Code": "FileManager"
+        },
+        {
+          "Order": 2,
+          "Use_Case_Code": "SEG"
+        },
+        {
+          "Order": 2,
+          "Use_Case_Code": "IDX"
+        },
+        {
+          "Order": 3,
+          "Use_Case_Code": "FactEr"
+        }
+      ],
+      "Output": {
+        "Lambda": [
+          {
+            "module_name": "upload_file_for_rag_output_lambda",
+            "class_name": "UploadFileForRagOutputLambda",
+            "order": 1
+          }
+        ],
+        "Publish_Output": true,
+        "Publish_Output_Configuration": {
+          "Method": "Callback_URL",
+          "Url": "Callback_URL"
+        }
+      },
+      "Use_Case_Profile": {
+        "Function_Identifier": "Upload_File_For_RAG",
+        "Runtime_Variables": {
+          "Pages_To_Process_For_Segmenter": {
+            "Human_Readable_Name": "Pages To Process",
+            "Code": "Pages_To_Process_For_Segmenter",
+            "Value": "",
+            "Default_Value": "all",
+            "Allowed_Values": []
+          },
+          "Chunk_Size_In_Tokens": {
+            "Human_Readable_Name": "Chunk Size In Tokens",
+            "Code": "Chunk_Size_In_Tokens",
+            "Value": "",
+            "Default_Value": "4000",
+            "Allowed_Values": []
+          },
+          "Data_Object_UUID": {
+            "Human_Readable_Name": "Data Object UUID",
+            "Code": "Data_Object_UUID",
+            "Value": "",
+            "Default_Value": "dummy_uuid",
+            "Allowed_Values": []
+          },
+          "User_Id": {
+            "Human_Readable_Name": "User Id",
+            "Code": "User_Id",
+            "Value": "",
+            "Default_Value": "1",
+            "Allowed_Values": []
+          },
+          "Pagewise_Segmentation": {
+            "Human_Readable_Name": "Pagewise Segmentation",
+            "Code": "Pagewise_Segmentation",
+            "Value": "",
+            "Default_Value": "True",
+            "Allowed_Values": ["True", "False"]
+          },
+          "Process_Document_As_Digital_For_Segmenter": {
+            "Human_Readable_Name": "Process Document as Digital for Segmenter",
+            "Code": "Process_Document_As_Digital_For_Segmenter",
+            "Value": "",
+            "Default_Value": "No",
+            "Allowed_Values": ["Yes", "No"]
+          },
+          "Industry": {
+            "Human_Readable_Name": "Industry",
+            "Code": "Industry",
+            "Value": "Textile",
+            "Default_Value": "Textile",
+            "Allowed_Values": []
+          },
+          "Plant_Type": {
+            "Human_Readable_Name": "Plant Type",
+            "Code": "Plant_Type",
+            "Value": "V",
+            "Default_Value": "V",
+            "Allowed_Values": []
+          },
+          "Document_Type": {
+            "Human_Readable_Name": "DOcument Type",
+            "Code": "Document_Type",
+            "Value": "",
+            "Default_Value": "Other",
+            "Allowed_Values": []
+          },
+          "Document_Title": {
+            "Human_Readable_Name": "Document Title",
+            "Code": "Document_Title",
+            "Value": "",
+            "Default_Value": "",
+            "Allowed_Values": []
+          },
+          "Callback_URL": {
+            "Human_Readable_Name": "Callback URL",
+            "Code": "Callback_URL",
+            "Value": "",
+            "Default_Value": "http://10.10.1.60:50201/test_api/testapi",
+            "Allowed_Values": []
+          }
+        }
+      }
+    }
+  },
+  {
+    "ThinkGhar_Consultant_Generate_Final_Report": {
+      "Human_Readable_Name": "ThinkGhar Consultant Generate Final Report",
+      "Button_Group": "",
+      "Is_Default_Function_For_Group": false,
+      "Task_Chaining": [
+        {
+          "Order": 1,
+          "Use_Case_Code": "CAB",
+          "Action": {
+            "ComponentPreInvoke": {
+              "module_name": "thinkghar_paid_report_generation_input_data_lambda",
+              "class_name": "ThinkGharPaidReportGenerationInputDataLambda"
+            }
+          }
+        }
+      ],
+      "Use_Case_Profile": {
+        "Function_Identifier": "ThinkGhar_Consultant_Generate_Final_Report",
+        "Runtime_Variables": {
+          "Agent_Name": {
+            "Human_Readable_Name": "Agent Name",
+            "Code": "Agent Name",
+            "Value": "",
+            "Default_Value": "3",
+            "Hidden": false,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Folder_Path": {
+            "Human_Readable_Name": "Folder Path",
+            "Code": "Folder Path",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Type": {
+            "Human_Readable_Name": "QA type",
+            "Code": "Type",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code": {
+            "Human_Readable_Name": "Prompt Code",
+            "Code": "Prompt Code",
+            "Value": "",
+            "Default_Value": "C_041",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "User_Id": {
+            "Human_Readable_Name": "User Id",
+            "Code": "User_Id",
+            "Value": "",
+            "Default_Value": "1",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Html_Query": {
+            "Human_Readable_Name": "Html query",
+            "Code": "Html_Query",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Action_Code": {
+            "Human_Readable_Name": "Action Code",
+            "Code": "Action_Code",
+            "Value": "",
+            "Default_Value": "C_041",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Input_Data": {
+            "Human_Readable_Name": "Input Data",
+            "Code": "Input_Data",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Data": {
+            "Human_Readable_Name": "Output Data",
+            "Code": "Output_Data",
+            "Value": "",
+            "Default_Value": "json",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "DocumentUUID": {
+            "Human_Readable_Name": "DocumentUUID",
+            "Code": "DocumentUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "FolderUUID": {
+            "Human_Readable_Name": "FolderUUID",
+            "Code": "FolderUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Content_Id": {
+            "Human_Readable_Name": "Content Id",
+            "Code": "Content_Id",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code_For_Non_Rag": {
+            "Human_Readable_Name": "Prompt Code for Non Rag",
+            "Code": "Prompt_Code_For_Non_Rag",
+            "Value": "",
+            "Default_Value": "P_003",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "LLM_Output_Token": {
+            "Human_Readable_Name": "LLM Output Token",
+            "Code": "LLM_Output_Token",
+            "Value": "",
+            "Default_Value": "2000",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Progress": {
+            "Human_Readable_Name": "Progress",
+            "Code": "Progress",
+            "Value": false,
+            "Default_Value": false,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Name": {
+            "Human_Readable_Name": "File name",
+            "Code": "File_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Description": {
+            "Human_Readable_Name": "File description",
+            "Code": "File_Description",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Variable_Name": {
+            "Human_Readable_Name": "Output variable name",
+            "Code": "Output_Variable_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Generate_Output": {
+            "Human_Readable_Name": "Generate output",
+            "Code": "Generate_Output",
+            "Value": "",
+            "Default_Value": "json",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          }
+        }
+      }
+    }
+  },
+  {
+    "Question_And_Answer": {
+      "Human_Readable_Name": "Question And Answer",
+      "Task_Chaining": [
+        {
+          "Order": 1,
+          "Use_Case_Code": "Generic_QAFast"
+        },
+        {
+          "Order": 1,
+          "Use_Case_Code": "ConversationHistory"
+        },
+        {
+          "Order": 2,
+          "Use_Case_Code": "ConversationHistory"
+        }
+      ],
+      "Output": {
+        "Lambda": [
+          {
+            "module_name": "question_and_answer_usecase_output_lambda",
+            "class_name": "QuestionAndAnswerUseCaseOutputLambda",
+            "order": 1
+          }
+        ],
+        "Publish_Output": true,
+        "Publish_Output_Configuration": {
+          "Method": "Callback_URL",
+          "Url": "Callback_URL"
+        }
+      },
+      "Use_Case_Profile": {
+        "Function_Identifier": "Question_And_Answer",
+        "Runtime_Variables": {
+          "Agent_Name": {
+            "Human_Readable_Name": "Agent Name",
+            "Code": "Agent Name",
+            "Value": "",
+            "Default_Value": "3",
+            "Allowed_Values": []
+          },
+          "Folder_Path": {
+            "Human_Readable_Name": "Folder Path",
+            "Code": "Folder Path",
+            "Value": "",
+            "Default_Value": "",
+            "Allowed_Values": []
+          },
+          "Type": {
+            "Human_Readable_Name": "QA type",
+            "Code": "Type",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code": {
+            "Human_Readable_Name": "Prompt Code",
+            "Code": "Prompt Code",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Content_Id": {
+            "Human_Readable_Name": "Content Id",
+            "Code": "Content_Id",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Stream_Output": {
+            "Human_Readable_Name": "Stream Output",
+            "Code": "Stream_Output",
+            "Value": "",
+            "Default_Value": "True",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": ["True", "False"]
+          },
+          "Conversation_Data_Source_Type": {
+            "Human_Readable_Name": "Conversation Data Source Type",
+            "Code": "Conversation_Data_Source_Type",
+            "Value": "",
+            "Default_Value": "Defined Folder",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": [
+              "Defined Folder",
+              "Set of Files",
+              "Knowledge Base"
+            ]
+          },
+          "Conversation_Context_Key": {
+            "Human_Readable_Name": "Conversation Context Key",
+            "Code": "Conversation_Context_Key",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Query_Type": {
+            "Human_Readable_Name": "Query Type",
+            "Code": "Query_Type",
+            "Value": "",
+            "Default_Value": "Get Answer",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": ["Get Answer", "Get Document"]
+          },
+          "Callback_URL": {
+            "Human_Readable_Name": "Callback URL",
+            "Code": "Callback_URL",
+            "Value": "",
+            "Default_Value": "http://10.10.1.60:50201/test_api/testapi",
+            "Allowed_Values": []
+          },
+          "Enable_Web_Search": {
+            "Human_Readable_Name": "Enable Web Search",
+            "Code": "Enable_Web_Search",
+            "Value": "",
+            "Default_Value": "False",
+            "Allowed_Values": ["True", "False"]
+          },
+          "Web_Search_Type": {
+            "Human_Readable_Name": "Web Search Type",
+            "Code": "Web_Search_Type",
+            "Value": "",
+            "Default_Value": "Queryfic",
+            "Allowed_Values": ["Standard", "Queryfic"]
+          },
+          "Reference_of_Sources": {
+            "Human_Readable_Name": "Prompt Code",
+            "Code": "Prompt Code",
+            "Value": "",
+            "Default_Value": false,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          }
+        }
+      }
+    }
+  },
+  {
+    "ThinkGhar_Paid_Report_QA": {
+      "Human_Readable_Name": "ThinkGhar Paid Report QandA",
+      "Button_Group": "",
+      "Is_Default_Function_For_Group": false,
+      "Task_Chaining": [
+        {
+          "Order": 1,
+          "Use_Case_Code": "CAB",
+          "Action": {
+            "ComponentPreInvoke": {
+              "module_name": "thinkghar_paid_report_generation_input_data_lambda",
+              "class_name": "ThinkGharPaidReportGenerationInputDataLambda"
+            }
+          }
+        }
+      ],
+      "Output": {
+        "Lambda": [
+          {
+            "module_name": "thinkghar_paid_report_qa_json_output_lambda",
+            "class_name": "ThinkGharPaidReportQaJsonOutputLambda",
+            "order": 1
+          }
+        ],
+        "Publish_Output": true,
+        "Publish_Output_Configuration": {
+          "Method": "Callback_URL",
+          "Url": "Callback_URL"
+        }
+      },
+      "Use_Case_Profile": {
+        "Function_Identifier": "ThinkGhar_Paid_Report_QA",
+        "Runtime_Variables": {
+          "Agent_Name": {
+            "Human_Readable_Name": "Agent Name",
+            "Code": "Agent Name",
+            "Value": "",
+            "Default_Value": "3",
+            "Hidden": false,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Folder_Path": {
+            "Human_Readable_Name": "Folder Path",
+            "Code": "Folder Path",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Type": {
+            "Human_Readable_Name": "QA type",
+            "Code": "Type",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code": {
+            "Human_Readable_Name": "Prompt Code",
+            "Code": "Prompt Code",
+            "Value": "",
+            "Default_Value": "C_042",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "User_Id": {
+            "Human_Readable_Name": "User Id",
+            "Code": "User_Id",
+            "Value": "",
+            "Default_Value": "1",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Html_Query": {
+            "Human_Readable_Name": "Html query",
+            "Code": "Html_Query",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Action_Code": {
+            "Human_Readable_Name": "Action Code",
+            "Code": "Action_Code",
+            "Value": "",
+            "Default_Value": "C_042",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Input_Data": {
+            "Human_Readable_Name": "Input Data",
+            "Code": "Input_Data",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Data": {
+            "Human_Readable_Name": "Output Data",
+            "Code": "Output_Data",
+            "Value": "",
+            "Default_Value": "json",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "DocumentUUID": {
+            "Human_Readable_Name": "DocumentUUID",
+            "Code": "DocumentUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "FolderUUID": {
+            "Human_Readable_Name": "FolderUUID",
+            "Code": "FolderUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Content_Id": {
+            "Human_Readable_Name": "Content Id",
+            "Code": "Content_Id",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code_For_Non_Rag": {
+            "Human_Readable_Name": "Prompt Code for Non Rag",
+            "Code": "Prompt_Code_For_Non_Rag",
+            "Value": "",
+            "Default_Value": "P_003",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "LLM_Output_Token": {
+            "Human_Readable_Name": "LLM Output Token",
+            "Code": "LLM_Output_Token",
+            "Value": "",
+            "Default_Value": "2000",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Progress": {
+            "Human_Readable_Name": "Progress",
+            "Code": "Progress",
+            "Value": false,
+            "Default_Value": false,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Name": {
+            "Human_Readable_Name": "File name",
+            "Code": "File_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Description": {
+            "Human_Readable_Name": "File description",
+            "Code": "File_Description",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Variable_Name": {
+            "Human_Readable_Name": "Output variable name",
+            "Code": "Output_Variable_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Generate_Output": {
+            "Human_Readable_Name": "Generate output",
+            "Code": "Generate_Output",
+            "Value": "",
+            "Default_Value": "json",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Callback_URL": {
+            "Human_Readable_Name": "Callback URL",
+            "Code": "Callback_URL",
+            "Value": "",
+            "Default_Value": "http://10.10.1.60:50201/test_api/testapi",
+            "Allowed_Values": []
+          }
+        }
+      }
+    }
+  },
+  {
+    "Upload_Financial_Document": {
+      "Human_Readable_Name": "Upload Financial Document",
+      "Task_Chaining": [
+        {
+          "Order": 1,
+          "Use_Case_Code": "FileManager"
+        }
+      ],
+      "Output": {
+        "Lambda": [
+          {
+            "module_name": "upload_file_for_rag_output_lambda",
+            "class_name": "UploadFileForRagOutputLambda",
+            "order": 1
+          }
+        ],
+        "Publish_Output": true,
+        "Publish_Output_Configuration": {
+          "Method": "Callback_URL",
+          "Url": "Callback_URL"
+        }
+      },
+      "Use_Case_Profile": {
+        "Function_Identifier": "Upload_Financial_Document",
+        "Runtime_Variables": {
+          "Pages_To_Process_For_Segmenter": {
+            "Human_Readable_Name": "Pages To Process",
+            "Code": "Pages_To_Process_For_Segmenter",
+            "Value": "",
+            "Default_Value": "all",
+            "Allowed_Values": []
+          },
+          "Chunk_Size_In_Tokens": {
+            "Human_Readable_Name": "Chunk Size In Tokens",
+            "Code": "Chunk_Size_In_Tokens",
+            "Value": "",
+            "Default_Value": "4000",
+            "Allowed_Values": []
+          },
+          "Data_Object_UUID": {
+            "Human_Readable_Name": "Data Object UUID",
+            "Code": "Data_Object_UUID",
+            "Value": "",
+            "Default_Value": "dummy_uuid",
+            "Allowed_Values": []
+          },
+          "User_Id": {
+            "Human_Readable_Name": "User Id",
+            "Code": "User_Id",
+            "Value": "",
+            "Default_Value": "1",
+            "Allowed_Values": []
+          },
+          "Pagewise_Segmentation": {
+            "Human_Readable_Name": "Pagewise Segmentation",
+            "Code": "Pagewise_Segmentation",
+            "Value": "",
+            "Default_Value": "True",
+            "Allowed_Values": ["True", "False"]
+          },
+          "Process_Document_As_Digital_For_Segmenter": {
+            "Human_Readable_Name": "Process Document as Digital for Segmenter",
+            "Code": "Process_Document_As_Digital_For_Segmenter",
+            "Value": "",
+            "Default_Value": "No",
+            "Allowed_Values": ["Yes", "No"]
+          },
+          "Industry": {
+            "Human_Readable_Name": "Industry",
+            "Code": "Industry",
+            "Value": "Textile",
+            "Default_Value": "Textile",
+            "Allowed_Values": []
+          },
+          "Plant_Type": {
+            "Human_Readable_Name": "Plant Type",
+            "Code": "Plant_Type",
+            "Value": "V",
+            "Default_Value": "V",
+            "Allowed_Values": []
+          },
+          "Document_Type": {
+            "Human_Readable_Name": "DOcument Type",
+            "Code": "Document_Type",
+            "Value": "",
+            "Default_Value": "Other",
+            "Allowed_Values": []
+          },
+          "Document_Title": {
+            "Human_Readable_Name": "Document Title",
+            "Code": "Document_Title",
+            "Value": "",
+            "Default_Value": "",
+            "Allowed_Values": []
+          },
+          "Callback_URL": {
+            "Human_Readable_Name": "Callback URL",
+            "Code": "Callback_URL",
+            "Value": "",
+            "Default_Value": "http://10.10.1.60:50201/test_api/testapi",
+            "Allowed_Values": []
+          }
+        }
+      }
+    }
+  },
+  {
+    "SOP_Hygiene_Check": {
+      "Human_Readable_Name": "SOP Hygiene Check",
+      "Button_Group": "",
+      "Is_Default_Function_For_Group": false,
+      "Task_Chaining": [
+        {
+          "Order": 1,
+          "Use_Case_Code": "FileManager",
+          "TaskType": "MI",
+          "Action": {
+            "ComponentPreInvoke": {
+              "module_name": "file_manager_preinvokation_lambda",
+              "class_name": "FileManagerPreinvokationLambda"
+            }
+          }
+        },
+        {
+          "Order": 2,
+          "Use_Case_Code": "SEG",
+          "TaskType": "MI"
+        },
+        {
+          "Order": 2,
+          "Use_Case_Code": "IDX",
+          "TaskType": "MI"
+        },
+        {
+          "Order": 3,
+          "Use_Case_Code": "CAB",
+          "TaskType": "MI",
+          "Action": {
+            "ComponentPreInvoke": {
+              "module_name": "hc_cab_preinvokation_lambda",
+              "class_name": "HCCabPreInvokationLambda"
+            }
+          }
+        },
+        {
+          "Order": 4,
+          "Use_Case_Code": "IssueTracker",
+          "TaskType": "UI",
+          "TaskWork": "issuetracker",
+          "Process": false,
+          "Action": {
+            "ComponentPreInvoke": {
+              "module_name": "hygiene_check_correction_pre_invoke_action_lambda",
+              "class_name": "HygieneCheckCorrectionPreInvokeActionLambda"
+            },
+            "ComponentPostInvoke": {
+              "module_name": "hygiene_check_correction_lambda",
+              "class_name": "HygieneCheckCorrectionLambda"
+            }
+          }
+        }
+      ],
+      "Output": {
+        "Lambda": [
+          {
+            "module_name": "output_sop_hygiene_check_lambda",
+            "class_name": "OutputSOPHygieneCheckLambda",
+            "order": 1
+          }
+        ]
+      },
+      "Use_Case_Profile": {
+        "Function_Identifier": "SOP_Hygiene_Check",
+        "Runtime_Variables": {
+          "Agent_Name": {
+            "Human_Readable_Name": "Agent Name",
+            "Code": "Agent Name",
+            "Value": "",
+            "Default_Value": "3",
+            "Hidden": false,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Folder_Path": {
+            "Human_Readable_Name": "Folder Path",
+            "Code": "Folder Path",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Type": {
+            "Human_Readable_Name": "QA type",
+            "Code": "Type",
+            "Value": "",
+            "Default_Value": "action",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code": {
+            "Human_Readable_Name": "Prompt Code",
+            "Code": "Prompt Code",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "User_Id": {
+            "Human_Readable_Name": "User Id",
+            "Code": "User_Id",
+            "Value": "",
+            "Default_Value": "1",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Html_Query": {
+            "Human_Readable_Name": "Html query",
+            "Code": "Html_Query",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Action_Code": {
+            "Human_Readable_Name": "Action Code",
+            "Code": "Action_Code",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Input_Data": {
+            "Human_Readable_Name": "Input Data",
+            "Code": "Input_Data",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Data": {
+            "Human_Readable_Name": "Output Data",
+            "Code": "Output_Data",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "DocumentUUID": {
+            "Human_Readable_Name": "DocumentUUID",
+            "Code": "DocumentUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "FolderUUID": {
+            "Human_Readable_Name": "FolderUUID",
+            "Code": "FolderUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Content_Id": {
+            "Human_Readable_Name": "Content Id",
+            "Code": "Content_Id",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Hygiene_Check_Correction_Content_Id": {
+            "Human_Readable_Name": "Hygiene Check Correction Content Id",
+            "Code": "Hygiene_Check_Correction_Content_Id",
+            "Value": null,
+            "Default_Value": null,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code_For_Non_Rag": {
+            "Human_Readable_Name": "Prompt Code for Non Rag",
+            "Code": "Prompt_Code_For_Non_Rag",
+            "Value": "",
+            "Default_Value": "P_003",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "LLM_Output_Token": {
+            "Human_Readable_Name": "LLM Output Token",
+            "Code": "LLM_Output_Token",
+            "Value": "",
+            "Default_Value": "2000",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Progress": {
+            "Human_Readable_Name": "Progress",
+            "Code": "Progress",
+            "Value": false,
+            "Default_Value": false,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Name": {
+            "Human_Readable_Name": "File name",
+            "Code": "File_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Description": {
+            "Human_Readable_Name": "File description",
+            "Code": "File_Description",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Variable_Name": {
+            "Human_Readable_Name": "Output variable name",
+            "Code": "Output_Variable_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Task_Start_Timestamp": {
+            "Human_Readable_Name": "Task Start Timestamp",
+            "Code": "Task_Start_Timestamp",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Pages_To_Process_For_Segmenter": {
+            "Human_Readable_Name": "Pages To Process",
+            "Code": "Pages_To_Process_For_Segmenter",
+            "Value": "",
+            "Default_Value": "all",
+            "Allowed_Values": []
+          },
+          "Chunk_Size_In_Tokens": {
+            "Human_Readable_Name": "Chunk Size In Tokens",
+            "Code": "Chunk_Size_In_Tokens",
+            "Value": "",
+            "Default_Value": "4000",
+            "Allowed_Values": []
+          },
+          "Data_Object_UUID": {
+            "Human_Readable_Name": "Data Object UUID",
+            "Code": "Data_Object_UUID",
+            "Value": "",
+            "Default_Value": "",
+            "Allowed_Values": []
+          },
+          "Pagewise_Segmentation": {
+            "Human_Readable_Name": "Pagewise Segmentation",
+            "Code": "Pagewise_Segmentation",
+            "Value": "",
+            "Default_Value": "True",
+            "Allowed_Values": ["True", "False"]
+          },
+          "Process_Document_As_Digital_For_Segmenter": {
+            "Human_Readable_Name": "Process Document as Digital for Segmenter",
+            "Code": "Process_Document_As_Digital_For_Segmenter",
+            "Value": "",
+            "Default_Value": "No",
+            "Allowed_Values": ["Yes", "No"]
+          },
+          "Industry": {
+            "Human_Readable_Name": "Industry",
+            "Code": "Industry",
+            "Value": "Textile",
+            "Default_Value": "Textile",
+            "Allowed_Values": []
+          },
+          "Plant_Type": {
+            "Human_Readable_Name": "Plant Type",
+            "Code": "Plant_Type",
+            "Value": "V",
+            "Default_Value": "V",
+            "Allowed_Values": []
+          },
+          "Document_Type": {
+            "Human_Readable_Name": "DOcument Type",
+            "Code": "Document_Type",
+            "Value": "",
+            "Default_Value": "SOP",
+            "Allowed_Values": []
+          },
+          "Document_Title": {
+            "Human_Readable_Name": "Document Title",
+            "Code": "Document_Title",
+            "Value": "",
+            "Default_Value": "",
+            "Allowed_Values": []
+          }
+        }
+      }
+    }
+  },
+  {
+    "Training_Assessment_Sheet": {
+      "Human_Readable_Name": "Training Assessment Sheet",
+      "Button_Group": "",
+      "Is_Default_Function_For_Group": false,
+      "Task_Chaining": [
+        {
+          "Order": 1,
+          "Use_Case_Code": "FileManager",
+          "TaskType": "MI",
+          "Action": {
+            "ComponentPreInvoke": {
+              "module_name": "file_manager_pre_invoke_for_tas",
+              "class_name": "FileManagerPreinvokForTAS"
+            }
+          }
+        },
+        {
+          "Order": 2,
+          "Use_Case_Code": "SEG",
+          "TaskType": "MI"
+        },
+        {
+          "Order": 2,
+          "Use_Case_Code": "IDX",
+          "TaskType": "MI"
+        },
+        {
+          "Order": 3,
+          "Use_Case_Code": "CAB",
+          "TaskType": "MI",
+          "Action": {
+            "ComponentPreInvoke": {
+              "module_name": "tas_cab_preinvokation_lambda",
+              "class_name": "TASCabPreInvokationLambda"
+            }
+          }
+        }
+      ],
+      "Output": {
+        "Lambda": [
+          {
+            "module_name": "output_training_assessment_sheet_lambda",
+            "class_name": "OutputTrainingAssessmentSheetLambda",
+            "order": 1
+          }
+        ]
+      },
+      "Use_Case_Profile": {
+        "Function_Identifier": "Training_Assessment_Sheet",
+        "Runtime_Variables": {
+          "Training_Role": {
+            "Human_Readable_Name": "Training Role",
+            "Code": "Training Role",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": false,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Number_Of_Questions": {
+            "Human_Readable_Name": "Number Of Questions",
+            "Code": "Number Of Questions",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": false,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Agent_Name": {
+            "Human_Readable_Name": "Agent Name",
+            "Code": "Agent Name",
+            "Value": "",
+            "Default_Value": "3",
+            "Hidden": false,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Folder_Path": {
+            "Human_Readable_Name": "Folder Path",
+            "Code": "Folder Path",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Type": {
+            "Human_Readable_Name": "QA type",
+            "Code": "Type",
+            "Value": "",
+            "Default_Value": "action",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code": {
+            "Human_Readable_Name": "Prompt Code",
+            "Code": "Prompt Code",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "User_Id": {
+            "Human_Readable_Name": "User Id",
+            "Code": "User_Id",
+            "Value": "",
+            "Default_Value": "1",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Html_Query": {
+            "Human_Readable_Name": "Html query",
+            "Code": "Html_Query",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Action_Code": {
+            "Human_Readable_Name": "Action Code",
+            "Code": "Action_Code",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Input_Data": {
+            "Human_Readable_Name": "Input Data",
+            "Code": "Input_Data",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Data": {
+            "Human_Readable_Name": "Output Data",
+            "Code": "Output_Data",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "DocumentUUID": {
+            "Human_Readable_Name": "DocumentUUID",
+            "Code": "DocumentUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "FolderUUID": {
+            "Human_Readable_Name": "FolderUUID",
+            "Code": "FolderUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Content_Id": {
+            "Human_Readable_Name": "Content Id",
+            "Code": "Content_Id",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Hygiene_Check_Correction_Content_Id": {
+            "Human_Readable_Name": "Hygiene Check Correction Content Id",
+            "Code": "Hygiene_Check_Correction_Content_Id",
+            "Value": null,
+            "Default_Value": null,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code_For_Non_Rag": {
+            "Human_Readable_Name": "Prompt Code for Non Rag",
+            "Code": "Prompt_Code_For_Non_Rag",
+            "Value": "",
+            "Default_Value": "P_003",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "LLM_Output_Token": {
+            "Human_Readable_Name": "LLM Output Token",
+            "Code": "LLM_Output_Token",
+            "Value": "",
+            "Default_Value": "2000",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Progress": {
+            "Human_Readable_Name": "Progress",
+            "Code": "Progress",
+            "Value": false,
+            "Default_Value": false,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Name": {
+            "Human_Readable_Name": "File name",
+            "Code": "File_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Description": {
+            "Human_Readable_Name": "File description",
+            "Code": "File_Description",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Variable_Name": {
+            "Human_Readable_Name": "Output variable name",
+            "Code": "Output_Variable_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Task_Start_Timestamp": {
+            "Human_Readable_Name": "Task Start Timestamp",
+            "Code": "Task_Start_Timestamp",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Pages_To_Process_For_Segmenter": {
+            "Human_Readable_Name": "Pages To Process",
+            "Code": "Pages_To_Process_For_Segmenter",
+            "Value": "",
+            "Default_Value": "all",
+            "Allowed_Values": []
+          },
+          "Chunk_Size_In_Tokens": {
+            "Human_Readable_Name": "Chunk Size In Tokens",
+            "Code": "Chunk_Size_In_Tokens",
+            "Value": "",
+            "Default_Value": "4000",
+            "Allowed_Values": []
+          },
+          "Data_Object_UUID": {
+            "Human_Readable_Name": "Data Object UUID",
+            "Code": "Data_Object_UUID",
+            "Value": "",
+            "Default_Value": "",
+            "Allowed_Values": []
+          },
+          "Pagewise_Segmentation": {
+            "Human_Readable_Name": "Pagewise Segmentation",
+            "Code": "Pagewise_Segmentation",
+            "Value": "",
+            "Default_Value": "True",
+            "Allowed_Values": ["True", "False"]
+          },
+          "Process_Document_As_Digital_For_Segmenter": {
+            "Human_Readable_Name": "Process Document as Digital for Segmenter",
+            "Code": "Process_Document_As_Digital_For_Segmenter",
+            "Value": "",
+            "Default_Value": "No",
+            "Allowed_Values": ["Yes", "No"]
+          },
+          "Industry": {
+            "Human_Readable_Name": "Industry",
+            "Code": "Industry",
+            "Value": "Textile",
+            "Default_Value": "Textile",
+            "Allowed_Values": []
+          },
+          "Plant_Type": {
+            "Human_Readable_Name": "Plant Type",
+            "Code": "Plant_Type",
+            "Value": "V",
+            "Default_Value": "V",
+            "Allowed_Values": []
+          },
+          "Document_Type": {
+            "Human_Readable_Name": "DOcument Type",
+            "Code": "Document_Type",
+            "Value": "",
+            "Default_Value": "SOP",
+            "Allowed_Values": []
+          },
+          "Document_Title": {
+            "Human_Readable_Name": "Document Title",
+            "Code": "Document_Title",
+            "Value": "",
+            "Default_Value": "",
+            "Allowed_Values": []
+          }
+        }
+      }
+    }
+  },
+  {
+    "SOP_Guideline_Check": {
+      "Human_Readable_Name": "SOP Guideline Check",
+      "Button_Group": "",
+      "Is_Default_Function_For_Group": false,
+      "Task_Chaining": [
+        {
+          "Order": 1,
+          "Use_Case_Code": "FileManager",
+          "TaskType": "MI",
+          "Action": {
+            "ComponentPreInvoke": {
+              "module_name": "file_manager_preinvokation_lambda_for_SGC",
+              "class_name": "FileManagerPreinvokForSGC"
+            }
+          }
+        },
+        {
+          "Order": 2,
+          "Use_Case_Code": "SEG",
+          "TaskType": "MI"
+        },
+        {
+          "Order": 2,
+          "Use_Case_Code": "IDX",
+          "TaskType": "MI"
+        },
+        {
+          "Order": 3,
+          "Use_Case_Code": "FileManager",
+          "TaskType": "MI",
+          "Action": {
+            "ComponentPreInvoke": {
+              "module_name": "file_manager_preinvokation_lambda_for_SGC",
+              "class_name": "FileManagerPreinvokForSGC"
+            }
+          }
+        },
+        {
+          "Order": 4,
+          "Use_Case_Code": "SEG",
+          "TaskType": "MI"
+        },
+        {
+          "Order": 4,
+          "Use_Case_Code": "IDX",
+          "TaskType": "MI"
+        },
+        {
+          "Order": 5,
+          "Use_Case_Code": "CAB",
+          "TaskType": "MI",
+          "Action": {
+            "ComponentPreInvoke": {
+              "module_name": "sgc_semantic_section_cab_preinvokation_lambda",
+              "class_name": "SGCSemanticSectionCabPreInvokationLambda"
+            }
+          }
+        },
+        {
+          "Order": 6,
+          "Use_Case_Code": "CAB",
+          "TaskType": "MI",
+          "Action": {
+            "ComponentPreInvoke": {
+              "module_name": "sgc_semantic_section_cab_preinvokation_lambda",
+              "class_name": "SGCSemanticSectionCabPreInvokationLambda"
+            }
+          }
+        },
+        {
+          "Order": 7,
+          "Use_Case_Code": "CAB",
+          "TaskType": "MI",
+          "Action": {
+            "ComponentPreInvoke": {
+              "module_name": "SGC_cab_preinvokation_lambda",
+              "class_name": "SGCCabPreinvokationLambda"
+            }
+          }
+        }
+      ],
+      "Output": {
+        "Lambda": [
+          {
+            "module_name": "output_sop_guideline_check_lambda",
+            "class_name": "OutputSOPGuidelineLambda",
+            "order": 1
+          }
+        ]
+      },
+      "Use_Case_Profile": {
+        "Function_Identifier": "SOP_Guideline_Check",
+        "Runtime_Variables": {
+          "Documents": {
+            "Human_Readable_Name": "Documents",
+            "Code": "Documents",
+            "Value": "",
+            "Default_Value": [],
+            "Hidden": false,
+            "Required": true,
+            "Type": "list",
+            "Allowed_Values": []
+          },
+          "Agent_Name": {
+            "Human_Readable_Name": "Agent Name",
+            "Code": "Agent Name",
+            "Value": "",
+            "Default_Value": "3",
+            "Hidden": false,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Folder_Path": {
+            "Human_Readable_Name": "Folder Path",
+            "Code": "Folder Path",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Type": {
+            "Human_Readable_Name": "QA type",
+            "Code": "Type",
+            "Value": "",
+            "Default_Value": "action",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code": {
+            "Human_Readable_Name": "Prompt Code",
+            "Code": "Prompt Code",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "User_Id": {
+            "Human_Readable_Name": "User Id",
+            "Code": "User_Id",
+            "Value": "",
+            "Default_Value": "1",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Html_Query": {
+            "Human_Readable_Name": "Html query",
+            "Code": "Html_Query",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Action_Code": {
+            "Human_Readable_Name": "Action Code",
+            "Code": "Action_Code",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Input_Data": {
+            "Human_Readable_Name": "Input Data",
+            "Code": "Input_Data",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Data": {
+            "Human_Readable_Name": "Output Data",
+            "Code": "Output_Data",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "DocumentUUID": {
+            "Human_Readable_Name": "DocumentUUID",
+            "Code": "DocumentUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "FolderUUID": {
+            "Human_Readable_Name": "FolderUUID",
+            "Code": "FolderUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Content_Id": {
+            "Human_Readable_Name": "Content Id",
+            "Code": "Content_Id",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Hygiene_Check_Correction_Content_Id": {
+            "Human_Readable_Name": "Hygiene Check Correction Content Id",
+            "Code": "Hygiene_Check_Correction_Content_Id",
+            "Value": null,
+            "Default_Value": null,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code_For_Non_Rag": {
+            "Human_Readable_Name": "Prompt Code for Non Rag",
+            "Code": "Prompt_Code_For_Non_Rag",
+            "Value": "",
+            "Default_Value": "P_003",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "LLM_Output_Token": {
+            "Human_Readable_Name": "LLM Output Token",
+            "Code": "LLM_Output_Token",
+            "Value": "",
+            "Default_Value": "2000",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Progress": {
+            "Human_Readable_Name": "Progress",
+            "Code": "Progress",
+            "Value": false,
+            "Default_Value": false,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Name": {
+            "Human_Readable_Name": "File name",
+            "Code": "File_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Description": {
+            "Human_Readable_Name": "File description",
+            "Code": "File_Description",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Variable_Name": {
+            "Human_Readable_Name": "Output variable name",
+            "Code": "Output_Variable_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Task_Start_Timestamp": {
+            "Human_Readable_Name": "Task Start Timestamp",
+            "Code": "Task_Start_Timestamp",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Pages_To_Process_For_Segmenter": {
+            "Human_Readable_Name": "Pages To Process",
+            "Code": "Pages_To_Process_For_Segmenter",
+            "Value": "",
+            "Default_Value": "all",
+            "Allowed_Values": []
+          },
+          "Chunk_Size_In_Tokens": {
+            "Human_Readable_Name": "Chunk Size In Tokens",
+            "Code": "Chunk_Size_In_Tokens",
+            "Value": "",
+            "Default_Value": "4000",
+            "Allowed_Values": []
+          },
+          "Data_Object_UUID": {
+            "Human_Readable_Name": "Data Object UUID",
+            "Code": "Data_Object_UUID",
+            "Value": "",
+            "Default_Value": "",
+            "Allowed_Values": []
+          },
+          "Pagewise_Segmentation": {
+            "Human_Readable_Name": "Pagewise Segmentation",
+            "Code": "Pagewise_Segmentation",
+            "Value": "",
+            "Default_Value": "True",
+            "Allowed_Values": ["True", "False"]
+          },
+          "Process_Document_As_Digital_For_Segmenter": {
+            "Human_Readable_Name": "Process Document as Digital for Segmenter",
+            "Code": "Process_Document_As_Digital_For_Segmenter",
+            "Value": "",
+            "Default_Value": "No",
+            "Allowed_Values": ["Yes", "No"]
+          },
+          "Industry": {
+            "Human_Readable_Name": "Industry",
+            "Code": "Industry",
+            "Value": "Textile",
+            "Default_Value": "Textile",
+            "Allowed_Values": []
+          },
+          "Plant_Type": {
+            "Human_Readable_Name": "Plant Type",
+            "Code": "Plant_Type",
+            "Value": "V",
+            "Default_Value": "V",
+            "Allowed_Values": []
+          },
+          "Document_Type": {
+            "Human_Readable_Name": "DOcument Type",
+            "Code": "Document_Type",
+            "Value": "",
+            "Default_Value": "SOP",
+            "Allowed_Values": []
+          },
+          "Document_Title": {
+            "Human_Readable_Name": "Document Title",
+            "Code": "Document_Title",
+            "Value": "",
+            "Default_Value": "",
+            "Allowed_Values": []
+          },
+          "Is_Doc_One_Uploaded": {
+            "Human_Readable_Name": "Is Doc One Uploaded",
+            "Code": "Is_Doc_One_Uploaded",
+            "Value": "",
+            "Default_Value": false,
+            "Allowed_Values": []
+          },
+          "Is_Doc_One_Semantic_done": {
+            "Human_Readable_Name": "Is Doc One Semantic done",
+            "Code": "Is_Doc_One_Semantic_done",
+            "Value": "",
+            "Default_Value": false,
+            "Allowed_Values": []
+          },
+          "SOP_Doc_Uuid": {
+            "Human_Readable_Name": "SOP Doc Uuid",
+            "Code": "SOP_Doc_Uuid",
+            "Value": "",
+            "Default_Value": false,
+            "Allowed_Values": []
+          },
+          "GC_Doc_Uuid": {
+            "Human_Readable_Name": "GC Doc Uuid",
+            "Code": "GC_Doc_Uuid",
+            "Value": "",
+            "Default_Value": false,
+            "Allowed_Values": []
+          },
+          "SOP_Content_C_Id": {
+            "Human_Readable_Name": "SOP Content C_Id",
+            "Code": "SOP_Content_C_Id",
+            "Value": "",
+            "Default_Value": false,
+            "Allowed_Values": []
+          },
+          "GC_Content_C_Id": {
+            "Human_Readable_Name": "GC Content C_Id",
+            "Code": "GC_Content_C_Id",
+            "Value": "",
+            "Default_Value": false,
+            "Allowed_Values": []
+          },
+          "Is_TaskList_Call": {
+            "Human_Readable_Name": "Is TaskList Call",
+            "Code": "Is_TaskList_Call",
+            "Value": true,
+            "Default_Value": true,
+            "Allowed_Values": []
+          },
+          "Gc_Task_Context_key": {
+            "Human_Readable_Name": "Gc Task Context key",
+            "Code": "Gc_Task_Context_key",
+            "Value": "",
+            "Default_Value": false,
+            "Allowed_Values": []
+          },
+          "SOP_Task_Context_key": {
+            "Human_Readable_Name": "SOP Task Context key",
+            "Code": "SOP_Task_Context_key",
+            "Value": "",
+            "Default_Value": false,
+            "Allowed_Values": []
+          }
+        }
+      }
+    }
+  },
+  {
+    "Responsibility_Extracts": {
+      "Human_Readable_Name": "Responsibility Extracts",
+      "Button_Group": "",
+      "Is_Default_Function_For_Group": false,
+      "Task_Chaining": [
+        {
+          "Order": 1,
+          "Use_Case_Code": "FileManager",
+          "TaskType": "MI",
+          "Action": {
+            "ComponentPreInvoke": {
+              "module_name": "file_manager_SOP_extracts_preinvocation_lambda",
+              "class_name": "FileManagerSOPExtractsPreinvocationLambda"
+            }
+          }
+        },
+        {
+          "Order": 2,
+          "Use_Case_Code": "SEG",
+          "TaskType": "MI"
+        },
+        {
+          "Order": 2,
+          "Use_Case_Code": "IDX",
+          "TaskType": "MI"
+        },
+        {
+          "Order": 3,
+          "Use_Case_Code": "CAB",
+          "TaskType": "MI",
+          "Action": {
+            "ComponentPreInvoke": {
+              "module_name": "responsibility_extracts_cab_preinvocation_lambda",
+              "class_name": "ResponsibilityExtractsCABPreinvocationLambda"
+            }
+          }
+        },
+        {
+          "Order": 4,
+          "Use_Case_Code": "Role_Extract",
+          "TaskType": "UI",
+          "TaskWork": "Role_Extract",
+          "Process": false
+        },
+        {
+          "Order": 5,
+          "Use_Case_Code": "CAB",
+          "TaskType": "MI",
+          "Action": {
+            "ComponentPreInvoke": {
+              "module_name": "sop_extracts_CAB_preinvocation_lambda",
+              "class_name": "SOPExtractsCABPreinvocationLambda"
+            }
+          }
+        }
+      ],
+      "Output": {
+        "Lambda": [
+          {
+            "module_name": "output_sop_extracts_lambda",
+            "class_name": "OutputSOPExtractsLambda",
+            "order": 1
+          }
+        ]
+      },
+      "Use_Case_Profile": {
+        "Function_Identifier": "Responsibility_Extracts",
+        "Runtime_Variables": {
+          "Documents": {
+            "Human_Readable_Name": "Documents",
+            "Code": "Documents",
+            "Value": "",
+            "Default_Value": [],
+            "Hidden": false,
+            "Required": true,
+            "Type": "list",
+            "Allowed_Values": []
+          },
+          "Agent_Name": {
+            "Human_Readable_Name": "Agent Name",
+            "Code": "Agent Name",
+            "Value": "",
+            "Default_Value": "3",
+            "Hidden": false,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Folder_Path": {
+            "Human_Readable_Name": "Folder Path",
+            "Code": "Folder Path",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Type": {
+            "Human_Readable_Name": "QA type",
+            "Code": "Type",
+            "Value": "",
+            "Default_Value": "action",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code": {
+            "Human_Readable_Name": "Prompt Code",
+            "Code": "Prompt Code",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "User_Id": {
+            "Human_Readable_Name": "User Id",
+            "Code": "User_Id",
+            "Value": "",
+            "Default_Value": "1",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Html_Query": {
+            "Human_Readable_Name": "Html query",
+            "Code": "Html_Query",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Action_Code": {
+            "Human_Readable_Name": "Action Code",
+            "Code": "Action_Code",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Input_Data": {
+            "Human_Readable_Name": "Input Data",
+            "Code": "Input_Data",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Data": {
+            "Human_Readable_Name": "Output Data",
+            "Code": "Output_Data",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "DocumentUUID": {
+            "Human_Readable_Name": "DocumentUUID",
+            "Code": "DocumentUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "FolderUUID": {
+            "Human_Readable_Name": "FolderUUID",
+            "Code": "FolderUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Content_Id": {
+            "Human_Readable_Name": "Content Id",
+            "Code": "Content_Id",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Hygiene_Check_Correction_Content_Id": {
+            "Human_Readable_Name": "Hygiene Check Correction Content Id",
+            "Code": "Hygiene_Check_Correction_Content_Id",
+            "Value": null,
+            "Default_Value": null,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code_For_Non_Rag": {
+            "Human_Readable_Name": "Prompt Code for Non Rag",
+            "Code": "Prompt_Code_For_Non_Rag",
+            "Value": "",
+            "Default_Value": "P_003",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "LLM_Output_Token": {
+            "Human_Readable_Name": "LLM Output Token",
+            "Code": "LLM_Output_Token",
+            "Value": "",
+            "Default_Value": "2000",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Progress": {
+            "Human_Readable_Name": "Progress",
+            "Code": "Progress",
+            "Value": false,
+            "Default_Value": false,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Name": {
+            "Human_Readable_Name": "File name",
+            "Code": "File_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Description": {
+            "Human_Readable_Name": "File description",
+            "Code": "File_Description",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Variable_Name": {
+            "Human_Readable_Name": "Output variable name",
+            "Code": "Output_Variable_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Task_Start_Timestamp": {
+            "Human_Readable_Name": "Task Start Timestamp",
+            "Code": "Task_Start_Timestamp",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Pages_To_Process_For_Segmenter": {
+            "Human_Readable_Name": "Pages To Process",
+            "Code": "Pages_To_Process_For_Segmenter",
+            "Value": "",
+            "Default_Value": "all",
+            "Allowed_Values": []
+          },
+          "Chunk_Size_In_Tokens": {
+            "Human_Readable_Name": "Chunk Size In Tokens",
+            "Code": "Chunk_Size_In_Tokens",
+            "Value": "",
+            "Default_Value": "4000",
+            "Allowed_Values": []
+          },
+          "Data_Object_UUID": {
+            "Human_Readable_Name": "Data Object UUID",
+            "Code": "Data_Object_UUID",
+            "Value": "",
+            "Default_Value": "",
+            "Allowed_Values": []
+          },
+          "Pagewise_Segmentation": {
+            "Human_Readable_Name": "Pagewise Segmentation",
+            "Code": "Pagewise_Segmentation",
+            "Value": "",
+            "Default_Value": "True",
+            "Allowed_Values": ["True", "False"]
+          },
+          "Process_Document_As_Digital_For_Segmenter": {
+            "Human_Readable_Name": "Process Document as Digital for Segmenter",
+            "Code": "Process_Document_As_Digital_For_Segmenter",
+            "Value": "",
+            "Default_Value": "No",
+            "Allowed_Values": ["Yes", "No"]
+          },
+          "Industry": {
+            "Human_Readable_Name": "Industry",
+            "Code": "Industry",
+            "Value": "Textile",
+            "Default_Value": "Textile",
+            "Allowed_Values": []
+          },
+          "Plant_Type": {
+            "Human_Readable_Name": "Plant Type",
+            "Code": "Plant_Type",
+            "Value": "V",
+            "Default_Value": "V",
+            "Allowed_Values": []
+          },
+          "Document_Type": {
+            "Human_Readable_Name": "DOcument Type",
+            "Code": "Document_Type",
+            "Value": "",
+            "Default_Value": "SOP",
+            "Allowed_Values": []
+          },
+          "Document_Title": {
+            "Human_Readable_Name": "Document Title",
+            "Code": "Document_Title",
+            "Value": "",
+            "Default_Value": "",
+            "Allowed_Values": []
+          },
+          "Is_Doc_One_Uploaded": {
+            "Human_Readable_Name": "Is Doc One Uploaded",
+            "Code": "Is_Doc_One_Uploaded",
+            "Value": "",
+            "Default_Value": false,
+            "Allowed_Values": []
+          },
+          "Is_Doc_One_Semantic_done": {
+            "Human_Readable_Name": "Is Doc One Semantic done",
+            "Code": "Is_Doc_One_Semantic_done",
+            "Value": "",
+            "Default_Value": false,
+            "Allowed_Values": []
+          },
+          "Auth_Server_Token": {
+            "Human_Readable_Name": "Auth Server Token",
+            "Code": "Auth_Server_Token",
+            "Value": "",
+            "Default_Value": "",
+            "Allowed_Values": []
+          },
+          "Input_Base64": {
+            "Human_Readable_Name": "Input Base64",
+            "Code": "Input_Base64",
+            "Value": "",
+            "Default_Value": "",
+            "Allowed_Values": []
+          }
+        }
+      }
+    }
+  },
+  {
+    "Analyse_Contract": {
+      "Human_Readable_Name": "Analyse Contract",
+      "Button_Group": "",
+      "Is_Default_Function_For_Group": false,
+      "Task_Chaining": [
+        {
+          "Order": 1,
+          "Use_Case_Code": "ConversationHistory"
+        },
+        {
+          "Order": 2,
+          "Use_Case_Code": "FileManager",
+          "TaskType": "MI",
+          "Action": {
+            "ComponentPreInvoke": {
+              "module_name": "file_manager_preinvokation_lambda_for_analyse_contract",
+              "class_name": "FileManagerPreinvokationLambdaForAnalyseContract"
+            }
+          }
+        },
+        {
+          "Order": 3,
+          "Use_Case_Code": "SEG",
+          "TaskType": "MI"
+        },
+        {
+          "Order": 3,
+          "Use_Case_Code": "IDX",
+          "TaskType": "MI"
+        },
+        {
+          "Order": 4,
+          "Use_Case_Code": "CAB",
+          "TaskType": "MI",
+          "Action": {
+            "ComponentPreInvoke": {
+              "module_name": "analyse_contract_cab_preinvokation_lambda",
+              "class_name": "AnalyseContractCabPreInvokationLambda"
+            }
+          }
+        },
+        {
+          "Order": 5,
+          "Use_Case_Code": "ConversationHistory"
+        }
+      ],
+      "Output": {
+        "Lambda": [
+          {
+            "module_name": "output_analyse_contract_lambda",
+            "class_name": "OutputAnalyseContractLambda",
+            "order": 1
+          }
+        ]
+      },
+      "Use_Case_Profile": {
+        "Function_Identifier": "Analyse_Contract",
+        "Runtime_Variables": {
+          "Agent_Name": {
+            "Human_Readable_Name": "Agent Name",
+            "Code": "Agent Name",
+            "Value": "",
+            "Default_Value": "3",
+            "Hidden": false,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Folder_Path": {
+            "Human_Readable_Name": "Folder Path",
+            "Code": "Folder Path",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Type": {
+            "Human_Readable_Name": "QA type",
+            "Code": "Type",
+            "Value": "",
+            "Default_Value": "action",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code": {
+            "Human_Readable_Name": "Prompt Code",
+            "Code": "Prompt Code",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "User_Id": {
+            "Human_Readable_Name": "User Id",
+            "Code": "User_Id",
+            "Value": "",
+            "Default_Value": "1",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Html_Query": {
+            "Human_Readable_Name": "Html query",
+            "Code": "Html_Query",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Action_Code": {
+            "Human_Readable_Name": "Action Code",
+            "Code": "Action_Code",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Input_Data": {
+            "Human_Readable_Name": "Input Data",
+            "Code": "Input_Data",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Data": {
+            "Human_Readable_Name": "Output Data",
+            "Code": "Output_Data",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "DocumentUUID": {
+            "Human_Readable_Name": "DocumentUUID",
+            "Code": "DocumentUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "FolderUUID": {
+            "Human_Readable_Name": "FolderUUID",
+            "Code": "FolderUUID",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Content_Id": {
+            "Human_Readable_Name": "Content Id",
+            "Code": "Content_Id",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Hygiene_Check_Correction_Content_Id": {
+            "Human_Readable_Name": "Hygiene Check Correction Content Id",
+            "Code": "Hygiene_Check_Correction_Content_Id",
+            "Value": null,
+            "Default_Value": null,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Prompt_Code_For_Non_Rag": {
+            "Human_Readable_Name": "Prompt Code for Non Rag",
+            "Code": "Prompt_Code_For_Non_Rag",
+            "Value": "",
+            "Default_Value": "P_003",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "LLM_Output_Token": {
+            "Human_Readable_Name": "LLM Output Token",
+            "Code": "LLM_Output_Token",
+            "Value": "",
+            "Default_Value": "2000",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Progress": {
+            "Human_Readable_Name": "Progress",
+            "Code": "Progress",
+            "Value": false,
+            "Default_Value": false,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Name": {
+            "Human_Readable_Name": "File name",
+            "Code": "File_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "File_Description": {
+            "Human_Readable_Name": "File description",
+            "Code": "File_Description",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Output_Variable_Name": {
+            "Human_Readable_Name": "Output variable name",
+            "Code": "Output_Variable_Name",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Task_Start_Timestamp": {
+            "Human_Readable_Name": "Task Start Timestamp",
+            "Code": "Task_Start_Timestamp",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Pages_To_Process_For_Segmenter": {
+            "Human_Readable_Name": "Pages To Process",
+            "Code": "Pages_To_Process_For_Segmenter",
+            "Value": "",
+            "Default_Value": "all",
+            "Allowed_Values": []
+          },
+          "Chunk_Size_In_Tokens": {
+            "Human_Readable_Name": "Chunk Size In Tokens",
+            "Code": "Chunk_Size_In_Tokens",
+            "Value": "",
+            "Default_Value": "4000",
+            "Allowed_Values": []
+          },
+          "Data_Object_UUID": {
+            "Human_Readable_Name": "Data Object UUID",
+            "Code": "Data_Object_UUID",
+            "Value": "",
+            "Default_Value": "",
+            "Allowed_Values": []
+          },
+          "Pagewise_Segmentation": {
+            "Human_Readable_Name": "Pagewise Segmentation",
+            "Code": "Pagewise_Segmentation",
+            "Value": "",
+            "Default_Value": "True",
+            "Allowed_Values": ["True", "False"]
+          },
+          "Process_Document_As_Digital_For_Segmenter": {
+            "Human_Readable_Name": "Process Document as Digital for Segmenter",
+            "Code": "Process_Document_As_Digital_For_Segmenter",
+            "Value": "",
+            "Default_Value": "No",
+            "Allowed_Values": ["Yes", "No"]
+          },
+          "Industry": {
+            "Human_Readable_Name": "Industry",
+            "Code": "Industry",
+            "Value": "Textile",
+            "Default_Value": "Textile",
+            "Allowed_Values": []
+          },
+          "Plant_Type": {
+            "Human_Readable_Name": "Plant Type",
+            "Code": "Plant_Type",
+            "Value": "V",
+            "Default_Value": "V",
+            "Allowed_Values": []
+          },
+          "Document_Type": {
+            "Human_Readable_Name": "DOcument Type",
+            "Code": "Document_Type",
+            "Value": "",
+            "Default_Value": "Other",
+            "Allowed_Values": []
+          },
+          "Document_Title": {
+            "Human_Readable_Name": "Document Title",
+            "Code": "Document_Title",
+            "Value": "",
+            "Default_Value": "",
+            "Allowed_Values": []
+          },
+          "Conversation_Context_Key": {
+            "Human_Readable_Name": "Conversation Context Key",
+            "Code": "Conversation_Context_Key",
+            "Value": "",
+            "Default_Value": "",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          },
+          "Conversation_Data_Source_Type": {
+            "Human_Readable_Name": "Conversation Data Source Type",
+            "Code": "Conversation_Data_Source_Type",
+            "Value": "",
+            "Default_Value": "Set of Files",
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": [
+              "Defined Folder",
+              "Set of Files",
+              "Knowledge Base"
+            ]
+          },
+          "Reference_of_Sources": {
+            "Human_Readable_Name": "Prompt Code",
+            "Code": "Prompt Code",
+            "Value": "",
+            "Default_Value": false,
+            "Hidden": true,
+            "Required": true,
+            "Type": "text",
+            "Allowed_Values": []
+          }
+        }
+      }
+    }
+  }
+]

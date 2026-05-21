@@ -1,0 +1,25 @@
+{
+  "HR Chatbot": [
+    "Give me all the responsibilities from this document",
+    "What are Reviews and Quality Gates",
+    "Tell me what procedure does a developer has to follow for handover to deployment team",
+    "Give me all the responsibilities from this document",
+    "What are Reviews and Quality Gates",
+    "Tell me what procedure does a developer has to follow for handover to deployment team "
+  ],
+  "Sales Knowledge Assistant": [
+    "What are the key features and business benefits of this product",
+    "Give me the sales process from lead qualification to closure",
+    "Give me the sales handover checklist for delivery team"
+  ],
+    "Sales Chatbot": [
+    "What are the key features and business benefits of this product",
+    "Give me the sales process from lead qualification to closure",
+    "Give me the sales handover checklist for delivery team",
+    "Give me all the responsibilities from this document",
+    "Tell me what procedure does a developer has to follow for handover to deployment team",
+    "Tell me what procedure does a developer has to follow for handover to deployment team "
+
+
+  ]
+}

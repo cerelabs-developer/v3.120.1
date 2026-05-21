@@ -1,0 +1,815 @@
+{
+  "Knowledge Repository": [
+    {
+      "Title": "Input File",
+      "ID": "Input_Type",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "file",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": [
+        ".pdf",
+        ".xlsx",
+        ".csv",
+        ".docx",
+        ".txt",
+        ".pptx",
+        ".html",
+        ".odt",
+        ".xml",
+        ".ppt",
+        ".doc",
+        ".PDF"
+      ]
+    },
+    {
+      "Title": "Folder Path",
+      "ID": "Folder_Path_For_Upload",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "text",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": false,
+      "Is_Disabled": true
+    },
+    {
+      "Title": "Document Title",
+      "ID": "Document_Title",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "text",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": []
+    },
+    {
+      "Title": "Document Type",
+      "ID": "Document_Type",
+      "Default_Value": "Other",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": [
+        "Legal",
+        "Annual Report",
+        "Contract",
+        "Resume",
+        "Patent",
+        "Other",
+        "Excel"
+      ]
+    },
+    {
+      "Title": "Pages To Process",
+      "ID": "Pages_To_Process_For_Segmenter",
+      "Default_Value": "all",
+      "Is_Mandatory": false,
+      "Field_Type": "text",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": []
+    },
+    {
+      "Title": "Process Document as Digital",
+      "ID": "Process_Document_As_Digital_For_Segmenter",
+      "Default_Value": "No",
+      "Is_Mandatory": true,
+      "Field_Type": "dropdown",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": ["Yes", "No"]
+    }
+  ],
+  "Search Document": [
+    {
+      "Title": "Document Name",
+      "ID": "Document_Title",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "text",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": false,
+      "Field_Display": "Normal",
+      "Object Id": -1,
+      "Subject Id": -1,
+      "Criteria": -1
+    },
+    {
+      "Title": "Document Type",
+      "ID": "Document_Type",
+      "Default_Value": "Other",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": [
+        "Legal",
+        "Annual Report",
+        "Contract",
+        "Resume",
+        "Patent",
+        "Other",
+        "Excel"
+      ],
+      "Hidden": false,
+      "Field_Display": "Normal",
+      "Object Id": 5,
+      "Subject Id": 4,
+      "Criteria": "isEqualTo"
+    },
+    {
+      "Title": "Involved Party",
+      "ID": "Involved_Party",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "text",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": true,
+      "Field_Display": "Conditional",
+      "Condition": {
+        "Field Id": "Document_Type",
+        "Field Value": "Contract"
+      },
+      "Object Id": 7,
+      "Subject Id": 6,
+      "Criteria": "isLike"
+    },
+    {
+      "Title": "Execution Year",
+      "ID": "Execution_Year",
+      "Default_Value": "Other",
+      "Is_Mandatory": false,
+      "Field_Type": "Number",
+      "Order": -1,
+      "Data_Type": "int",
+      "Allowed_Values": [
+        {
+          "Title": "From",
+          "ID": "From_Year",
+          "Order": 1,
+          "Min_Value": 1999,
+          "Max_Value": 2024
+        },
+        {
+          "Title": "To",
+          "ID": "To_Year",
+          "Order": 2,
+          "Min_Value": 1999,
+          "Max_Value": 2024
+        }
+      ],
+      "Hidden": true,
+      "Field_Display": "Conditional",
+      "Condition": {
+        "Field Id": "Document_Type",
+        "Field Value": "Contract"
+      },
+      "Object Id": 8,
+      "Subject Id": 6,
+      "Criteria": "isBetween"
+    }
+  ],
+  "Add Folder": [
+    {
+      "Title": "Folder Name",
+      "ID": "Folder_Name",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "text",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": false,
+      "Is_Disabled": false,
+      "Field_Display": "Normal"
+    },
+    {
+      "Title": "Folder Type",
+      "ID": "Folder_Type",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": [
+        "Legal",
+        "Annual Report",
+        "Contract",
+        "Resume",
+        "Patent",
+        "Other",
+        "Excel",
+        "SoP"
+      ],
+      "Field_Display": "Normal"
+    },
+    {
+      "Title": "Project Type",
+      "ID": "Project_Type",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": ["Legal", "Annual Report", "SoP"],
+      "Hidden": true,
+      "Field_Display": "Conditional",
+      "Condition": {
+        "Field Id": "Folder_Type",
+        "Field Value": "Project"
+      }
+    },
+    {
+      "Title": "Folder Path",
+      "ID": "Folder_Path",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "text",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": false,
+      "Is_Disabled": true,
+      "Field_Display": "Normal"
+    }
+  ],
+  "Upload Folder": [
+    {
+      "Title": "Input Folder",
+      "ID": "Input_Folder",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "folder",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": [
+        "application/pdf",
+        "text/csv",
+        "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+        "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+        "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+        "text/plain",
+        "text/html"
+      ]
+    },
+    {
+      "Title": "Folder Structure",
+      "ID": "Folder_Path_For_Upload_Folder",
+      "Default_Value": "Input",
+      "Is_Mandatory": false,
+      "Field_Type": "text",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": false,
+      "Is_Disabled": true
+    },
+    {
+      "Title": "Document Type",
+      "ID": "Document_Type",
+      "Default_Value": "Other",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": [
+        "Legal",
+        "Annual Report",
+        "Contract",
+        "Resume",
+        "Patent",
+        "Other",
+        "Excel"
+      ]
+    },
+    {
+      "Title": "Pages To Process",
+      "ID": "Pages_To_Process_For_Segmenter",
+      "Default_Value": "all",
+      "Is_Mandatory": false,
+      "Field_Type": "text",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": false
+    }
+  ],
+  "Folder Retype": [
+    {
+      "Title": "Folder Name",
+      "ID": "Folder_Name_For_Folder",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "text",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": false,
+      "Is_Disabled": true,
+      "Field_Display": "Normal"
+    },
+    {
+      "Title": "Folder Type",
+      "ID": "Folder_Type",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": [
+        "Legal",
+        "Annual Report",
+        "Contract",
+        "Resume",
+        "Patent",
+        "Other",
+        "Excel"
+      ],
+      "Field_Display": "Normal"
+    },
+    {
+      "Title": "Project Type",
+      "ID": "Project_Type",
+      "Default_Value": "Other",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": ["Legal", "Annual Report", "SoP"],
+      "Hidden": true,
+      "Field_Display": "Conditional",
+      "Condition": {
+        "Field Id": "Folder_Type",
+        "Field Value": "Project"
+      }
+    },
+    {
+      "Title": "Folder Path",
+      "ID": "Folder_Path_For_Folder_Type",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "text",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": false,
+      "Is_Disabled": true,
+      "Field_Display": "Normal"
+    }
+  ],
+  "Add Text Field": [
+    {
+      "Title": "Title",
+      "ID": "Title",
+      "Default_Value": "",
+      "Is_Mandatory": true,
+      "Field_Type": "text",
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": false,
+      "Field_Display": "Normal",
+      "Object Id": -1,
+      "Subject Id": -1,
+      "Criteria": -1
+    },
+    {
+      "Title": "ID",
+      "ID": "ID",
+      "Default_Value": "",
+      "Is_Mandatory": true,
+      "Field_Type": "text",
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": false,
+      "Field_Display": "Normal",
+      "Object Id": -1,
+      "Subject Id": -1,
+      "Criteria": -1
+    },
+    {
+      "Title": "Mandatory",
+      "ID": "Mandatory",
+      "Default_Value": "yes",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Data_Type": "string",
+      "Allowed_Values": ["yes", "no"],
+      "Hidden": false,
+      "Field_Display": "Normal",
+      "Object Id": -1,
+      "Subject Id": -1,
+      "Criteria": -1
+    },
+    {
+      "Title": "Field Type",
+      "ID": "Field Type",
+      "Default_Value": "text",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Data_Type": "string",
+      "Allowed_Values": ["text"],
+      "Hidden": false,
+      "Field_Display": "Normal",
+      "Object Id": -1,
+      "Subject Id": -1,
+      "Criteria": -1
+    },
+    {
+      "Title": "Parent ID",
+      "ID": "Parent ID",
+      "Default_Value": "",
+      "Is_Mandatory": true,
+      "Field_Type": "dropdown",
+      "Data_Type": "string",
+      "Allowed_Values": ["abc", "pqr"],
+      "Hidden": false,
+      "Field_Display": "Normal",
+      "Object Id": -1,
+      "Subject Id": -1,
+      "Criteria": -1
+    },
+    {
+      "Title": "Hidden",
+      "ID": "Hidden",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Data_Type": "string",
+      "Allowed_Values": ["no", "yes"],
+      "Hidden": false,
+      "Field_Display": "Normal",
+      "Object Id": -1,
+      "Subject Id": -1,
+      "Criteria": -1,
+      "Is_Disabled": true
+    },
+    {
+      "Title": "Data Type",
+      "ID": "Data Type",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Data_Type": "string",
+      "Allowed_Values": ["string"],
+      "Hidden": false,
+      "Field_Display": "Normal",
+      "Object Id": -1,
+      "Subject Id": -1,
+      "Criteria": -1
+    },
+    {
+      "Title": "Default Value",
+      "ID": "Default Value",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "text",
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": false,
+      "Field_Display": "Normal",
+      "Object Id": -1,
+      "Subject Id": -1,
+      "Criteria": -1
+    }
+  ],
+  "Add_Project_Property": [
+    {
+      "Title": "Title",
+      "ID": "Property_Title",
+      "Default_Value": "",
+      "Is_Mandatory": true,
+      "Field_Type": "text",
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": false,
+      "Field_Display": "Normal"
+    },
+    {
+      "Title": "ID",
+      "ID": "Property_ID",
+      "Default_Value": "",
+      "Is_Mandatory": true,
+      "Field_Type": "text",
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": false,
+      "Field_Display": "Normal"
+    },
+    {
+      "Title": "Data Type",
+      "ID": "Property_Data_Type",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Data_Type": "string",
+      "Allowed_Values": ["string"],
+      "Hidden": false,
+      "Field_Display": "Normal"
+    },
+    {
+      "Title": "Field Type",
+      "ID": "Property_Field_Type",
+      "Default_Value": "text",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Data_Type": "string",
+      "Allowed_Values": ["text", "dropdown"],
+      "Hidden": false,
+      "Field_Display": "Normal"
+    },
+    {
+      "Title": "Allowed Values",
+      "ID": "Property_Allowed_Values",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "text",
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Field_Display": "Conditional",
+      "Condition": {
+        "Field Id": "Property_Field_Type",
+        "Field Value": "dropdown"
+      }
+    },
+    {
+      "Title": "Default Value",
+      "ID": "Property_Default_Value",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "text",
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": false,
+      "Field_Display": "Normal"
+    },
+    {
+      "Title": "Mandatory",
+      "ID": "Property_Mandatory",
+      "Default_Value": "yes",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Data_Type": "string",
+      "Allowed_Values": ["yes", "no"],
+      "Hidden": false,
+      "Field_Display": "Normal"
+    },
+    {
+      "Title": "Hidden",
+      "ID": "Property_Hidden",
+      "Default_Value": "no",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Data_Type": "string",
+      "Allowed_Values": ["yes", "no"],
+      "Hidden": false,
+      "Field_Display": "Normal"
+    }
+  ],
+  "Add_Project_Document_Property": [
+    {
+      "Title": "Document Type",
+      "ID": "Document_Type",
+      "Default_Value": "Other",
+      "Is_Mandatory": true,
+      "Field_Type": "dropdown",
+      "Data_Type": "string",
+      "Allowed_Values": [
+        "Legal",
+        "Annual Report",
+        "Contract",
+        "Resume",
+        "Patent",
+        "Other",
+        "Excel"
+      ],
+      "Field_Display": "Normal"
+    },
+    {
+      "Title": "Title",
+      "ID": "Property_Title",
+      "Default_Value": "",
+      "Is_Mandatory": true,
+      "Field_Type": "text",
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": false,
+      "Field_Display": "Normal"
+    },
+    {
+      "Title": "ID",
+      "ID": "Property_ID",
+      "Default_Value": "",
+      "Is_Mandatory": true,
+      "Field_Type": "text",
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": false,
+      "Field_Display": "Normal"
+    },
+    {
+      "Title": "Data Type",
+      "ID": "Property_Data_Type",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Data_Type": "string",
+      "Allowed_Values": ["string"],
+      "Hidden": false,
+      "Field_Display": "Normal"
+    },
+    {
+      "Title": "Field Type",
+      "ID": "Property_Field_Type",
+      "Default_Value": "text",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Data_Type": "string",
+      "Allowed_Values": ["text", "dropdown"],
+      "Hidden": false,
+      "Field_Display": "Normal"
+    },
+    {
+      "Title": "Allowed Values",
+      "ID": "Property_Allowed_Values",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "text",
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Field_Display": "Conditional",
+      "Condition": {
+        "Field Id": "Property_Field_Type",
+        "Field Value": "dropdown"
+      }
+    },
+    {
+      "Title": "Default Value",
+      "ID": "Property_Default_Value",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "text",
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": false,
+      "Field_Display": "Normal"
+    },
+    {
+      "Title": "Mandatory",
+      "ID": "Property_Mandatory",
+      "Default_Value": "yes",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Data_Type": "string",
+      "Allowed_Values": ["yes", "no"],
+      "Hidden": false,
+      "Field_Display": "Normal"
+    },
+    {
+      "Title": "Hidden",
+      "ID": "Property_Hidden",
+      "Default_Value": "no",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Data_Type": "string",
+      "Allowed_Values": ["yes", "no"],
+      "Hidden": false,
+      "Field_Display": "Normal"
+    }
+  ],
+  "Add Properties": [
+    {
+      "Title": "Title",
+      "ID": "Title",
+      "Default_Value": "",
+      "Is_Mandatory": true,
+      "Field_Type": "text",
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": false,
+      "Field_Display": "Normal",
+      "Object Id": -1,
+      "Subject Id": -1,
+      "Criteria": -1
+    },
+    {
+      "Title": "ID",
+      "ID": "ID",
+      "Default_Value": "",
+      "Is_Mandatory": true,
+      "Field_Type": "text",
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": false,
+      "Field_Display": "Normal",
+      "Object Id": -1,
+      "Subject Id": -1,
+      "Criteria": -1
+    },
+    {
+      "Title": "Mandatory",
+      "ID": "Mandatory",
+      "Default_Value": "yes",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Data_Type": "string",
+      "Allowed_Values": ["yes", "no"],
+      "Hidden": false,
+      "Field_Display": "Normal",
+      "Object Id": -1,
+      "Subject Id": -1,
+      "Criteria": -1
+    },
+    {
+      "Title": "Field Type",
+      "ID": "Field Type",
+      "Default_Value": "text",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Data_Type": "string",
+      "Allowed_Values": ["text", "dropdown"],
+      "Hidden": false,
+      "Field_Display": "Normal",
+      "Object Id": -1,
+      "Subject Id": -1,
+      "Criteria": -1
+    },
+    {
+      "Title": "Allowed Values",
+      "ID": "Property_Allowed_Values",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "text",
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Field_Display": "Conditional",
+      "Condition": {
+        "Field Id": "Field Type",
+        "Field Value": "dropdown"
+      }
+    },
+    {
+      "Title": "Hidden",
+      "ID": "Hidden",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Data_Type": "string",
+      "Allowed_Values": ["no", "yes"],
+      "Hidden": false,
+      "Field_Display": "Normal",
+      "Object Id": -1,
+      "Subject Id": -1,
+      "Criteria": -1,
+      "Is_Disabled": true
+    },
+    {
+      "Title": "Data Type",
+      "ID": "Data Type",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "dropdown",
+      "Data_Type": "string",
+      "Allowed_Values": ["string"],
+      "Hidden": false,
+      "Field_Display": "Normal",
+      "Object Id": -1,
+      "Subject Id": -1,
+      "Criteria": -1
+    },
+    {
+      "Title": "Default Value",
+      "ID": "Default Value",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Field_Type": "text",
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": false,
+      "Field_Display": "Normal",
+      "Object Id": -1,
+      "Subject Id": -1,
+      "Criteria": -1
+    }
+  ],
+  "Edit Content Variable": [
+    {
+      "Title": "Variable Name",
+      "ID": "Variable_Name",
+      "Default_Value": "",
+      "Is_Mandatory": true,
+      "Field_Type": "text",
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": false,
+      "Field_Display": "Normal"
+    }
+  ]
+}

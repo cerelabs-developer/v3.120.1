@@ -1,0 +1,12 @@
+.footer {
+  padding: 0 !important;
+  background: transparent !important;
+  color: #e5e5e5;
+  text-align: right;
+  font-size: 0.65rem;
+  letter-spacing: 0.01em;
+  margin: 0px 10px 10px 0px;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+}

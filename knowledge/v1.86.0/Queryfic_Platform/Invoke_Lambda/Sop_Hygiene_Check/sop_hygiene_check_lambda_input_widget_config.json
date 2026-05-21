@@ -1,0 +1,14 @@
+{
+  "Sop_Hygiene_Check": [
+    {
+      "Order": -1,
+      "Data_Type": "string",
+      "Default_Value": "",
+      "Is_Mandatory": true,
+      "Title": "SOP Document",
+      "Field_Type": "searchable_dropdown",
+      "ID": "sop_document",
+      "Allowed_Values": []
+    }
+  ]
+}

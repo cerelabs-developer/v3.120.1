@@ -1,0 +1,10 @@
+[
+    {
+      "role": "system",
+      "content": "You will be provided with a text. Your job is to provide the 2 important topics from the text as a JSON list."
+    },
+    {
+      "role": "user",
+      "content": "Context: {CHUNK}"
+    }
+  ]

@@ -1,0 +1,3260 @@
+{
+  "Generic_Segmentation": {
+    "pdf": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_segmenter_lambda",
+              "class_name": "SEGPdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_segmenter_lambda",
+              "class_name": "SEGPdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "docx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_segmenter_lambda",
+              "class_name": "SEGPdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_segmenter_lambda",
+              "class_name": "SEGPdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "html": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_segmenter_lambda",
+              "class_name": "SEGPdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_segmenter_lambda",
+              "class_name": "SEGPdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "txt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_segmenter_lambda",
+              "class_name": "SEGPdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_segmenter_lambda",
+              "class_name": "SEGPdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "pptx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_segmenter_lambda",
+              "class_name": "SEGPdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_segmenter_lambda",
+              "class_name": "SEGPPTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_crt_and_snt_segmenter_lambda",
+              "class_name": "SEGPptCRTAndSNTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_segmenter_lambda",
+              "class_name": "SEGPdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_segmenter_lambda",
+              "class_name": "SEGPPTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_crt_and_snt_segmenter_lambda",
+              "class_name": "SEGPptCRTAndSNTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "PDF": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_segmenter_lambda",
+              "class_name": "SEGPdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pdf_segmenter_lambda",
+              "class_name": "SEGPdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "xml": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Pagewise_Segmentation": {
+    "pdf": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "docx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "txt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "html": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "pptx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_segmenter_lambda",
+              "class_name": "SEGPPTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_crt_and_snt_segmenter_lambda",
+              "class_name": "SEGPptCRTAndSNTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_segmenter_lambda",
+              "class_name": "SEGPPTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_crt_and_snt_segmenter_lambda",
+              "class_name": "SEGPptCRTAndSNTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "odt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "ppt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_segmenter_lambda",
+              "class_name": "SEGPPTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_crt_and_snt_segmenter_lambda",
+              "class_name": "SEGPptCRTAndSNTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_segmenter_lambda",
+              "class_name": "SEGPPTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_crt_and_snt_segmenter_lambda",
+              "class_name": "SEGPptCRTAndSNTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "doc": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "PDF": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "xml": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Excel_Ingention": {
+    "xlsx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_xlsx_segmenter_lambda",
+              "class_name": "SEGXlsxSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_xlsx_segmenter_lambda",
+              "class_name": "SEGXlsxSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "csv": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_xlsx_segmenter_lambda",
+              "class_name": "SEGXlsxSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_xlsx_segmenter_lambda",
+              "class_name": "SEGXlsxSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Upload_File_For_RAG": {
+    "pdf": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "docx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "txt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "html": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "pptx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_segmenter_lambda",
+              "class_name": "SEGPPTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_crt_and_snt_segmenter_lambda",
+              "class_name": "SEGPptCRTAndSNTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_segmenter_lambda",
+              "class_name": "SEGPPTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_crt_and_snt_segmenter_lambda",
+              "class_name": "SEGPptCRTAndSNTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "odt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 2
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            },
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 2
+            }
+          ]
+        }
+      ]
+    },
+    "ppt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_segmenter_lambda",
+              "class_name": "SEGPPTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_crt_and_snt_segmenter_lambda",
+              "class_name": "SEGPptCRTAndSNTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_segmenter_lambda",
+              "class_name": "SEGPPTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_crt_and_snt_segmenter_lambda",
+              "class_name": "SEGPptCRTAndSNTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "doc": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "PDF": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "xml": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001",
+            "CRTSNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "SOP_Hygiene_Check": {
+    "pdf": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "docx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "txt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "html": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "pptx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_segmenter_lambda",
+              "class_name": "SEGPPTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_segmenter_lambda",
+              "class_name": "SEGPPTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "odt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Training_Assessment_Sheet": {
+    "pdf": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "docx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "txt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "html": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "pptx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_segmenter_lambda",
+              "class_name": "SEGPPTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_segmenter_lambda",
+              "class_name": "SEGPPTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "odt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "SOP_Guideline_Check": {
+    "pdf": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "docx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "txt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "html": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "pptx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_segmenter_lambda",
+              "class_name": "SEGPPTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_segmenter_lambda",
+              "class_name": "SEGPPTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "odt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Responsibility_Extracts": {
+    "pdf": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "docx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "txt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "html": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "pptx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_segmenter_lambda",
+              "class_name": "SEGPPTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_segmenter_lambda",
+              "class_name": "SEGPPTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "odt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "Analyse_Contract": {
+    "pdf": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "docx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "txt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "html": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "pptx": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_segmenter_lambda",
+              "class_name": "SEGPPTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        },
+        {
+          "Document_Type_Code": [
+            "CRT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_ppt_segmenter_lambda",
+              "class_name": "SEGPPTSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    },
+    "odt": {
+      "DEFAULT": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ],
+      "Cere Labs": [
+        {
+          "Document_Type_Code": [
+            "O01",
+            "C01",
+            "L01",
+            "AN01",
+            "R01",
+            "P01",
+            "E01",
+            "S01",
+            "CRT001",
+            "SNT001"
+          ],
+          "Lambdas": [
+            {
+              "module_name": "seg_pagewise_pdf_segmenter_lambda",
+              "class_name": "SEGPagewisePdfSegmenterLambda",
+              "order": 1
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

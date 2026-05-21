@@ -1,0 +1,16 @@
+{
+  "C_008": [
+    {
+      "Title": "Query",
+      "ID": "Html_Query",
+      "Default_Value": "",
+      "Is_Mandatory": true,
+      "Field_Type": "text",
+      "Order": -1,
+      "Data_Type": "string",
+      "Allowed_Values": [],
+      "Hidden": false,
+      "Is_Disabled": false
+    }
+  ]
+}

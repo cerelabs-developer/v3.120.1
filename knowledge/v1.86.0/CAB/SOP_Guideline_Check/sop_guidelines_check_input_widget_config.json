@@ -1,0 +1,24 @@
+{
+  "SOP_Guidelines_Check": [
+    {
+      "Order": -1,
+      "Data_Type": "string",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Title": "SOP semantic sections content variable",
+      "Field_Type": "dropdown",
+      "ID": "sop_semantic_sections_content_variable",
+      "Allowed_Values": []
+    },
+    {
+      "Order": -1,
+      "Data_Type": "string",
+      "Default_Value": "",
+      "Is_Mandatory": false,
+      "Title": "Guideline semantic sections content variable",
+      "Field_Type": "dropdown",
+      "ID": "guideline_semantic_sections_content_variable",
+      "Allowed_Values": []
+    }
+  ]
+}

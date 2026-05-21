@@ -1,0 +1,18 @@
+[
+  {
+    "role": "system",
+    "content": "You will be provided with a topic and content of two different documents. Your job is to give the differences found using the topic as the key comparison and derive the comparison between the two documents if there are any differences found between the two documents. The comparison should be in a JSON format provided in the assistant. Make sure that the provided output is a valid JSON. Try to provide the output under the number of tokens do not give incomplete JSON as output."
+  },
+  {
+    "role": "user",
+    "content": "Topic - Refrigerator Comparison\nThe manual for the 2010 refrigerator model underscores the importance of regular maintenance to ensure optimal energy efficiency. It advises users to clean the coils regularly and perform manual defrosting as needed. Additionally, the troubleshooting section offers basic steps for addressing common issues such as frost buildup and erratic cooling, suggesting adjustments to the thermostat settings. In contrast, the 2020 refrigerator manual introduces advanced features designed to enhance energy efficiency. It highlights the integration of smart technology, including programmable temperature settings and eco-mode, aimed at reducing energy consumption. Furthermore, the troubleshooting guide provides more sophisticated solutions, with diagnostic codes displayed on the digital control panel and the option for remote diagnostics via a smartphone app, allowing users to identify and address issues more efficiently."
+  },
+  {
+    "role": "assistant",
+    "content": "{\"Basis\":\"Refrigerator comparison\",\"Comparison\":[{\"2010\":\"Maintenance for efficiency, manual troubleshooting.\",\"2012\":\"Smart features, remote troubleshooting capabilities.\",\"Basis\":\"Maintenance for efficiency\"},{\"2010\":\"Emphasizes maintenance, basic troubleshooting.\",\"2012\":\"Advanced features, remote diagnostics available.\",\"Basis\":\"Manual troubleshooting\"}]}"
+  },
+  {
+    "role": "user",
+    "content": "{CHUNK}"
+  }
+]

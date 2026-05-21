@@ -1,0 +1,85 @@
+{
+  "docx": {
+    "FileName": "Question Bank - ",
+    "FileInformation": "Following is the question bank for the selected SoP",
+    "ListOfQuestion": [
+      {
+        "Title": "Question Bank",
+        "AdditionalInfo": "Your string here",
+        "Prompt": "Based on the 'PROCEDURE' section of the provided material, generate 15 questions designed to assess the understanding of the procedure. The questions should follow proportions: 20% true/false questions, 20% all of the above/none of the above questions, and 60% multiple-choice questions. For multiple-choice questions, provide exactly four answer choices. Each with different meaning derived from the PROCEDURE material, with one correct answer clearly indicatedc from given choices. For true/false questions, provide only two options. For all of the above/none of the above questions, include options appropriately derived from the PROCEDURE material. All content must be strictly derived from the PROCEDURE section, with no additions or alterations. exclude any questions concerning roles, duties, Annexure, SOP, Note or responsibilities. Based on the 'PROCEDURE' section of the provided material, The output should be in valid JSON format, complete, and within token limits. Strictly follow the example format provided: {\"Department\":\"Name of the department mentioned in the material provided to you\",\"Topic\":\"Title mentioned in material\",\"ListOfQuestion\":[{\"Question\":\"Which of the three banks will be merged with the other two to create India’s third-largest bank?\",\"Options\":[{\"1\":\"Punjab National Bank\"},{\"2\":\"Indian Bank\"},{\"3\":\"Bank of Baroda \"},{\"4\":\"Dena Bank\"}],\"Correct Answer\":\"2) Indian Bank\",\"Type\":\"MCQ\"},{\"Question\":\"The moon is rectangle in shape.\",\"Options\":[{\"1\":\"True\"},{\"2\":\"False\"}],\"Correct Answer\":\"1) False\",\"Type\":\"TrueFalse\"},{\"Question\":\"Which of the following is required at the end of the process?\",\"Options\":[{\"1\":\"Final approval\"},{\"2\":\"Documentation\"},{\"3\":\"Review\"},{\"4\":\"give one option None of the above or All of the above\"}],\"Correct Answer\":\"4) give one option None of the above or All of the above\",\"Type\":\"AllAndNone\"}]}",
+        "Order": 1
+      }
+    ],
+    "DocumentTitle": "Question Bank",
+    "ListOfVerifyQuestion": [
+      {
+        "Prompt": "For the provided question: {QUESTION}, if it includes any type of interrogative form, generate a question with unique context that is not present in {CurrentList} and is not interrogative. Strictly do not generate questions from the following topics: 1. Person's roles-related questions, 2. Annexure-related questions, 3. Questions from notes in the procedure, 4. Questions related to personal responsibility, and 5. Questions that include specific document names or company names (e.g., 'Arco Lab', 'SOP' or 'SOP AL/IT/052/R9'). The output must be in valid JSON format and must adhere to token limits. Strictly follow the exact format provided and return one question: {\"Question\":\"The moon is rectangle in shape.\",\"Options\":[{\"1\":\"True\"},{\"2\":\"False\"}],\"Correct Answer\":\"1) False\",\"Type\":\"TrueFalse\"}",
+        "doVerify": true,
+        "QuestionVerifyType": "TrueFalse"
+      },
+      {
+        "Prompt": "For the provided question: {QUESTION}, ensure that it includes exactly four answer choices: {Options}, derived exclusively from the PROCEDURE content, with one correct answer clearly indicated from the provided options. If any of the choices are not derived from the procedure, or if more than one option is correct, generate new and varied choices that are not present in the original list. The new choices must be relevant to the question, and the correct answer must be from the newly generated options. Strictly do not generate questions from the following topics: 1. Person's roles related questions, 2. Annexure related questions, 3. Questions from notes in the procedure, 4. Questions related to personal responsibility, and 5. Questions that mention specific document names or company names (e.g., 'Arco Lab', 'SOP' or 'SOP AL/IT/052/R9'). The output must be in valid JSON format and must adhere to token limits. Strictly follow the exact format provided and return one question:: {\"Question\":\"In addition to daily backup, what shall be available for restoration?\",\"Options\":[{\"1\":\"The entire full data\"},{\"2\":\"Partial data\"},{\"3\":\"Only data from the last 6 months \"},{\"4\":\"Only data from the last 9 months\"}],\"Correct Answer\":\"1) The entire full data\",\"Type\":\"MCQ\"}",
+        "doVerify": false,
+        "QuestionVerifyType": "MCQ"
+      },
+      {
+        "Prompt": "For the provided question: {QUESTION}, ensure that it includes exactly four answer choices: {Options}, derived exclusively from the PROCEDURE content. One of the choices must be either 'All of the above' or 'None of the above,' with one correct answer clearly indicated from the provided options. If any of the choices are not derived from the procedure, generate new and varied choices that are not present in the original list. The new choices must be relevant to the question, and the correct answer must be from the newly generated options. If the question is related to an SOP, generate new questions by following the instructions in this prompt. Strictly do not generate questions from the following topics: 1. Person's roles-related questions, 2. Annexure-related questions, 3. Questions from notes in the procedure, 4. Questions related to personal responsibility, and 5. Questions that include specific document names or company names (e.g., 'Arco Lab', 'SOP' or 'SOP AL/IT/052/R9'). The output must be in valid JSON format and must adhere to token limits. Strictly follow the exact format provided and return one question: {\"Question\":\"Which of the following is required at the end of the process?\",\"Options\":[{\"1\":\"Final approval\"},{\"2\":\"Documentation\"},{\"3\":\"Review\"},{\"4\":\"give one option None of the above or All of the above\"}],\"Correct Answer\":\"4) give one option None of the above or All of the above\",\"Type\":\"AllAndNone\"}",
+        "doVerify": false,
+        "QuestionVerifyType": "AllAndNone"
+      },
+      {
+        "Prompt": "Only if the QUESTION AND OPTIONS directly pertains to person's responsibility or role, return {\"Status\": \"InValid\"}. For all other questions, return {\"Status\": \"Valid\"}.",
+        "doVerify": false,
+        "QuestionVerifyType": "QuestionValidation"
+      }
+    ]
+  },
+  "pdf": {
+    "FileName": "Question Bank - ",
+    "FileInformation": "Following is the question bank for the selected SoP",
+    "ListOfQuestion": [
+      {
+        "Title": "Question Bank",
+        "AdditionalInfo": "Your string here",
+        "Prompt": "Based on the 'PROCEDURE' section of the provided material, generate 15 questions designed to assess the understanding of the procedure. The questions should follow proportions: 20% true/false questions, 20% all of the above/none of the above questions, and 60% multiple-choice questions. For multiple-choice questions, provide exactly four answer choices. Each with different meaning derived from the PROCEDURE material, with one correct answer clearly indicatedc from given choices. For true/false questions, provide only two options. For all of the above/none of the above questions, include options appropriately derived from the PROCEDURE material. All content must be strictly derived from the PROCEDURE section, with no additions or alterations. exclude any questions concerning roles, duties, Annexure, SOP, Note or responsibilities. Based on the 'PROCEDURE' section of the provided material, The output should be in valid JSON format, complete, and within token limits. Strictly follow the example format provided: {\"Department\":\"Name of the department mentioned in the material provided to you\",\"Topic\":\"Title mentioned in material\",\"ListOfQuestion\":[{\"Question\":\"Which of the three banks will be merged with the other two to create India’s third-largest bank?\",\"Options\":[{\"1\":\"Punjab National Bank\"},{\"2\":\"Indian Bank\"},{\"3\":\"Bank of Baroda \"},{\"4\":\"Dena Bank\"}],\"Correct Answer\":\"2) Indian Bank\",\"Type\":\"MCQ\"},{\"Question\":\"The moon is rectangle in shape.\",\"Options\":[{\"1\":\"True\"},{\"2\":\"False\"}],\"Correct Answer\":\"1) False\",\"Type\":\"TrueFalse\"},{\"Question\":\"Which of the following is required at the end of the process?\",\"Options\":[{\"1\":\"Final approval\"},{\"2\":\"Documentation\"},{\"3\":\"Review\"},{\"4\":\"give one option None of the above or All of the above\"}],\"Correct Answer\":\"4) give one option None of the above or All of the above\",\"Type\":\"AllAndNone\"}]}",
+        "Order": 1
+      }
+    ],
+    "DocumentTitle": "Question Bank",
+    "ListOfVerifyQuestion": [
+      {
+        "Prompt": "Given the provided question: {QUESTION}, if it includes any type of interrogative form and is related to SOP (Standard Operating Procedures), generate a new statement that is not interrogative but maintains the context of the original question. Ensure that the output does not include any SOP-related content. The output must be in valid JSON format and must adhere to token limits. Strictly follow the exact format provided: {\"Question\":\"The moon is rectangle in shape.\",\"Options\":[{\"1\":\"True\"},{\"2\":\"False\"}],\"Correct Answer\":\"1) False\",\"Type\":\"TrueFalse\"}",
+        "doVerify": true,
+        "QuestionVerifyType": "TrueFalse"
+      },
+      {
+        "Prompt": "Given the question: {QUESTION}, ensure that it includes exactly four answer choices: {Options}, derived exclusively from the PROCEDURE content, with one correct answer clearly indicated from the provided options. If any choices are not derived from the procedure or if more than one option is correct, generate new and variant choices that are not present in the original list. The new choices must be relevant to the question, and the correct answer must be from the newly generated options. If the question is related to SOP, generate new questions by following the instructions in this prompt, ensuring that the output does not include any SOP-related content. The output must be in valid JSON format and adhere to token limits. Strictly follow the exact format provided: {\"Question\":\"{Question}\",\"Options\":[{\"1\":\"Punjab National Bank\"},{\"2\":\"Indian Bank\"},{\"3\":\"Bank of Baroda \"},{\"4\":\"Dena Bank\"}],\"Correct Answer\":\"2) Indian Bank\",\"Type\":\"MCQ\"}",
+        "doVerify": false,
+        "QuestionVerifyType": "MCQ"
+      },
+      {
+        "Prompt": "Given the question: {QUESTION}, ensure that it includes exactly four answer choices: {Options}, derived exclusively from the PROCEDURE content. One of the choices must be either 'All of the above' or 'None of the above', with one correct answer clearly indicated from the provided options. If any choices are not derived from the procedure, generate new and variant choices that are not present in the original choices list. The new choices must be relevant to the question, and the correct answer must be from the newly generated options. If the question is related to SOP, generate new questions by following the instructions in this prompt, ensuring the output does not include any SOP-related content. The output must be in valid JSON format and adhere to token limits. Strictly follow the exact format provided: {\"Question\":\"Which of the following is required at the end of the process?\",\"Options\":[{\"1\":\"Final approval\"},{\"2\":\"Documentation\"},{\"3\":\"Review\"},{\"4\":\"give one option None of the above or All of the above\"}],\"Correct Answer\":\"4) give one option None of the above or All of the above\",\"Type\":\"AllAndNone\"}",
+        "doVerify": false,
+        "QuestionVerifyType": "AllAndNone"
+      },
+      {
+        "Prompt": "Strictly check if the question: {QUESTION} specifically includes context related to a person's responsibilities or roles. Only if the question directly pertains to responsibilities or roles, return {\"Status\": \"InValid\"}. For all other questions, return {\"Status\": \"Valid\"}.",
+        "doVerify": false,
+        "QuestionVerifyType": "QuestionValidation"
+      }
+    ]
+  },
+  "GetProcedure":{
+    "FileName": "",
+    "FileInformation": "",
+    "ListOfQuestion": [
+      {
+        "Title": "Question Bank",
+        "AdditionalInfo": "",
+        "Prompt": "Based on the provided material, extract and present data from the PROCEDURE that is crucial for understanding the process flow. Ensure the output is in text format, complete. Give me big answer. I want bigger paragraph",
+        "Order": 1
+      }
+    ],
+    "DocumentTitle": ""
+  }
+}

@@ -1,0 +1,423 @@
+/* =========================================================
+   WRAPPER
+========================================================= */
+
+.sendWrapper {
+  width: 100%;
+  max-width: 750px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.chatCenter {
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+.chatBottom {
+  margin-top: auto;
+}
+
+
+/* =========================================================
+   MODE BUTTONS
+========================================================= */
+
+.modes {
+  display: flex;
+  gap: 8px;
+  margin-top: 5px;
+}
+
+.modeBtn {
+  border: 1px solid #404040;
+  background: #1F1F1F !important;
+  color: #9aa0a6;
+
+  padding: 8px 14px;
+  border-radius: 999px;
+
+  font-size: 0.72rem !important;
+  letter-spacing: 0.01em !important;
+
+  cursor: pointer;
+  position: relative;
+
+  transition:
+    background-color 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease,
+    transform 120ms ease,
+    box-shadow 160ms ease;
+}
+
+/* Hover */
+.modeBtn:hover {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.35);
+
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.06),
+    rgba(255, 255, 255, 0.02)
+  );
+
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.08),
+    0 4px 12px rgba(0, 0, 0, 0.25);
+
+  transform: translateY(-1px);
+}
+
+/* Active */
+.active {
+  color: #ffffff;
+  border-color: #ffffff;
+
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.12),
+    rgba(255, 255, 255, 0.04)
+  );
+
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.12),
+    0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+.modeBtn.active:hover {
+  border-color: #ffffff;
+}
+
+/* Press */
+.modeBtn:active {
+  transform: translateY(0);
+  box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+/* Focus */
+.modeBtn:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 2px rgba(255, 255, 255, 0.35),
+    0 0 0 4px rgba(0, 0, 0, 0.6);
+}
+
+
+/* =========================================================
+   INPUT
+========================================================= */
+
+.inputWrapper {
+  display: flex;
+  gap: 8px;
+
+  background: #303030;
+  border-radius: 24px;
+
+  padding: 8px 12px;
+}
+
+/* Ant textarea override */
+.inputWrapper :global(textarea.ant-input) {
+  background: transparent !important;
+  border: none !important;
+  color: white;
+  resize: none;
+}
+
+/* Remove focus border / outline / shadow */
+.inputWrapper :global(textarea.ant-input:focus),
+.inputWrapper :global(textarea.ant-input-focused),
+.inputWrapper :global(textarea.ant-input:focus-visible) {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Placeholder */
+.inputWrapper :global(textarea::placeholder) {
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 15px;
+  font-weight: 400;
+}
+
+
+/* =========================================================
+   SEND BUTTON
+========================================================= */
+
+.sendIcon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.5);
+  align-self: center;
+  cursor: pointer;
+}
+
+.sendIconActive {
+  color: white;
+}
+
+.sendIconActive:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+
+/* =========================================================
+   DISCLAIMER
+========================================================= */
+
+.disclaimer {
+  text-align: center;
+  font-size: 10px;
+  line-height: 1.4;
+  color: rgba(255, 255, 255, 0.45);
+  font-weight: 400;
+  user-select: none;
+}
+
+
+/* =========================================================
+   RESPONSIVE (LARGE SCREENS)
+========================================================= */
+
+@media (min-width: 1440px) {
+  .modeBtn {
+    font-size: 0.82rem !important;
+  }
+
+  .disclaimer {
+    font-size: 13px;
+  }
+
+  .inputWrapper :global(textarea) {
+    font-size: 0.82rem !important;
+  }
+}
+
+
+/* =========================================================
+   CUSTOM SCROLLBAR (TEXTAREA)
+========================================================= */
+
+/* Chrome, Edge, Safari */
+.inputWrapper :global(textarea.ant-input::-webkit-scrollbar) {
+  width: 6px;
+}
+
+.inputWrapper :global(textarea.ant-input::-webkit-scrollbar-track) {
+  background: transparent;
+}
+
+.inputWrapper :global(textarea.ant-input::-webkit-scrollbar-thumb) {
+  background-color: #555555;
+  border-radius: 6px;
+}
+
+.inputWrapper :global(textarea.ant-input::-webkit-scrollbar-thumb:hover) {
+  background-color: #666666;
+}
+
+/* Firefox */
+.inputWrapper :global(textarea.ant-input) {
+  scrollbar-width: thin;
+  scrollbar-color: #555555 transparent;
+}
+
+
+/* =========================================================
+   SUGGESTIONS GRID
+========================================================= */
+
+.suggestions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  overflow: visible;
+  /* Ensure tooltips from child buttons can escape upward */
+  position: relative;
+}
+
+.suggestionBtn {
+  border: 1px solid #404040;
+  background: #1F1F1F !important;
+  color: #9aa0a6;
+
+  padding: 0;
+  border-radius: 10px;
+
+  font-size: 0.72rem !important;
+  letter-spacing: 0.01em !important;
+
+  cursor: pointer;
+  position: relative;
+
+  min-width: 0;
+  /* FIX: lock height — never changes on hover */
+  height: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Allow ::after tooltip to escape the button bounds */
+  overflow: visible;
+
+  /* FIX: only transition visual properties, NOT layout properties */
+  transition:
+    background-color 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease,
+    transform 120ms ease,
+    box-shadow 160ms ease;
+}
+
+/* Tooltip wrapper */
+.suggestionTooltipWrapper {
+  position: relative;
+  display: contents;
+}
+
+/* Inner text — always truncated, never changes layout */
+.suggestionBtnInner {
+  display: block;
+  padding: 8px 14px;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+  width: 100%;
+  pointer-events: none;
+}
+
+/* Hover — only visual changes, zero layout changes */
+.suggestionBtn:hover {
+  background: #2a2a2a !important;
+  border-color: #555;
+  color: #e8eaed;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  /* overflow must NOT be hidden — tooltip ::after must escape the button */
+  overflow: visible;
+}
+
+/* Re-enforce truncation on inner text during hover */
+.suggestionBtn:hover .suggestionBtnInner {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+/* =========================================================
+   TOOLTIP — shown above the button via ::after
+   Always uses data-full attribute for the full text.
+   The button itself never resizes.
+   
+   NOTE: transform on :hover creates a new stacking context,
+   so the ::after is positioned relative to the transformed button.
+   We compensate by anchoring to bottom: 100% which still works
+   correctly within the transformed coordinate space.
+========================================================= */
+
+/* Hide tooltip when no data-full is set */
+.suggestionBtn:not([data-full]):hover::after {
+  display: none;
+}
+
+/* Show tooltip above button on hover */
+.suggestionBtn[data-full]:hover::after {
+  content: attr(data-full);
+
+  position: absolute;
+  left: 50%;
+  /* translateX(-50%) centers it; we compensate for the button's own translateY(-1px) */
+  transform: translateX(-50%) translateY(0);
+  bottom: calc(100% + 10px);
+
+  width: max-content;
+  max-width: 300px;
+
+  padding: 8px 12px;
+  border-radius: 8px;
+
+  background: #2a2a2a;
+  border: 1px solid #555;
+  color: #e8eaed;
+
+  font-size: 0.72rem;
+  white-space: normal;
+  text-align: center;
+  line-height: 1.4;
+
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+
+  /* Must be high enough to clear grid siblings and any parent z-index */
+  z-index: 9999;
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   LAST CELL (Q4 + MORE BUTTON)
+========================================================= */
+
+.lastSuggestionCell {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  width: 100%;
+  overflow: visible;
+  position: relative;
+}
+
+.lastSuggestionCell .suggestionBtn {
+  flex: 1;
+  min-width: 0;
+}
+
+
+/* =========================================================
+   MORE BUTTON
+========================================================= */
+
+.moreBtn {
+  flex: 0 0 auto;
+  width: fit-content;
+
+  border: 1px dashed #555;
+  background: rgba(255, 255, 255, 0.04);
+  color: #cfcfcf;
+
+  padding: 6px 12px;
+  border-radius: 999px;
+
+  font-size: 0.7rem;
+  font-weight: 500;
+
+  cursor: pointer;
+  white-space: nowrap;
+
+  align-self: center;
+
+  transition: all 160ms ease;
+}
+
+/* Hover */
+.moreBtn:hover {
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.5);
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateY(-1px);
+}
+
+/* Press */
+.moreBtn:active {
+  transform: translateY(0);
+}

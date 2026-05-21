@@ -1,0 +1,102 @@
+.navbar {
+  width: 100%;
+  height: 64px;
+  background: #303030;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  border-bottom: 2px solid #868686;
+}
+
+/* Left section */
+.navbar-left {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 0 16px;
+}
+
+.navbar-logo {
+  height: 1.5rem;
+  cursor: pointer;
+  color: white;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  
+}
+
+/* Right section */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-right: 20px;
+}
+
+.issuetracker {
+  font-family: "open sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  padding: 0px 8px;
+  cursor: pointer;
+}
+
+/* Profile image (dropdown trigger) */
+.user-icon {
+  width: 35px;
+  height: 35px;
+  cursor: pointer;
+  background-color: #303030;
+  padding: 4px;
+}
+
+/* Ant Design dropdown menu */
+.ant-dropdown-menu {
+  background-color: #2f2f2f !important;
+  border: 1px solid #3a3a3a;
+  box-shadow: none !important;
+}
+
+.ant-dropdown-menu-item {
+  color: #ffffff !important;
+  font-weight: 500;
+}
+
+.ant-dropdown-menu-item:hover,
+.ant-dropdown-menu-item-active {
+  background-color: #454343 !important;
+}
+
+
+/* Breadcrumb style */
+.navbar-breadcrumb {
+  display: flex;
+  align-items: center;
+}
+
+/* Breadcrumb text + separator */
+.navbar-breadcrumb .ant-breadcrumb-link,
+.navbar-breadcrumb .ant-breadcrumb-separator {
+  color: #ffffff !important;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* Hover */
+.navbar-breadcrumb .ant-breadcrumb-link:hover {
+  color: #d6d6d6 !important;
+}
+
+/* Home icon */
+.navbar-breadcrumb .anticon {
+  color: #ffffff;
+}
+
+
+

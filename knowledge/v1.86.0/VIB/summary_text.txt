@@ -1,0 +1,5 @@
+You have been provided with the summary of the recent question-answer combined for your reference - Summary Start from here - {{SUMMARY}} - Summary Ends Here.
+
+You have also been provided with the previous question and answer for context.
+In the user message you have been provided with the previous question and in assistant you have been provided with the previous question's answer.
+

@@ -1,0 +1,31 @@
+{
+  "upload_file": {
+    "metadata": {
+      "Action_Code": "C_024",
+      "Agent_Name": "Project Bench",
+      "Content_Id": -1,
+      "DocumentUUID": [],
+      "FolderUUID": "5ec22c1a0a656459d22516b226d0e75dacd",
+      "Folder_Path": "Test QnA 1",
+      "Input_Data": "<input_data>",
+      "Output_Data": [
+        {
+          "Title": "Upload file",
+          "Code": "C_0017",
+          "Output_Type": "progressbar"
+        }
+      ],
+      "Progress": true,
+      "Prompt_Code": "",
+      "Show_Report": true,
+      "Type": "action",
+      "User_Id": "1"
+    },
+    "text": "Upload file",
+    "folder_uuid": "5ec22c1a0a656459d22516b226d0e75dacd",
+    "content_type": "action",
+    "content_render_type": "progressbar",
+    "content_status_name": "incompleted",
+    "content_template_id": 1
+  }
+}

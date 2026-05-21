@@ -1,0 +1,531 @@
+/* ================= Layout ================= */
+
+.loginLayout {
+  min-height: 100vh;
+  background: #1F1F1F;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+
+/* ================= Header ================= */
+
+.loginHeader {
+  height: 64px;
+  background: #1F1F1F;
+  border-bottom: 1px solid #6B6B6B;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 60px;
+}
+
+
+.logoBox {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.logo {
+  height: 24px;   
+  max-width: 140px;
+  object-fit: contain;
+  cursor: pointer;
+}
+
+
+/* Column wrapper */
+.loginCol {
+  display: flex;
+  justify-content: center;
+}
+
+/* ================= Content ================= */
+
+.loginContent {
+  flex: 1;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+
+
+/* ================= Card ================= */
+
+.loginCard {
+  background: #2A2A2A;
+  border: 1px solid #3a3a3a;
+
+  border-radius: 10px;
+
+  padding: 40px 36px;
+
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.6);
+
+  width: 100%;
+
+  max-width: 420px;
+
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+}
+
+
+/* ================= Title ================= */
+
+.loginTitle {
+  color: #ffffff !important;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+
+/* ================= Form Labels ================= */
+
+.formLabel :global(.ant-form-item-label > label) {
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+
+/* ================= Inputs ================= */
+
+/* Normal input */
+.formLabel :global(.ant-input) {
+  background-color: #1f1f1f !important;
+  border: 1px solid #3a3a3a !important;
+  color: #ffffff !important;
+  height: 40px;
+  border-radius: 6px;
+}
+
+/* Password wrapper */
+.formLabel :global(.ant-input-password) {
+  background-color: #1f1f1f !important;
+  border: 1px solid #3a3a3a !important;
+  border-radius: 6px;
+}
+
+/* Password inner input */
+.formLabel :global(.ant-input-password input) {
+  background-color: transparent !important;
+  color: #ffffff !important;
+  border: none !important;
+  height: 38px;
+  padding: 0px 11px !important;
+}
+
+
+
+/* Focus */
+
+.formLabel :global(.ant-input:focus),
+.formLabel :global(.ant-input-password:focus),
+.formLabel :global(.ant-input-focused),
+.formLabel :global(.ant-input-password-focused) {
+
+  border-color: #303030 !important;
+
+  box-shadow: none !important;
+}
+
+
+/* Placeholder */
+
+.formLabel :global(.ant-input::placeholder),
+.formLabel :global(.ant-input-password input::placeholder) {
+  color: #888888;
+}
+
+
+/* ================= Login Button ================= */
+
+.loginBtn {
+  height: 30px;
+  border-radius: 6px;
+  background: #302e2e !important;
+  border: none !important;
+  color: #ffffff !important;
+  font-weight: 600;
+  font-size: 0.8em !important;
+  letter-spacing: 0.5px;
+}
+
+
+.loginBtn:hover {
+  background: #3f3c3c !important;
+}
+
+
+/* ================= Error ================= */
+
+.loginError {
+  color: #ff4d4f;
+
+  font-size: 13px;
+
+  text-align: center;
+
+  margin-top: 6px;
+  margin-bottom: 6px;
+}
+
+
+/* ================= Social Buttons ================= */
+
+/* ================= Social Buttons (Same as Login) ================= */
+
+.socialBtn {
+  width: 100%;
+  height: 30px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  background: #302e2e !important;
+  border: none !important;
+  color: #ffffff !important;
+  font-weight: 600;
+  font-size: 0.8em !important;
+  letter-spacing: 0.5px;
+}
+
+.socialBtn:hover {
+  background: #3f3c3c !important;
+}
+
+
+
+/* ================= Loader ================= */
+
+.loader {
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* Reduce Ant spacing */
+
+.formLabel :global(.ant-form-item) {
+  margin-bottom: 18px;
+}
+/* ================= Autofill Fix ================= */
+
+.formLabel :global(input:-webkit-autofill),
+.formLabel :global(input:-webkit-autofill:hover),
+.formLabel :global(input:-webkit-autofill:focus),
+.formLabel :global(input:-webkit-autofill:active) {
+
+  -webkit-box-shadow: 0 0 0 1000px #1f1f1f inset !important;
+
+  box-shadow: 0 0 0 1000px #1f1f1f inset !important;
+
+  -webkit-text-fill-color: #ffffff !important;
+
+  caret-color: #ffffff !important;
+
+  border: 1px solid #3a3a3a !important;
+}
+/* ================= Inputs ================= */
+
+/* Shared base style */
+.formLabel :global(.ant-input),
+.formLabel :global(.ant-input-password) {
+  background-color: #1f1f1f !important;
+  border: 1px solid #3a3a3a !important;
+  color: #ffffff !important;
+  height: 40px !important;
+  border-radius: 6px !important;
+  display: flex;
+  align-items: center;
+}
+
+/* Remove inner weird spacing */
+.formLabel :global(.ant-input-password input) {
+  background: transparent !important;
+  border: none !important;
+  height: 38px !important;
+  color: #ffffff !important;
+  padding: 0 11px !important;
+}
+
+/* Make eye vertically centered */
+.formLabel :global(.ant-input-password-icon) {
+  color: #9ca3af !important;
+  display: flex;
+  align-items: center;
+}
+.formLabel :global(.ant-input-password-icon:hover) {
+  color: #ffffff !important;
+}
+/* Remove Chrome autofill weird border */
+
+.formLabel :global(input:-webkit-autofill) {
+  border-radius: 6px !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
+/* Control input text size */
+
+.formLabel :global(.ant-input),
+.formLabel :global(.ant-input-password input) {
+  font-size: 13px !important;
+}
+/* ================= Kill Password Extra Box ================= */
+
+/* Main wrapper of Input.Password */
+.formLabel :global(.ant-input-affix-wrapper) {
+  background-color: #1f1f1f !important;
+  border: 1px solid #3a3a3a !important;
+  border-radius: 6px !important;
+  height: 40px !important;
+}
+
+
+/* Focus state of wrapper */
+.formLabel :global(.ant-input-affix-wrapper-focused) {
+  border-color: #3a3a3a !important;
+  box-shadow: 0 0 0 2px rgba(42, 42, 42, 0.5) !important;
+  outline: none !important;
+}
+
+
+/* Remove inner focus border */
+.formLabel :global(.ant-input-affix-wrapper input:focus) {
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+
+/* Hover */
+.formLabel :global(.ant-input-affix-wrapper:hover) {
+  border-color: #4a4a4a !important;
+}
+/* ================= Kill Native Input Focus ================= */
+
+/* Remove browser default outline everywhere */
+.formLabel :global(input),
+.formLabel :global(input:focus),
+.formLabel :global(input:active),
+.formLabel :global(input:focus-visible) {
+
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+
+/* Force same border on focus */
+.formLabel :global(.ant-input:focus),
+.formLabel :global(.ant-input-focused),
+.formLabel :global(.ant-input-affix-wrapper-focused) {
+
+  border-color: #3a3a3a !important;
+
+  box-shadow: 0 0 0 2px rgba(42, 42, 42, 0.5) !important;
+}
+/* ================= Chrome Password Manager FIX ================= */
+
+/* Kill ALL Chrome injected autofill styles */
+.formLabel :global(input:-webkit-autofill),
+.formLabel :global(input:-webkit-autofill:hover),
+.formLabel :global(input:-webkit-autofill:focus),
+.formLabel :global(input:-webkit-autofill:active),
+.formLabel :global(input:-internal-autofill-selected),
+.formLabel :global(.ant-input-affix-wrapper input:-webkit-autofill),
+.formLabel :global(.ant-input-affix-wrapper input:-internal-autofill-selected) {
+  background-color: #1f1f1f !important;
+  background-image: none !important;
+
+  -webkit-box-shadow: 0 0 0 1000px #1f1f1f inset !important;
+  box-shadow: 0 0 0 1000px #1f1f1f inset !important;
+
+  -webkit-text-fill-color: #ffffff !important;
+  color: #ffffff !important;
+
+  border: none !important;
+  outline: none !important;
+  caret-color: #ffffff !important;
+}
+
+/* Remove Chrome focus ring on autofill */
+.formLabel :global(input:-internal-autofill-selected:focus) {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* Kill extra inner shadow in password wrapper */
+.formLabel :global(.ant-input-affix-wrapper:has(input:-webkit-autofill)),
+.formLabel :global(.ant-input-affix-wrapper:has(input:-internal-autofill-selected)) {
+  box-shadow: none !important;
+  border-color: #3a3a3a !important;
+  background: #1f1f1f !important;
+}
+/* ================= FIREFOX AUTOFILL FIX ================= */
+
+.formLabel :global(input:-moz-autofill),
+.formLabel :global(input:-moz-autofill-preview),
+.formLabel :global(input:-moz-autofill:hover),
+.formLabel :global(input:-moz-autofill:focus) {
+
+  background-color: #1f1f1f !important;
+
+  box-shadow: 0 0 0 1000px #1f1f1f inset !important;
+
+  -moz-text-fill-color: #ffffff !important;
+  color: #ffffff !important;
+
+  border: none !important;
+  outline: none !important;
+}
+
+/* Fix wrapper when Firefox autofills */
+.formLabel :global(.ant-input-affix-wrapper:has(input:-moz-autofill)) {
+  background: #1f1f1f !important;
+  border: 1px solid #3a3a3a !important;
+  box-shadow: none !important;
+}
+/* Remove extra padding from password wrapper */
+.formLabel :global(.ant-input-affix-wrapper) {
+  padding: 0 !important;
+}
+/* Force same padding as normal input */
+.formLabel :global(.ant-input-password input) {
+  padding: 0 11px !important;
+  margin: 0 !important;
+}
+/* Align eye icon properly */
+.formLabel :global(.ant-input-password-icon) {
+  margin-right: 10px !important;
+  display: flex;
+  align-items: center;
+}
+.formLabel :global(.ant-input-affix-wrapper),
+.formLabel :global(.ant-input) {
+  height: 40px !important;
+}
+
+.createAccountText{
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
+.createAccountTextLink{
+    color: #546e7a;
+    cursor: pointer;
+    font-weight: 600;
+    margin-top: 1em;
+    font-size: 0.72rem;
+    text-align: right !important;
+    text-decoration: underline
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  margin: 20px 0;
+  color: #8b8b8b;
+  font-size: 12px;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #3a3a3a;
+}
+
+.divider span {
+  padding: 0 12px;
+}
+
+.accountSwitch {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.accountLink {
+  margin-left: 6px;
+  color: #e5e5e5;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.accountLink:hover {
+   color: #ffffff;
+
+}
+
+
+.loginForm{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+/* ================= Login Page Animation ================= */
+
+@keyframes loginFade {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.loginCard {
+  animation: loginFade 0.35s ease-out;
+}
+@keyframes glassSweep {
+
+  0% {
+    transform: translate(-120%, -120%) rotate(25deg);
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 1;
+  }
+
+  40% {
+    transform: translate(120%, 120%) rotate(25deg);
+    opacity: 0.6;
+  }
+
+  100% {
+    transform: translate(120%, 120%) rotate(25deg);
+    opacity: 0;
+  }
+}
+.loginCard::after {
+  content: "";
+  position: absolute;
+  top: -120%;
+  left: -120%;
+  width: 220%;
+  height: 220%;
+
+  background: linear-gradient(
+    120deg,
+    transparent 40%,
+    rgba(255,255,255,0.18) 50%,
+    transparent 60%
+  );
+
+  transform: rotate(25deg);
+  pointer-events: none;
+
+  animation: glassSweep 10s ease-in-out infinite;
+}

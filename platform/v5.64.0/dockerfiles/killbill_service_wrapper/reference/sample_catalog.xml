@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="utf-8"?><catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="CatalogSchema.xsd">
+    <effectiveDate>2024-02-27T06:10:03Z</effectiveDate>
+    <catalogName>DEFAULT</catalogName>
+    <currencies>
+        <currency>INR</currency>
+    </currencies>
+    <units>
+        <unit name="No_Of_Pages" prettyName="NoOfPages"/>
+
+        <unit name="No_Of_Tokens" prettyName="NoOfQueries"/>
+
+        <unit name="No_Of_Summary" prettyName="NoOfSummaries"/>
+
+    </units>
+    <products>
+        <product name="GenericBusinessUsecase" prettyName="GenericBusinessUsecase">
+            <category>BASE</category>
+            <included/>
+
+            <available/>
+
+            <limits/>
+
+        </product>
+    </products>
+    <rules>
+        <changePolicy>
+            <changePolicyCase>
+                <policy>IMMEDIATE</policy>
+            </changePolicyCase>
+        </changePolicy>
+        <changeAlignment>
+            <changeAlignmentCase>
+                <alignment>START_OF_BUNDLE</alignment>
+            </changeAlignmentCase>
+        </changeAlignment>
+        <cancelPolicy>
+            <cancelPolicyCase>
+                <policy>IMMEDIATE</policy>
+            </cancelPolicyCase>
+        </cancelPolicy>
+        <createAlignment>
+            <createAlignmentCase>
+                <alignment>START_OF_BUNDLE</alignment>
+            </createAlignmentCase>
+        </createAlignment>
+        <billingAlignment>
+            <billingAlignmentCase>
+                <alignment>ACCOUNT</alignment>
+            </billingAlignmentCase>
+        </billingAlignment>
+        <priceList>
+            <priceListCase>
+                <toPriceList>DEFAULT</toPriceList>
+            </priceListCase>
+        </priceList>
+    </rules>
+    <plans>
+        <plan name="GenericBusinessUsecase-Advanced-Monthly" prettyName="GenericBusinessUsecase-Advanced-Monthly">
+            <product>GenericBusinessUsecase</product>
+            <recurringBillingMode>IN_ARREAR</recurringBillingMode>
+            <initialPhases/>
+
+            <finalPhase type="EVERGREEN">
+                <duration>
+                    <unit>UNLIMITED</unit>
+                    <number>-1</number>
+                </duration>
+                <recurring>
+                    <billingPeriod>MONTHLY</billingPeriod>
+                    <recurringPrice>
+                        <price>
+                            <currency>INR</currency>
+                            <value>22000</value>
+                        </price>
+                    </recurringPrice>
+                </recurring>
+                <usages>
+                    <usage billingMode="IN_ARREAR" name="advanced-monthly" prettyName="advanced-monthly" tierBlockPolicy="ALL_TIERS" usageType="CAPACITY">
+                        <billingPeriod>MONTHLY</billingPeriod>
+                        <limits/>
+
+                        <blocks/>
+
+                        <tiers>
+                            <tier>
+                                <limits>
+                                    <limit>
+                                        <unit>No_Of_Pages</unit>
+                                        <max>8000</max>
+                                        <min>-1</min>
+                                    </limit>
+                                    <limit>
+                                        <unit>No_Of_Tokens</unit>
+                                        <max>150</max>
+                                        <min>-1</min>
+                                    </limit>
+                                    <limit>
+                                        <unit>No_Of_Summary</unit>
+                                        <max>30</max>
+                                        <min>-1</min>
+                                    </limit>
+                                </limits>
+                                <blocks/>
+
+                            </tier>
+                        </tiers>
+                    </usage>
+                </usages>
+            </finalPhase>
+            <plansAllowedInBundle>-1</plansAllowedInBundle>
+        </plan>
+        <plan name="GenericBusinessUsecase-Advanced-Yearly" prettyName="GenericBusinessUsecase-Advanced-Yearly">
+            <product>GenericBusinessUsecase</product>
+            <recurringBillingMode>IN_ADVANCE</recurringBillingMode>
+            <initialPhases/>
+
+            <finalPhase type="EVERGREEN">
+                <duration>
+                    <unit>UNLIMITED</unit>
+                    <number>-1</number>
+                </duration>
+                <recurring>
+                    <billingPeriod>ANNUAL</billingPeriod>
+                    <recurringPrice>
+                        <price>
+                            <currency>INR</currency>
+                            <value>180000</value>
+                        </price>
+                    </recurringPrice>
+                </recurring>
+                <usages>
+                    <usage billingMode="IN_ARREAR" name="advanced-yearly" prettyName="advanced-yearly" tierBlockPolicy="ALL_TIERS" usageType="CAPACITY">
+                        <billingPeriod>ANNUAL</billingPeriod>
+                        <limits/>
+
+                        <blocks/>
+
+                        <tiers>
+                            <tier>
+                                <limits>
+                                    <limit>
+                                        <unit>No_Of_Pages</unit>
+                                        <max>8000</max>
+                                        <min>-1</min>
+                                    </limit>
+                                    <limit>
+                                        <unit>No_Of_Tokens</unit>
+                                        <max>150</max>
+                                        <min>-1</min>
+                                    </limit>
+                                    <limit>
+                                        <unit>No_Of_Summary</unit>
+                                        <max>30</max>
+                                        <min>-1</min>
+                                    </limit>
+                                </limits>
+                                <blocks/>
+
+                            </tier>
+                        </tiers>
+                    </usage>
+                </usages>
+            </finalPhase>
+            <plansAllowedInBundle>-1</plansAllowedInBundle>
+        </plan>
+        <plan name="GenericBusinessUsecase-Basic-Monthly" prettyName="GenericBusinessUsecase-Basic-Monthly">
+            <product>GenericBusinessUsecase</product>
+            <recurringBillingMode>IN_ARREAR</recurringBillingMode>
+            <initialPhases>
+                <phase type="TRIAL">
+                    <duration>
+                        <unit>DAYS</unit>
+                        <number>15</number>
+                    </duration>
+                    <fixed type="ONE_TIME">
+                        <fixedPrice>
+                            <price>
+                                <currency>INR</currency>
+                                <value>0</value>
+                            </price>
+                        </fixedPrice>
+                    </fixed>
+                </phase>
+            </initialPhases>
+            <finalPhase type="EVERGREEN">
+                <duration>
+                    <unit>UNLIMITED</unit>
+                    <number>-1</number>
+                </duration>
+                <recurring>
+                    <billingPeriod>MONTHLY</billingPeriod>
+                    <recurringPrice>
+                        <price>
+                            <currency>INR</currency>
+                            <value>3000</value>
+                        </price>
+                    </recurringPrice>
+                </recurring>
+                <usages>
+                    <usage billingMode="IN_ARREAR" name="basic-monthly" prettyName="basic-monthly" tierBlockPolicy="ALL_TIERS" usageType="CAPACITY">
+                        <billingPeriod>MONTHLY</billingPeriod>
+                        <limits/>
+
+                        <blocks/>
+
+                        <tiers>
+                            <tier>
+                                <limits>
+                                    <limit>
+                                        <unit>No_Of_Pages</unit>
+                                        <max>1000</max>
+                                        <min>-1</min>
+                                    </limit>
+                                    <limit>
+                                        <unit>No_Of_Tokens</unit>
+                                        <max>50</max>
+                                        <min>-1</min>
+                                    </limit>
+                                    <limit>
+                                        <unit>No_Of_Summary</unit>
+                                        <max>10</max>
+                                        <min>-1</min>
+                                    </limit>
+                                </limits>
+                                <blocks/>
+
+                            </tier>
+                        </tiers>
+                    </usage>
+                </usages>
+            </finalPhase>
+            <plansAllowedInBundle>-1</plansAllowedInBundle>
+        </plan>
+        <plan name="GenericBusinessUsecase-Basic-Yearly" prettyName="GenericBusinessUsecase-Basic-Yearly">
+            <product>GenericBusinessUsecase</product>
+            <recurringBillingMode>IN_ADVANCE</recurringBillingMode>
+            <initialPhases/>
+
+            <finalPhase type="EVERGREEN">
+                <duration>
+                    <unit>UNLIMITED</unit>
+                    <number>-1</number>
+                </duration>
+                <recurring>
+                    <billingPeriod>ANNUAL</billingPeriod>
+                    <recurringPrice>
+                        <price>
+                            <currency>INR</currency>
+                            <value>24000</value>
+                        </price>
+                    </recurringPrice>
+                </recurring>
+                <usages>
+                    <usage billingMode="IN_ARREAR" name="basic-yearly" prettyName="basic-yearly" tierBlockPolicy="ALL_TIERS" usageType="CAPACITY">
+                        <billingPeriod>ANNUAL</billingPeriod>
+                        <limits/>
+
+                        <blocks/>
+
+                        <tiers>
+                            <tier>
+                                <limits>
+                                    <limit>
+                                        <unit>No_Of_Pages</unit>
+                                        <max>1000</max>
+                                        <min>-1</min>
+                                    </limit>
+                                    <limit>
+                                        <unit>No_Of_Tokens</unit>
+                                        <max>50</max>
+                                        <min>-1</min>
+                                    </limit>
+                                    <limit>
+                                        <unit>No_Of_Summary</unit>
+                                        <max>10</max>
+                                        <min>-1</min>
+                                    </limit>
+                                </limits>
+                                <blocks/>
+
+                            </tier>
+                        </tiers>
+                    </usage>
+                </usages>
+            </finalPhase>
+            <plansAllowedInBundle>-1</plansAllowedInBundle>
+        </plan>
+        <plan name="GenericBusinessUsecase-Standard-Monthly" prettyName="GenericBusinessUsecase-Standard-Monthly">
+            <product>GenericBusinessUsecase</product>
+            <recurringBillingMode>IN_ARREAR</recurringBillingMode>
+            <initialPhases/>
+
+            <finalPhase type="EVERGREEN">
+                <duration>
+                    <unit>UNLIMITED</unit>
+                    <number>-1</number>
+                </duration>
+                <recurring>
+                    <billingPeriod>MONTHLY</billingPeriod>
+                    <recurringPrice>
+                        <price>
+                            <currency>INR</currency>
+                            <value>12000</value>
+                        </price>
+                    </recurringPrice>
+                </recurring>
+                <usages>
+                    <usage billingMode="IN_ARREAR" name="standard-monthly" prettyName="standard-monthly" tierBlockPolicy="ALL_TIERS" usageType="CAPACITY">
+                        <billingPeriod>MONTHLY</billingPeriod>
+                        <limits/>
+
+                        <blocks/>
+
+                        <tiers>
+                            <tier>
+                                <limits>
+                                    <limit>
+                                        <unit>No_Of_Pages</unit>
+                                        <max>4000</max>
+                                        <min>-1</min>
+                                    </limit>
+                                    <limit>
+                                        <unit>No_Of_Tokens</unit>
+                                        <max>100</max>
+                                        <min>-1</min>
+                                    </limit>
+                                    <limit>
+                                        <unit>No_Of_Summary</unit>
+                                        <max>20</max>
+                                        <min>-1</min>
+                                    </limit>
+                                </limits>
+                                <blocks/>
+
+                            </tier>
+                        </tiers>
+                    </usage>
+                </usages>
+            </finalPhase>
+            <plansAllowedInBundle>-1</plansAllowedInBundle>
+        </plan>
+        <plan name="GenericBusinessUsecase-Standard-Yearly" prettyName="GenericBusinessUsecase-Standard-Yearly">
+            <product>GenericBusinessUsecase</product>
+            <recurringBillingMode>IN_ADVANCE</recurringBillingMode>
+            <initialPhases/>
+
+            <finalPhase type="EVERGREEN">
+                <duration>
+                    <unit>UNLIMITED</unit>
+                    <number>-1</number>
+                </duration>
+                <recurring>
+                    <billingPeriod>ANNUAL</billingPeriod>
+                    <recurringPrice>
+                        <price>
+                            <currency>INR</currency>
+                            <value>96000</value>
+                        </price>
+                    </recurringPrice>
+                </recurring>
+                <usages>
+                    <usage billingMode="IN_ARREAR" name="standard-yearly" prettyName="standard-yearly" tierBlockPolicy="ALL_TIERS" usageType="CAPACITY">
+                        <billingPeriod>ANNUAL</billingPeriod>
+                        <limits/>
+
+                        <blocks/>
+
+                        <tiers>
+                            <tier>
+                                <limits>
+                                    <limit>
+                                        <unit>No_Of_Pages</unit>
+                                        <max>4000</max>
+                                        <min>-1</min>
+                                    </limit>
+                                    <limit>
+                                        <unit>No_Of_Tokens</unit>
+                                        <max>100</max>
+                                        <min>-1</min>
+                                    </limit>
+                                    <limit>
+                                        <unit>No_Of_Summary</unit>
+                                        <max>20</max>
+                                        <min>-1</min>
+                                    </limit>
+                                </limits>
+                                <blocks/>
+
+                            </tier>
+                        </tiers>
+                    </usage>
+                </usages>
+            </finalPhase>
+            <plansAllowedInBundle>-1</plansAllowedInBundle>
+        </plan>
+    </plans>
+    <priceLists>
+        <defaultPriceList name="DEFAULT" prettyName="DEFAULT">
+            <plans>
+                <plan>GenericBusinessUsecase-Advanced-Monthly</plan>
+                <plan>GenericBusinessUsecase-Advanced-Yearly</plan>
+                <plan>GenericBusinessUsecase-Basic-Monthly</plan>
+                <plan>GenericBusinessUsecase-Basic-Yearly</plan>
+                <plan>GenericBusinessUsecase-Standard-Monthly</plan>
+                <plan>GenericBusinessUsecase-Standard-Yearly</plan>
+            </plans>
+        </defaultPriceList>
+    </priceLists>
+</catalog>

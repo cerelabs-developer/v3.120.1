@@ -1,0 +1,50 @@
+{
+  "UserCreationFunction": {
+    "Whatsapp": {
+      "defaultTemplate": {
+        "whatsappTemplateName": "greeting_message_template",
+        "whatsappRuntimeVariable": ["firstName"]
+      }
+    },
+    "Email": {
+      "defaultTemplate": {
+        "text": "<html> <head></head> <body> <p>Dear, {firstName}!</p> <p>Thank you for choosing Queryfic! We're excited that you are here and can't wait to help you get started on your journey with Queryfic.</p> <p>You can use this URL to start:{link}.</p> <p>Get quick summaries on your case laws or talk to the legal documents you upload.</p> <p>Need more help in getting started? Use the attached document for step-by-step tutorials or we are just a mail away. Write to us on “support@cerelabs.com”.</p> <p>Best regards,<br>The Team Queryfic</p> </body></html>",
+        "filePaths": ["Documents/HowTo/v1/How to....pdf"],
+        "subject": "Welcome to Queryfic! Your registration is complete"
+      }
+    }
+  },
+  "CRT Validation": {
+    "Whatsapp": {
+      "defaultTemplate": {
+        "whatsappTemplateName": "greeting_message_template",
+        "whatsappRuntimeVariable": ["firstName"]
+      }
+    },
+    "Email": {
+      "defaultTemplate": {
+        "text": "<html> <head></head> <body> <p>Hello {firstName}.</p> <p>Welcome and congratulations!! Retrieve answers from documents, synthesize new content effortlessly, and summarize with utmost ease. Unleash the power of Generative AI for comprehensive knowledge solutions.</p> </body></html>",
+        "filePaths": [],
+        "subject": "Unleash the power of Generative AI."
+      }
+    }
+  },
+  "ForgetPasswordFunction": {
+    "Email": {
+      "defaultTemplate": {
+        "text": "<html> <head></head> <body> <p>Dear Admin!</p> <p>Username: <strong>{Username}</strong> has requested to reset their password.</p> <p>Please take appropriate action.</p> </body></html>",
+        "filePaths": [],
+        "subject": "Password Reset Request."
+      }
+    }
+  },
+  "ResetPasswordFunction": {
+    "Email": {
+      "defaultTemplate": {
+        "text": "<html> <head></head> <body> <p>Dear {firstname},</p> <p>I hope this message finds you well. As per your request, the password for your account with Queryfic has been successfully reset.</p> <p>Below are your new login credentials:</p> <ul> <li><strong>UserName:</strong> {Username}</li> <li><strong>Password:</strong> {Password}</li> </ul> <p>Please use these credentials to login to your account.</p> </body></html>",
+        "filePaths": [],
+        "subject": "Password Reset Confirmation."
+      }
+    }
+  }
+}

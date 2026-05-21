@@ -1,0 +1,421 @@
+.top-buttons {
+  position: relative; /* No absolute positioning */
+  top: 64px;
+  left: 0px;
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+  z-index: 10;
+  justify-content: flex-end; 
+  background-color: #454343;
+  margin-bottom: 25px;
+  margin-right: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  width: 100%;
+}
+
+.cancel-btn, .save-draft-btn, .finish-btn {
+  padding: .375rem .75rem;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  background-color: #868686;
+  color: white;
+  border: none !important;
+}
+
+.download-btn{
+  color: white;
+  background: transparent;
+  padding: .200rem .75rem;
+  cursor: pointer;
+  font-size: 14px;
+  border-radius: 5px;
+}
+.download-btn:hover{
+  background-color: transparent !important;
+}
+
+.download-btn:disabled {
+  color: #727272;
+  cursor: not-allowed;    
+}
+
+
+.save-draft-btn {
+  background-color: #868686;
+  color: white;
+  border: none !important;
+  margin-right: 10px;
+}
+
+.finish-btn {
+  background-color: #868686;
+  color: white;
+  border: none !important;
+  margin-right: 10px;
+}
+
+.finish-btn:hover{
+  background-color: #727171 !important;
+  color: white !important;
+}
+
+.cancel-btn:hover {
+  background-color: #727171 !important;
+  color: white !important;
+  
+  
+}
+
+.save-draft-btn:not(:disabled):hover {
+  background-color: #727171 !important;
+  color: white !important;
+}
+
+.finish-btn:not(:disabled):hover {
+  background-color: #20c997;
+  color: white;
+}
+
+.save-draft-btn:disabled {
+  background-color: #868686;
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+
+.home-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh; /* Full screen height */
+  background-color: #F3F3F4;
+}
+
+
+/* Ensure body and root containers take full height */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #F3F3F4;
+}
+
+.large-screen .pdf-container {
+  width: 40vw; /* Adjust width so it fits properly */
+  max-height: calc(100vh - 20px); /* Ensures PDF does not exceed screen height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #edeff1dc;
+  margin-right: 10px;
+}
+
+.pdf-container iframe,
+.pdf-container canvas {
+  max-width: 100%;
+  max-height: 100%;
+  background-color: #F3F3F4;
+}
+
+/* Adjust main container to leave space for footer */
+.pdf-wrapper {
+  display: flex;
+  flex-direction: row;
+  height: calc(100vh - 50px); /* Deduct footer height */
+  padding-bottom: 10px;
+  overflow: hidden;
+  background-color: #F3F3F4;
+}
+
+.large-screen .content-container {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: calc(93vh - 50px); /* Leave space for footer */
+  overflow: hidden;
+  background-color: #F3F3F4;
+}
+
+/* Ensure table and PDF scroll inside the available space */
+.large-screen .data-table-container,
+.large-screen .pdf-container {
+  max-height: 100%;
+  background-color: #454343;
+}
+
+.large-screen .data-table-container {
+  width: 60vw;
+  overflow: hidden;
+  max-height: 100%;
+  background-color: #454343;
+}
+/* Left Side - DataTable */
+.data-table-container {
+  width: 60%;
+  height: 100vh;
+  overflow: hidden;
+  background: #F3F3F4;
+  padding: 20px;
+  box-shadow: 2px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Collapse button */
+.toggle-button {
+  position: absolute;
+  top: 60px;
+  left: 0px;
+  border:none !important;
+  background-color:#868686;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  z-index: 1000;
+}
+
+.toggle-button:hover {
+  background-color: #727171 !important;
+  color: white !important;
+}
+
+/* When collapsed on small screens, hide DataTable */
+.collapsed .data-table-container {
+  display: none;
+}
+
+.collapsed .pdf-container {
+  width: 100% !important;
+  max-height: 100%;
+}
+
+/* Search Results */
+.search-results {
+  margin-top: 20px;
+  padding: 10px;
+  background: #fffbcc;
+  border-radius: 5px;
+}
+
+.search-results h5 {
+  margin: 0;
+  font-size: 16px;
+  color: #d9534f;
+}
+
+/* Highlight */
+.highlight {
+  background-color: yellow;
+  font-weight: bold;
+  color: black;
+}
+
+.active-match {
+  background-color: orange;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+
+
+  .data-table-container {
+    flex: 1;
+    width: 100%;
+    overflow: hidden;
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .pdf-wrapper {
+    flex-direction: column; /* Stack DataTable & PDF vertically */
+    height: 100vh; /* Full viewport height */
+    overflow: hidden;
+  }
+
+  .data-table-container {
+    width: 100%;
+    height: 100vh; /* Take full screen height */
+    overflow-y: auto; /* Allow scrolling */
+    background: #F3F3F4;
+    padding: 20px;
+  }
+
+  .pdf-container {
+    width: 100%;
+    height: auto;
+    max-height: 60vh; /* Prevent overflow */
+    overflow-y: auto;
+    background: #edeff1dc;
+  }
+
+  /* Ensure footer remains at bottom */
+  .home-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  .pdf-wrapper {
+    flex-grow: 1;
+    overflow-y: auto;
+  }
+
+  @media (max-width: 1000px) {
+    .pdf-wrapper {
+      flex-direction: column; /* Stack DataTable & PDF vertically */
+      height: 100vh; /* Full viewport height */
+      overflow: hidden;
+    }
+  
+    .data-table-container {
+      width: 100%;
+      height: 100vh; /* Take full screen height */
+      overflow-y: auto; /* Allow scrolling */
+      background: #F3F3F4;
+      padding: 20px;
+    }
+  
+    .pdf-container {
+      width: 100%;
+      height: auto;
+      max-height: 60vh; /* Prevent overflow */
+      overflow-y: auto;
+      background: #F3F3F4;
+    }
+  
+    /* Ensure footer remains at bottom */
+    .home-container {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+      overflow: hidden;
+    }
+  
+    .pdf-wrapper {
+      flex-grow: 1;
+      overflow-y: auto;
+    }
+  
+    .footer {
+      width: 100%;
+      background-color: #F3F3F4;
+      padding: 10px;
+      text-align: center;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+    }
+  }
+  
+}
+@media (max-width: 1024px) {
+  .pdf-wrapper {
+    flex-direction: column;
+    height: auto;
+    overflow-y: auto;
+  }
+
+  .data-table-container {
+    width: 100% !important;
+    height: 100vh;
+    overflow-y: auto;
+    padding: 20px;
+    box-shadow: none;
+  }
+
+  .pdf-container {
+    width: 100% !important;
+    height: auto;
+    max-height: none;
+    overflow-y: auto;
+    padding: 10px;
+  }
+
+  .home-container {
+    height: auto;
+    overflow-y: auto;
+  }
+
+  .footer {
+    position: static;
+    margin-top: 20px;
+  }
+}
+@media (max-width: 1024px) {
+  .pdf-wrapper {
+    display: block !important;
+  }
+
+  .data-table-container {
+    width: 100% !important;
+    display: block !important;
+  }
+
+  .pdf-container {
+    width: 100% !important;
+    height: auto !important;
+    max-height: none !important;
+    display: block !important;
+    overflow: visible !important;
+    margin-top: 20px;
+  }
+
+  .home-container {
+    flex-direction: column !important;
+    overflow-y: auto !important;
+    height: auto !important;
+  }
+}
+
+@media (min-width: 1001px) and (max-width: 1024px) {
+  .pdf-wrapper {
+    flex-direction: row;
+    height: calc(100vh - 50px);
+    overflow: hidden;
+  }
+
+  .data-table-container {
+    width: 55%;  /* Ensure proper width distribution */
+    height: 100vh;
+    overflow-y: auto;
+    background: white;
+    padding: 20px;
+  }
+
+  .pdf-container {
+    width: 45%;  /* Ensure PDF viewer does not overlap */
+    height: auto;
+    max-height: 100vh;
+    overflow-y: auto;
+    background: #edeff1dc;
+  }
+
+  .home-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+  }
+
+  .pdf-wrapper {
+    flex-grow: 1;
+    overflow-y: auto;
+  }
+
+  .footer {
+    width: 100%;
+    background-color: #F3F3F4;
+    padding: 10px;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+  }
+}

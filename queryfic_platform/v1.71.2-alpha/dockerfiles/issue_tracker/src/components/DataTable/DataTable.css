@@ -1,0 +1,856 @@
+.table-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: #454343;
+  max-height: 100%;
+  margin-left: 20px;
+  margin-top: 10px;
+}
+.table-container h4 {
+  text-align: center;
+  width: 100%; /* Ensure it spans the width of the container */
+  margin: 10px 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 0px;
+  font-family: Arial, Helvetica, sans-serif !important;
+
+}
+.tablediv {
+  text-align: center; /* Centers everything inside */
+  margin: 60px auto;
+  width: 55%;
+  position: fixed;
+  padding-bottom: 30px; 
+}
+.actionbor{
+  border-right: 0px;
+  border-top: 0px;
+  border-top-right-radius: 15px;
+}
+
+h1 {
+  text-align: center; /* Center the heading */
+  margin-bottom: 15px; /* Adds spacing between heading & table */
+  font-size: 24px;
+  
+}
+
+
+.loader-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  margin-top: 20%;
+}
+
+.dual-ring {
+  display: inline-block;
+  width: 64px;
+  height: 64px;
+}
+.dual-ring:after {
+  content: " ";
+  display: block;
+  width: 46px;
+  height: 46px;
+  margin: 1px;
+  border-radius: 50%;
+  border: 5px solid #3498db;
+  border-color: #3498db transparent #3498db transparent;
+  animation: dual-ring 1.2s linear infinite;
+}
+
+@keyframes dual-ring {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loader-text {
+  margin-top: 12px;
+  font-size: 16px;
+  color: #555;
+}
+
+
+table {
+  flex: 1;
+  width: 100%;
+  margin: auto; /* Centers table */
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.8rem !important;
+}
+
+th, td {
+  border: 1px solid #d5d7d8;
+  padding: 10px;
+  text-align: left;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* Header bottom border only */
+.table-scroll table thead th {
+  background-color: #212121 !important;
+  color: white !important;
+  border-bottom: 1px solid #727272 !important;
+  position: relative;
+}
+
+
+
+
+td {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  text-align: left;
+}
+
+th {
+  position: sticky;
+  top: 0px;
+  z-index: 100;
+  border-bottom: 1px;
+  background-color: #e7eaec;
+  color: black;
+  font-family: Arial, Helvetica, sans-serif !important;
+
+}
+
+.tab-content {
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  background: #454343;
+  overflow: hidden;
+  border: 1px solid #727272;
+  max-height: 100%;
+  flex-grow: 1;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+
+.table-scroll {
+  flex-grow: 1;
+  overflow-y: auto;
+  max-height: 100%;
+  padding: 10px;
+}
+
+.table-scroll table {
+  width: 100%;
+}
+
+/* AntD-style header separators */
+.table-scroll table thead th {
+  background-color: #212121 !important;
+  color: white !important;
+  border-bottom: 1px solid #727272;
+  position: relative;
+}
+
+
+
+
+
+/* ===== TABLE BODY ===== */
+
+.table-scroll th,
+.table-scroll td {
+  padding: 10px;
+  border: 1px solid #454343;
+}
+
+
+
+
+button{
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #218838;
+}
+
+/* Accept Button */
+.accept-all-btn {
+  background-color: #868686;
+  color: white;
+  border: none !important;
+  padding: .375rem .75rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s ease;
+  margin-right: 5px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.accept-all-btn:hover {
+  background-color: #727171 !important;
+  color: white !important;
+}
+.accept-all-btn-container {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.reject-all-btn {
+  background-color: #868686;
+  color: white;
+  border: none !important;
+  padding: .375rem .75rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s ease;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.reject-all-btn:hover {
+  background-color: #727171 !important;
+  color: white !important;
+}
+
+.reject-btn {
+  background-color: transparent;
+  border: none !important;
+  color: white;
+  padding: 1px 10px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 1px;
+}
+
+
+.reject-btn:hover {
+  background-color: transparent !important;
+  color: black !important;
+}
+
+/* Style for checked row */
+.disabled-row {
+  background-color: #f2f2f2; /* Light gray background */
+  opacity: 0.7; /* Slight fade effect */
+}
+
+/* Strikethrough effect for text */
+.disabled-row td {
+  text-decoration: line-through;
+  color: #888; /* Grayish text */
+}
+
+/* Ensure buttons remain active */
+.disabled-row button {
+  opacity: 1; /* Keep buttons fully visible */
+  pointer-events: auto; /* Allow button clicks */
+}
+
+/* Ensure checkbox remains clickable */
+.disabled-row input[type="checkbox"] {
+  pointer-events: auto;
+}
+
+/* Wrapper to align button and center filters */
+.filter-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center; /* Align button and filters vertically */
+  justify-content: space-between; /* Space between button and centered filters */
+  width: 100%;
+  margin-bottom: 5px;
+  z-index: 1000;
+  position: relative;
+}
+
+/* Ensure filters stay in a single line */
+.filter-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  flex: 1; /* Allow filters to take available space */
+  min-width: 0;
+  z-index: 1000;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white;
+}
+
+/* Reduce filter size instead of stacking */
+.filter-container select,
+.filter-container input {
+  padding: 6px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background-color: white;
+  color: hsl(0, 0%, 39%);
+  min-width: 120px;
+  font-family: Arial, Helvetica, sans-serif !important;
+  height: 32px !important;
+}
+
+.filter-container input {
+  width: 180px; /* Reduce width on smaller screens */
+  font-family: Arial, Helvetica, sans-serif;
+  min-height: 32px;
+}
+
+.filter-container select {
+  cursor: pointer;
+}
+
+/* Buttons Container */
+.accept-all-btn-container {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  white-space: nowrap;
+}
+
+/* Responsive Adjustments */
+@media screen and (max-width: 1024px) {
+  .filter-container select,
+  .filter-container input {
+    padding: 5px;
+    font-size: 12px;
+    min-width: 100px;
+  }
+  .filter-container input {
+    width: 150px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .filter-wrapper {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .filter-container {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .accept-all-btn-container {
+    width: 100%;
+    justify-content: flex-end;
+    margin-top: 10px;
+  }
+}
+
+@media screen and (max-width: 1276px) {
+  .filter-wrapper {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .filter-container {
+    width: 100%;
+    /* justify-content: space-between; */
+  }
+
+  .filter-container select,
+  .filter-container input {
+    padding: 5px;
+    font-size: 14px;
+    min-width: 100px;
+  }
+
+  .accept-all-btn-container {
+    width: 100%;
+    justify-content: flex-end;
+    margin-top: 10px;
+  }
+}
+
+/* Make filters smaller but keep in one line */
+@media screen and (max-width: 600px) {
+  .filter-container {
+    justify-content: flex-start;
+  }
+
+  .filter-container select,
+  .filter-container input {
+    font-size: 10px;
+    padding: 4px;
+    min-width: 80px;
+  }
+
+  .accept-all-btn-container {
+    justify-content: flex-end;
+  }
+}
+/* Button styling */
+.top-table {
+  background-color: transparent;
+  color: hsl(0, 0%, 24%);
+  border: 1px solid transparent;
+  cursor: pointer;
+  padding: 5px 10px;
+  font-size: 16px;
+}
+
+.top-table:hover {
+  background-color: transparent;
+  border-color: transparent;
+  color: hsl(0, 0%, 24%);
+}
+
+.selected-row {
+  background-color: #3030309d; 
+}
+
+/* Force the td to behave like a block with full height */
+.editable-cell {
+  padding: 0;
+  position: relative;
+  min-width: 8vw;
+  max-height: 200px;
+  /* height: 100%; */
+  /* min-width: 150px; */
+  /* max-width: 300px; */
+  /* white-space: pre-wrap;
+  word-break: break-word; */
+}
+/* .read-more-less {
+  color: blue;
+  cursor: pointer;
+  margin-left: 5px;
+  font-size: 0.85em;
+} */
+
+/* Optional: enforce min height if content is short */
+/* .editable-cell.editing {
+  height: 100px; 
+} */
+td.editable-cell.editing {
+  background-color: white !important;
+  /* border: 2px solid black !important; */
+  outline: none !important;
+  /* box-sizing: border-box; */
+}
+
+td.editable-cell.editing::after {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  border: 2px solid black;
+  pointer-events:none;
+  box-sizing: border-box;
+}
+
+td.editable-cell.editing div[contenteditable] {
+  outline: none;
+  border: none;
+  background: transparent;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  box-sizing: border-box;
+  color: #000;
+}
+
+
+/* Make textarea fill the whole td */
+.cell-textarea {
+  width: 100%;
+  height: 100%;
+  min-height: 100px; /* fallback height if table row is small */
+  resize: vertical;
+  padding: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  border: none;
+  box-sizing: border-box;
+  outline: none;
+  background-color: white; 
+  color: black;
+  white-space: pre-wrap;     /* ✅ keep newlines + allow wrap */
+  word-wrap: break-word;     /* ✅ break long "words" like dot sequences */
+  line-height: inherit;
+  display: block;
+}
+.editable-cell[contenteditable="true"] {
+  border: 1px solid #ccc;
+  padding: 8px;
+  outline: none;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  min-height: 50px;
+}
+
+
+/* Hide edit icon during edit */
+.editable-cell.editing .edit-icon {
+  display: none;
+}
+
+.edit-icon {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  font-size: 16px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.edit-icon:hover {
+  color: black;
+}
+
+/* Custom Checkbox Styling */
+input[type="checkbox"] {
+  width: 18px; /* Increased size */
+  height: 18px; /* Increased size */
+  cursor: pointer;
+  appearance: none; /* Removes default checkbox */
+  border-radius: 4px;
+  position: relative;
+  display: inline-block;
+  background-color: white; /* Ensures the checkbox remains white */
+}
+
+/* When checked, keep white background and add the Lucide check icon */
+input[type="checkbox"]:checked {
+  background-color: white; /* Ensures white background remains */
+  background-image: url('data:image/svg+xml;charset=UTF-8,<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="%23212121" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 18px; /* Adjusted size of the checkmark */
+  color: #212121 !important;
+}
+
+.pagination {
+  display: flex;
+  justify-content: flex-end; /* Aligns pagination to the right */
+  align-items: center;
+  gap: 5px;
+  padding: 5px;
+  position: relative;
+  bottom: -5px;
+  right: 10px;
+  /* margin-bottom: 100px; */
+}
+
+.pagination button {
+  background-color: #212121;
+  color: white;
+  border: none !important;
+  margin: 0 5px;
+  padding: 5px 8px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 12px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.pagination button:hover {
+  background-color: #2a2a2a; /* slightly lighter */
+  color: white;
+}
+
+
+.pagination button:disabled {
+  background-color: #636363;
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+.pagination .ant-btn {
+  background-color: #212121 !important;
+  color: white !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Hover: ONLY background color change */
+.pagination .ant-btn:hover {
+  background-color: #2a2a2a !important; /* very slight change */
+  color: white !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+/* Focus & active (AntD adds these too) */
+.pagination .ant-btn:focus,
+.pagination .ant-btn:active {
+  background-color: #212121 !important;
+  color: white !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+
+.pagination span {
+  font-size: 12px;
+  color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@media (max-width: 1024px) {
+  .tablediv {
+    width: 100%; /* Take full width of the data-table-container */
+    position: relative;
+    overflow-x: auto; /* Allow horizontal scrolling if needed */
+    max-height: 90vh; /* Restrict height to prevent overflow */
+    overflow-y: auto; /* Enable vertical scroll if content overflows */
+  }
+
+  .data-table-container {
+    flex: 1;
+    width: 100%;
+    max-height: 100%; /* Ensures it does not exceed screen height */
+    overflow-y: auto; /* Enable scrolling for overflow */
+    margin-top: 10px;
+  }
+
+  table {
+    width: 100%;
+    table-layout: fixed; /* Ensures consistent column width */
+  }
+
+}
+
+@media (max-height: 900px) {
+  .tablediv {
+    max-height: 60vh;
+    overflow-y: auto;
+  }
+
+  .table-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: #454343;
+    max-height: 100%;
+    margin-left: 20px;
+    margin-top: 22px;
+    overflow-y: auto;
+    padding-bottom: 4%;
+  }
+}
+
+@media (max-height: 600px) {
+  .tab-content{
+    height: 100vh;
+  }
+  .table-container {
+    max-height: 100%;
+  }
+}
+
+@media (max-height: 2600px) {
+  .tablediv {
+    max-height: 75vh;   /* Adjust the table screen overflow height based on screen height */
+    overflow-y: auto;
+  }
+  .tablediv::-webkit-scrollbar {
+    width: 8px;
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  
+  .tablediv:hover::-webkit-scrollbar {
+    opacity: 1;
+  }
+}
+
+
+/* Ant Design Input placeholder */
+.filter-input::placeholder {
+  color: #4e4d4dff;      
+  opacity: 1;       /* prevents browser auto-dimming */
+}
+
+
+/* ================================
+   Ant Design Select – CLOSED STATE (v5)
+   ================================ */
+
+/* closed select background */
+.filter-select .ant-select-content {
+  background-color: #303030 !important;
+}
+
+/* placeholder text */
+.filter-select .ant-select-placeholder {
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+/* selected value text */
+.filter-select .ant-select-item {
+  color: #ffffff !important;
+}
+
+/* internal readonly input */
+.filter-select .ant-select-input {
+  color: #ffffff !important;
+}
+
+/* arrow container + icon */
+.filter-select .ant-select-suffix {
+  color: #ffffff !important;
+}
+
+.filter-select .ant-select-suffix svg {
+  fill: #ffffff !important;
+}
+
+/* remove blue focus ring */
+.filter-select.ant-select-focused {
+  box-shadow: none !important;
+}
+/* ================================
+   AntD Select CLOSED – FULL PILL FIX (v5 outlined)
+   ================================ */
+
+/* outer outlined select */
+.filter-select.ant-select-outlined {
+  background-color: #303030 !important;
+  border-color: #727272 !important;
+}
+
+/* inner content */
+.filter-select .ant-select-content {
+  background-color: #303030 !important;
+  color: white !important;
+}
+
+/* placeholder text */
+.filter-select .ant-select-placeholder {
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+/* selected value / input */
+.filter-select .ant-select-input {
+  color: #ffffff !important;
+}
+
+/* arrow */
+.filter-select .ant-select-suffix,
+.filter-select .ant-select-suffix svg {
+  color: #ffffff !important;
+  fill: #ffffff !important;
+}
+
+/* ===== DROPDOWN PANEL (isolated, safe) ===== */
+.ant-select-dropdown {
+  background-color: #303030 !important;
+  border: 1px solid #727272;
+}
+
+.ant-select-dropdown .ant-select-item {
+  color: #ffffff !important;
+}
+
+.ant-select-dropdown .ant-select-item-option-active {
+  background-color: #454343 !important;
+}
+
+.ant-select-dropdown .ant-select-item-option-selected {
+  background-color: #454343 !important;
+  color: #ffffff !important;
+}
+
+/* ================================
+   Ant Design Input – Dark Theme
+   ================================ */
+
+/* base input */
+.filter-input.ant-input {
+  background-color: #303030 !important;
+  border-color: #727272 !important;
+  color: #ffffff !important;
+}
+
+/* placeholder text */
+.filter-input.ant-input::placeholder {
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+/* focus state (remove blue glow) */
+.filter-input.ant-input:focus,
+.filter-input.ant-input-focused {
+  background-color: #303030 !important;
+  border-color: #727272 !important;
+  box-shadow: none !important;
+}
+
+/* hover */
+.filter-input.ant-input:hover {
+  border-color: #727272 !important;
+}
+
+/* Row hover – AntD dark style */
+.table-scroll tbody td {
+  background-color: #303030 !important; /* dark hover */
+  color: #ffffff !important;            /* white text */
+}
+/* Pagination page buttons */
+.pagination .page-btn {
+  background-color: transparent;
+  color: white;
+  border: none;
+}
+
+/* ACTIVE page — clearly highlighted */
+.pagination .active-page {
+  background-color: #949393 !important;
+  color: #212121 !important;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+/* Active page must win over :active / :focus */
+.pagination .ant-btn.active-page,
+.pagination .ant-btn.active-page:active,
+.pagination .ant-btn.active-page:focus {
+  background-color: #949393 !important;
+  color: #212121 !important;
+  font-weight: bold;
+}
+/* ===== FULL TABLE BORDERS RESTORED ===== */
+.table-scroll table {
+  border-collapse: collapse;
+}
+
+.table-scroll table th,
+.table-scroll table td {
+  border: 1px solid #727272;
+}
+/* ===== TABLE HEADER: FULL BORDER, NO VERTICAL SEPARATORS ===== */
+.table-scroll table thead th {
+  border-top: 1px solid #727272;
+  border-bottom: 1px solid #727272;
+  
+
+  background-color: #212121;
+  color: white;
+}
+/* .table-scroll th,
+.table-scroll td {
+  vertical-align: top;   
+  text-align: left;     
+} */

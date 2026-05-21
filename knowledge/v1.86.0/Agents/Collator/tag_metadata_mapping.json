@@ -1,0 +1,57 @@
+{
+  "TAG-1": [
+    {
+      "Object_Name": "DataObjectType",
+      "Value": "Legal",
+      "Subject_Name": "DataObject",
+      "Criteria": "isEqualTo"
+    },
+    {
+      "document_name": ""
+    }
+  ],
+  "TAG-2": [
+    {
+      "Object_Name": "DataObjectType",
+      "Value": "Annual Report",
+      "Subject_Name": "DataObject",
+      "Criteria": "isEqualTo"
+    },
+    {
+      "document_name": ""
+    }
+  ],
+  "TAG-3": [
+    {
+      "Object_Name": "DataObjectType",
+      "Value": "Resume",
+      "Subject_Name": "DataObject",
+      "Criteria": "isEqualTo"
+    },
+    {
+      "document_name": ""
+    }
+  ],
+  "TAG-4": [
+    {
+      "Object_Name": "DataObjectType",
+      "Value": "Patent",
+      "Subject_Name": "DataObject",
+      "Criteria": "isEqualTo"
+    },
+    {
+      "document_name": ""
+    }
+  ],
+  "TAG-5": [
+    {
+      "Object_Name": "DataObjectType",
+      "Value": "Contract",
+      "Subject_Name": "DataObject",
+      "Criteria": "isEqualTo"
+    },
+    {
+      "document_name": ""
+    }
+  ]
+}
